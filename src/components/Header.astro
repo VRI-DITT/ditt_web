@@ -1,0 +1,158 @@
+---
+import { Menu, X } from 'lucide-react';
+---
+
+<header id="header" class="fixed top-0 w-full z-50 transition-all duration-300 border-b bg-accent border-white/20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center py-4">
+      <!-- Logo institucional -->
+      <div class="flex items-center space-x-4">
+        <div class="logo-container flex items-center space-x-2">
+          <div class="w-14 h-14 rounded-lg border-2 flex items-center justify-center bg-primary border-primary">
+            <span class="font-bold text-lg text-primary-foreground">UNSA</span>
+          </div>
+        </div>
+        <div>
+          <h1 class="text-xl font-bold text-white">DITT</h1>
+          <p class="text-sm text-white/90">Dirección de Innovación y Transferencia Tecnológica</p>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center space-x-8">
+        <a href="#inicio" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Inicio</a>
+        <a href="#quienes-somos" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Quiénes Somos</a>
+        <a href="#unidades" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Unidades</a>
+        <a href="#servicios" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Servicios</a>
+        <a href="#eventos" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Eventos</a>
+        <a href="#noticias" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Noticias</a>
+        <a href="#contacto" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Contacto</a>
+        <button class="bg-white hover:bg-gray-100 text-accent px-4 py-2 rounded-lg font-medium transition-colors">
+          Portal DITT
+        </button>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="mobile-menu-btn"
+        class="lg:hidden flex items-center justify-center w-10 h-10 text-white"
+        aria-label="Abrir menú"
+      >
+        <Menu className="h-6 w-6" id="menu-icon" />
+        <X className="h-6 w-6 hidden" id="close-icon" />
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="lg:hidden border-t border-gray-200 hidden">
+      <div class="py-4 space-y-2 bg-white">
+        <a href="#inicio" class="block px-4 py-3 text-gray-700 hover:text-primary hover:bg-gray-50 transition-colors">Inicio</a>
+        <a href="#quienes-somos" class="block px-4 py-3 text-gray-700 hover:text-primary hover:bg-gray-50 transition-colors">Quiénes Somos</a>
+        <a href="#unidades" class="block px-4 py-3 text-gray-700 hover:text-primary hover:bg-gray-50 transition-colors">Unidades</a>
+        <a href="#servicios" class="block px-4 py-3 text-gray-700 hover:text-primary hover:bg-gray-50 transition-colors">Servicios</a>
+        <a href="#eventos" class="block px-4 py-3 text-gray-700 hover:text-primary hover:bg-gray-50 transition-colors">Eventos</a>
+        <a href="#noticias" class="block px-4 py-3 text-gray-700 hover:text-primary hover:bg-gray-50 transition-colors">Noticias</a>
+        <a href="#contacto" class="block px-4 py-3 text-gray-700 hover:text-primary hover:bg-gray-50 transition-colors">Contacto</a>
+        <div class="px-4 pt-2">
+          <button class="w-full bg-primary hover:bg-primary/90 text-primary-foreground px-4 py-2 rounded-lg font-medium transition-colors">
+            Portal DITT
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const header = document.getElementById('header');
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+    let isMenuOpen = false;
+
+    // Header scroll effect
+    function handleScroll() {
+      if (window.scrollY > 20) {
+        header?.classList.remove('bg-accent', 'border-white/20');
+        header?.classList.add('bg-white/95', 'backdrop-blur-sm', 'border-gray-200', 'shadow-md');
+        // Change text colors for scrolled state
+        const logoText = header?.querySelector('h1');
+        const logoSubtext = header?.querySelector('p');
+        const navLinks = header?.querySelectorAll('nav a');
+        const portalBtn = header?.querySelector('nav button');
+        
+        logoText?.classList.remove('text-white');
+        logoText?.classList.add('text-gray-900');
+        logoSubtext?.classList.remove('text-white/90');
+        logoSubtext?.classList.add('text-gray-600');
+        
+        navLinks?.forEach(link => {
+          link.classList.remove('text-white', 'hover:text-primary-foreground/80');
+          link.classList.add('text-gray-700', 'hover:text-primary');
+        });
+        
+        portalBtn?.classList.remove('bg-white', 'hover:bg-gray-100', 'text-accent');
+        portalBtn?.classList.add('bg-primary', 'hover:bg-primary/90', 'text-primary-foreground');
+      } else {
+        header?.classList.add('bg-accent', 'border-white/20');
+        header?.classList.remove('bg-white/95', 'backdrop-blur-sm', 'border-gray-200', 'shadow-md');
+        // Restore original colors
+        const logoText = header?.querySelector('h1');
+        const logoSubtext = header?.querySelector('p');
+        const navLinks = header?.querySelectorAll('nav a');
+        const portalBtn = header?.querySelector('nav button');
+        
+        logoText?.classList.add('text-white');
+        logoText?.classList.remove('text-gray-900');
+        logoSubtext?.classList.add('text-white/90');
+        logoSubtext?.classList.remove('text-gray-600');
+        
+        navLinks?.forEach(link => {
+          link.classList.add('text-white', 'hover:text-primary-foreground/80');
+          link.classList.remove('text-gray-700', 'hover:text-primary');
+        });
+        
+        portalBtn?.classList.add('bg-white', 'hover:bg-gray-100', 'text-accent');
+        portalBtn?.classList.remove('bg-primary', 'hover:bg-primary/90', 'text-primary-foreground');
+      }
+    }
+
+    // Mobile menu toggle
+    function toggleMobileMenu() {
+      isMenuOpen = !isMenuOpen;
+      
+      if (isMenuOpen) {
+        mobileMenu?.classList.remove('hidden');
+        menuIcon?.classList.add('hidden');
+        closeIcon?.classList.remove('hidden');
+      } else {
+        mobileMenu?.classList.add('hidden');
+        menuIcon?.classList.remove('hidden');
+        closeIcon?.classList.add('hidden');
+      }
+    }
+
+    // Event listeners
+    window.addEventListener('scroll', handleScroll);
+    mobileMenuBtn?.addEventListener('click', toggleMobileMenu);
+    
+    // Close mobile menu when clicking on a link
+    mobileMenu?.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        if (isMenuOpen) toggleMobileMenu();
+      });
+    });
+
+    // Initial check
+    handleScroll();
+  });
+</script>
+
+<style>
+  /* Custom styles for header transitions */
+  #header {
+    backdrop-filter: blur(12px);
+  }
+</style>

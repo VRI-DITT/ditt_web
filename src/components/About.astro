@@ -1,0 +1,108 @@
+---
+import { Target, Eye, Award, Users } from 'lucide-react';
+---
+
+<section id="quienes-somos" class="py-20 bg-muted">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Header de sección -->
+    <div class="text-center mb-16">
+      <span class="inline-block px-4 py-2 bg-primary text-primary-foreground rounded-lg text-sm font-medium mb-4">
+        Acerca de Nosotros
+      </span>
+      <h2 class="text-3xl lg:text-4xl font-bold text-foreground mb-6">
+        Quiénes Somos
+      </h2>
+      <p class="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+        La Dirección de Innovación y Transferencia Tecnológica (DITT) es la unidad especializada 
+        de la UNSA encargada de conectar la investigación académica con las necesidades del sector productivo.
+      </p>
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="grid lg:grid-cols-2 gap-12 mb-16">
+      <div>
+        <h3 class="text-2xl font-bold text-foreground mb-6">Nuestra Historia</h3>
+        <div class="prose prose-lg text-muted-foreground">
+          <p class="mb-4">
+            Desde 2009, la DITT ha sido pionera en la región sur del Perú en la gestión 
+            de la propiedad intelectual y la transferencia de tecnología universitaria.
+          </p>
+          <p class="mb-4">
+            Nacimos con el propósito de crear un puente efectivo entre la investigación 
+            académica de excelencia desarrollada en la UNSA y las demandas reales del 
+            sector productivo regional y nacional.
+          </p>
+          <p>
+            A lo largo de más de una década, hemos consolidado nuestra posición como 
+            referente en innovación tecnológica y gestión de propiedad intelectual.
+          </p>
+        </div>
+      </div>
+      
+      <div>
+        <h3 class="text-2xl font-bold text-foreground mb-6">Nuestro Impacto</h3>
+        <div class="grid grid-cols-2 gap-6">
+          <div class="text-center p-6 bg-card rounded-xl shadow-md">
+            <div class="text-3xl font-bold text-primary mb-2">50+</div>
+            <div class="text-sm text-muted-foreground">Patentes Otorgadas</div>
+          </div>
+          <div class="text-center p-6 bg-card rounded-xl shadow-md">
+            <div class="text-3xl font-bold text-accent mb-2">100+</div>
+            <div class="text-sm text-muted-foreground">Proyectos de Investigación</div>
+          </div>
+          <div class="text-center p-6 bg-card rounded-xl shadow-md">
+            <div class="text-3xl font-bold text-primary mb-2">25+</div>
+            <div class="text-sm text-muted-foreground">Empresas Aliadas</div>
+          </div>
+          <div class="text-center p-6 bg-card rounded-xl shadow-md">
+            <div class="text-3xl font-bold text-accent mb-2">500+</div>
+            <div class="text-sm text-muted-foreground">Investigadores Capacitados</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Valores institucionales -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-card border-0 shadow-md hover:shadow-lg transition-shadow duration-300 rounded-xl p-6 text-center">
+        <div class="w-16 h-16 bg-accent rounded-lg flex items-center justify-center mx-auto mb-4">
+          <Target className="h-8 w-8 text-accent-foreground" />
+        </div>
+        <h4 class="text-lg font-bold text-card-foreground mb-3">Misión</h4>
+        <p class="text-muted-foreground text-sm leading-relaxed">
+          Promover y gestionar la transferencia de conocimiento científico y tecnológico generado en la Universidad Nacional de San Agustín hacia el sector productivo y la sociedad.
+        </p>
+      </div>
+      
+      <div class="bg-card border-0 shadow-md hover:shadow-lg transition-shadow duration-300 rounded-xl p-6 text-center">
+        <div class="w-16 h-16 bg-accent rounded-lg flex items-center justify-center mx-auto mb-4">
+          <Eye className="h-8 w-8 text-accent-foreground" />
+        </div>
+        <h4 class="text-lg font-bold text-card-foreground mb-3">Visión</h4>
+        <p class="text-muted-foreground text-sm leading-relaxed">
+          Ser reconocida como la unidad líder en transferencia tecnológica e innovación en el sur del Perú, contribuyendo al desarrollo sostenible de la región.
+        </p>
+      </div>
+      
+      <div class="bg-card border-0 shadow-md hover:shadow-lg transition-shadow duration-300 rounded-xl p-6 text-center">
+        <div class="w-16 h-16 bg-accent rounded-lg flex items-center justify-center mx-auto mb-4">
+          <Award className="h-8 w-8 text-accent-foreground" />
+        </div>
+        <h4 class="text-lg font-bold text-card-foreground mb-3">Excelencia</h4>
+        <p class="text-muted-foreground text-sm leading-relaxed">
+          Comprometidos con la calidad y excelencia en todos nuestros servicios de innovación y transferencia tecnológica.
+        </p>
+      </div>
+      
+      <div class="bg-card border-0 shadow-md hover:shadow-lg transition-shadow duration-300 rounded-xl p-6 text-center">
+        <div class="w-16 h-16 bg-accent rounded-lg flex items-center justify-center mx-auto mb-4">
+          <Users className="h-8 w-8 text-accent-foreground" />
+        </div>
+        <h4 class="text-lg font-bold text-card-foreground mb-3">Colaboración</h4>
+        <p class="text-muted-foreground text-sm leading-relaxed">
+          Fomentamos alianzas estratégicas entre la academia, industria y gobierno para maximizar el impacto de las innovaciones.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

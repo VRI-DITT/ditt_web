@@ -1,0 +1,154 @@
+---
+import { Calendar, Clock, ArrowRight } from 'lucide-react';
+---
+
+<section class="py-20 bg-background">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Header -->
+    <div class="text-center mb-16">
+      <span class="inline-block px-4 py-2 bg-accent text-accent-foreground rounded-lg text-sm font-medium mb-4">
+        Últimas Noticias
+      </span>
+      <h2 class="text-3xl lg:text-4xl font-bold text-foreground mb-6">
+        Noticias y Actualidad
+      </h2>
+      <p class="text-xl text-muted-foreground max-w-2xl mx-auto">
+        Mantente informado sobre los últimos avances, logros y actividades de la 
+        Dirección de Innovación y Transferencia Tecnológica de la UNSA.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-8">
+      <!-- Noticia destacada -->
+      <div class="lg:col-span-2">
+        <div class="bg-card border border-border rounded-xl overflow-hidden shadow-md hover:shadow-lg transition-shadow duration-300">
+          <div class="relative">
+            <img
+              src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=500&h=300&fit=crop"
+              alt="Nueva patente UNSA"
+              class="w-full h-80 object-cover"
+              loading="lazy"
+            />
+            <div class="absolute top-6 left-6">
+              <span class="inline-block px-3 py-1 bg-primary text-primary-foreground rounded-lg text-sm font-medium">
+                Patentes
+              </span>
+            </div>
+          </div>
+          <div class="p-8">
+            <div class="flex items-center text-sm text-muted-foreground mb-4">
+              <Calendar className="h-4 w-4 mr-2" />
+              15 Enero 2025
+              <Clock className="h-4 w-4 ml-4 mr-2" />
+              3 min lectura
+            </div>
+            <h3 class="text-2xl font-bold text-card-foreground mb-4 leading-tight">
+              UNSA obtiene nueva patente para tecnología de tratamiento de aguas residuales
+            </h3>
+            <p class="text-muted-foreground mb-6 text-lg leading-relaxed">
+              El equipo de investigación de la Facultad de Ingeniería desarrolló una tecnología innovadora utilizando nanotecnología para el tratamiento eficiente de aguas residuales industriales.
+            </p>
+            <button class="inline-flex items-center gap-2 bg-accent hover:bg-accent/90 text-accent-foreground px-6 py-3 rounded-lg font-medium transition-colors">
+              Leer artículo completo
+              <ArrowRight className="h-4 w-4" />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Noticias secundarias -->
+      <div class="space-y-6">
+        <h3 class="text-xl font-bold text-foreground mb-6">Más Noticias</h3>
+        
+        <div class="bg-card border border-border rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300">
+          <div class="flex items-center justify-between mb-3">
+            <span class="inline-block px-2 py-1 bg-secondary text-secondary-foreground rounded text-xs">
+              Transferencia Tecnológica
+            </span>
+            <div class="flex items-center text-xs text-muted-foreground">
+              <Calendar className="h-3 w-3 mr-1" />
+              12 Enero 2025
+            </div>
+          </div>
+          <h4 class="font-bold text-card-foreground mb-3 leading-tight hover:text-primary transition-colors cursor-pointer">
+            Convenio de transferencia tecnológica con empresa minera regional
+          </h4>
+          <p class="text-sm text-muted-foreground mb-4 leading-relaxed">
+            Se firmó un importante acuerdo para implementar soluciones tecnológicas desarrolladas en los laboratorios de la UNSA en operaciones mineras.
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-xs text-muted-foreground flex items-center">
+              <Clock className="h-3 w-3 mr-1" />
+              4 min lectura
+            </span>
+            <button class="text-primary hover:underline text-sm flex items-center gap-1">
+              Leer más
+              <ArrowRight className="h-3 w-3" />
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-card border border-border rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300">
+          <div class="flex items-center justify-between mb-3">
+            <span class="inline-block px-2 py-1 bg-secondary text-secondary-foreground rounded text-xs">
+              Eventos Académicos
+            </span>
+            <div class="flex items-center text-xs text-muted-foreground">
+              <Calendar className="h-3 w-3 mr-1" />
+              10 Enero 2025
+            </div>
+          </div>
+          <h4 class="font-bold text-card-foreground mb-3 leading-tight hover:text-primary transition-colors cursor-pointer">
+            Workshop Internacional de Propiedad Intelectual 2025
+          </h4>
+          <p class="text-sm text-muted-foreground mb-4 leading-relaxed">
+            Capacitación especializada para investigadores y empresarios sobre estrategias avanzadas de protección y comercialización de innovaciones tecnológicas.
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-xs text-muted-foreground flex items-center">
+              <Clock className="h-3 w-3 mr-1" />
+              2 min lectura
+            </span>
+            <button class="text-primary hover:underline text-sm flex items-center gap-1">
+              Leer más
+              <ArrowRight className="h-3 w-3" />
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-card border border-border rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300">
+          <div class="flex items-center justify-between mb-3">
+            <span class="inline-block px-2 py-1 bg-secondary text-secondary-foreground rounded text-xs">
+              Infraestructura
+            </span>
+            <div class="flex items-center text-xs text-muted-foreground">
+              <Calendar className="h-3 w-3 mr-1" />
+              8 Enero 2025
+            </div>
+          </div>
+          <h4 class="font-bold text-card-foreground mb-3 leading-tight hover:text-primary transition-colors cursor-pointer">
+            Inauguración del Laboratorio de Inteligencia Artificial Aplicada
+          </h4>
+          <p class="text-sm text-muted-foreground mb-4 leading-relaxed">
+            Nuevo espacio de investigación dedicado al desarrollo de soluciones de inteligencia artificial para la industria manufacturera y servicios.
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-xs text-muted-foreground flex items-center">
+              <Clock className="h-3 w-3 mr-1" />
+              5 min lectura
+            </span>
+            <button class="text-primary hover:underline text-sm flex items-center gap-1">
+              Leer más
+              <ArrowRight className="h-3 w-3" />
+            </button>
+          </div>
+        </div>
+        
+        <button class="w-full border border-accent text-accent hover:bg-accent hover:text-accent-foreground px-4 py-3 rounded-lg font-medium transition-colors flex items-center justify-center gap-2">
+          Ver todas las noticias
+          <ArrowRight className="h-4 w-4" />
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

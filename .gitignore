@@ -1,0 +1,35 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Astro build output
+dist/
+.astro/
+
+# Environment files
+.env
+.env.*.local
+
+# OS / Editor / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs
+logs/
+*.log
+
+# Optional build system
+.cache/
+.cache-loader/
+*.tsbuildinfo
+
+# Others
+*.local
+*.sublime-project
+*.sublime-workspace
+.vscode/

@@ -1,0 +1,156 @@
+---
+import { Brain, BarChart3, Shield, Beaker, ArrowRight } from 'lucide-react';
+---
+
+<section id="unidades" class="py-20 bg-background">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Header -->
+    <div class="text-center mb-16">
+      <span class="inline-block px-4 py-2 bg-accent text-accent-foreground rounded-lg text-sm font-medium mb-4">
+        Nuestras Especialidades
+      </span>
+      <h2 class="text-3xl lg:text-4xl font-bold text-foreground mb-6">
+        Unidades Especializadas
+      </h2>
+      <p class="text-xl text-muted-foreground max-w-3xl mx-auto">
+        Equipos multidisciplinarios altamente especializados que trabajan de manera coordinada 
+        para brindar servicios integrales de innovación y transferencia tecnológica.
+      </p>
+    </div>
+
+    <!-- Grid de unidades -->
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- Inteligencia Competitiva -->
+      <div class="border border-border shadow-md hover:shadow-lg transition-shadow duration-300 bg-card rounded-xl">
+        <div class="border-b border-border pb-6 p-6">
+          <div class="flex items-center space-x-4">
+            <div class="w-16 h-16 bg-primary rounded-lg flex items-center justify-center">
+              <Brain className="h-8 w-8 text-primary-foreground" />
+            </div>
+            <div class="flex-1">
+              <h4 class="text-xl font-bold text-card-foreground mb-1">
+                Inteligencia Competitiva
+              </h4>
+              <p class="text-sm font-medium text-muted-foreground">Vigilancia Tecnológica</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="p-6">
+          <p class="text-muted-foreground mb-4 leading-relaxed">
+            Análisis estratégico del entorno tecnológico para identificar oportunidades de innovación y detectar amenazas competitivas emergentes en el mercado.
+          </p>
+          
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-medium text-primary bg-primary/10 px-3 py-1 rounded-lg">
+              200+ reportes anuales
+            </span>
+            <button class="border border-border hover:bg-accent hover:text-accent-foreground hover:border-accent px-4 py-2 rounded-lg font-medium transition-colors flex items-center gap-2">
+              Conocer más
+              <ArrowRight className="h-4 w-4" />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Valuación Tecnológica -->
+      <div class="border border-border shadow-md hover:shadow-lg transition-shadow duration-300 bg-card rounded-xl">
+        <div class="border-b border-border pb-6 p-6">
+          <div class="flex items-center space-x-4">
+            <div class="w-16 h-16 bg-accent rounded-lg flex items-center justify-center">
+              <BarChart3 className="h-8 w-8 text-accent-foreground" />
+            </div>
+            <div class="flex-1">
+              <h4 class="text-xl font-bold text-card-foreground mb-1">
+                Valuación Tecnológica
+              </h4>
+              <p class="text-sm font-medium text-muted-foreground">Comercialización</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="p-6">
+          <p class="text-muted-foreground mb-4 leading-relaxed">
+            Evaluación integral del potencial comercial de tecnologías y facilitación de procesos de transferencia hacia el sector productivo nacional.
+          </p>
+          
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-medium text-primary bg-primary/10 px-3 py-1 rounded-lg">
+              15+ valuaciones/año
+            </span>
+            <button class="border border-border hover:bg-accent hover:text-accent-foreground hover:border-accent px-4 py-2 rounded-lg font-medium transition-colors flex items-center gap-2">
+              Conocer más
+              <ArrowRight className="h-4 w-4" />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ODAP -->
+      <div class="border border-border shadow-md hover:shadow-lg transition-shadow duration-300 bg-card rounded-xl">
+        <div class="border-b border-border pb-6 p-6">
+          <div class="flex items-center space-x-4">
+            <div class="w-16 h-16 bg-primary rounded-lg flex items-center justify-center">
+              <Shield className="h-8 w-8 text-primary-foreground" />
+            </div>
+            <div class="flex-1">
+              <h4 class="text-xl font-bold text-card-foreground mb-1">
+                ODAP
+              </h4>
+              <p class="text-sm font-medium text-muted-foreground">Propiedad Intelectual</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="p-6">
+          <p class="text-muted-foreground mb-4 leading-relaxed">
+            Oficina especializada en la protección estratégica y gestión integral de derechos de propiedad intelectual universitaria y empresarial.
+          </p>
+          
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-medium text-primary bg-primary/10 px-3 py-1 rounded-lg">
+              50+ patentes activas
+            </span>
+            <button class="border border-border hover:bg-accent hover:text-accent-foreground hover:border-accent px-4 py-2 rounded-lg font-medium transition-colors flex items-center gap-2">
+              Conocer más
+              <ArrowRight className="h-4 w-4" />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Laboratorio de Innovación -->
+      <div class="border border-border shadow-md hover:shadow-lg transition-shadow duration-300 bg-card rounded-xl">
+        <div class="border-b border-border pb-6 p-6">
+          <div class="flex items-center space-x-4">
+            <div class="w-16 h-16 bg-accent rounded-lg flex items-center justify-center">
+              <Beaker className="h-8 w-8 text-accent-foreground" />
+            </div>
+            <div class="flex-1">
+              <h4 class="text-xl font-bold text-card-foreground mb-1">
+                Laboratorio de Innovación
+              </h4>
+              <p class="text-sm font-medium text-muted-foreground">Desarrollo Tecnológico</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="p-6">
+          <p class="text-muted-foreground mb-4 leading-relaxed">
+            Espacio colaborativo equipado con tecnología avanzada para el desarrollo, prototipado y validación de soluciones innovadoras.
+          </p>
+          
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-medium text-primary bg-primary/10 px-3 py-1 rounded-lg">
+              30+ prototipos desarrollados
+            </span>
+            <button class="border border-border hover:bg-accent hover:text-accent-foreground hover:border-accent px-4 py-2 rounded-lg font-medium transition-colors flex items-center gap-2">
+              Conocer más
+              <ArrowRight className="h-4 w-4" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
