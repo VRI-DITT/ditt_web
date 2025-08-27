@@ -1,0 +1,187 @@
+---
+import { Mail, Phone, MapPin, Facebook, Twitter, Linkedin, Instagram, ExternalLink } from 'lucide-react';
+---
+
+<footer class="bg-accent text-accent-foreground">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Contenido principal del footer -->
+    <div class="py-16">
+      <div class="grid lg:grid-cols-4 gap-8">
+        <!-- Información institucional -->
+        <div class="lg:col-span-2">
+          <div class="flex items-center space-x-4 mb-6">
+            <div class="w-16 h-16 bg-primary rounded-xl flex items-center justify-center">
+              <span class="font-bold text-xl text-primary-foreground">UNSA</span>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-accent-foreground">DITT</h3>
+              <p class="text-accent-foreground/80">Dirección de Innovación y Transferencia Tecnológica</p>
+            </div>
+          </div>
+          
+          <p class="text-accent-foreground/80 mb-6 leading-relaxed max-w-md">
+            Promovemos la innovación y transferencia tecnológica desde la Universidad Nacional 
+            de San Agustín hacia el sector productivo, contribuyendo al desarrollo sostenible 
+            de la región sur del Perú.
+          </p>
+          
+          <!-- Información de contacto -->
+          <div class="space-y-3">
+            <div class="flex items-center space-x-3">
+              <Mail className="h-4 w-4 text-accent-foreground/60" />
+              <span class="text-sm text-accent-foreground/80">ditt@unsa.edu.pe</span>
+            </div>
+            <div class="flex items-center space-x-3">
+              <Phone className="h-4 w-4 text-accent-foreground/60" />
+              <span class="text-sm text-accent-foreground/80">+51 54 200000 - Anexo 1030</span>
+            </div>
+            <div class="flex items-center space-x-3">
+              <MapPin className="h-4 w-4 text-accent-foreground/60" />
+              <span class="text-sm text-accent-foreground/80">Av. Independencia S/N, Arequipa</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Enlaces rápidos -->
+        <div>
+          <h4 class="font-bold text-accent-foreground mb-6">Enlaces rápidos</h4>
+          <ul class="space-y-3">
+            <li>
+              <a href="#quienes-somos" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors">
+                Acerca de nosotros
+              </a>
+            </li>
+            <li>
+              <a href="#unidades" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors">
+                Nuestras unidades
+              </a>
+            </li>
+            <li>
+              <a href="#servicios" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors">
+                Servicios
+              </a>
+            </li>
+            <li>
+              <a href="#eventos" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors">
+                Eventos
+              </a>
+            </li>
+            <li>
+              <a href="#noticias" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors">
+                Noticias
+              </a>
+            </li>
+            <li>
+              <a href="#contacto" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors">
+                Contacto
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Servicios principales -->
+        <div>
+          <h4 class="font-bold text-accent-foreground mb-6">Servicios principales</h4>
+          <ul class="space-y-3">
+            <li>
+              <a href="#" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors">
+                Registro de patentes
+              </a>
+            </li>
+            <li>
+              <a href="#" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors">
+                Vigilancia tecnológica
+              </a>
+            </li>
+            <li>
+              <a href="#" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors">
+                Transferencia tecnológica
+              </a>
+            </li>
+            <li>
+              <a href="#" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors">
+                Capacitación especializada
+              </a>
+            </li>
+            <li>
+              <a href="#" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors">
+                Incubación de startups
+              </a>
+            </li>
+            <li>
+              <a href="#" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors">
+                Consultoría en I+D+i
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sección de enlaces institucionales -->
+    <div class="border-t border-accent-foreground/20 py-8">
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <h4 class="font-bold text-accent-foreground mb-4">Enlaces institucionales</h4>
+          <div class="grid grid-cols-2 gap-4">
+            <a href="https://www.unsa.edu.pe" target="_blank" rel="noopener noreferrer" 
+               class="text-accent-foreground/80 hover:text-accent-foreground transition-colors flex items-center gap-2">
+              UNSA Principal
+              <ExternalLink className="h-3 w-3" />
+            </a>
+            <a href="#" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors flex items-center gap-2">
+              VRIP - UNSA
+              <ExternalLink className="h-3 w-3" />
+            </a>
+            <a href="#" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors flex items-center gap-2">
+              INDECOPI
+              <ExternalLink className="h-3 w-3" />
+            </a>
+            <a href="#" class="text-accent-foreground/80 hover:text-accent-foreground transition-colors flex items-center gap-2">
+              CONCYTEC
+              <ExternalLink className="h-3 w-3" />
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-accent-foreground mb-4">Síguenos</h4>
+          <div class="flex space-x-4">
+            <a href="#" class="w-10 h-10 bg-accent-foreground/10 rounded-lg flex items-center justify-center hover:bg-accent-foreground/20 transition-colors">
+              <Facebook className="h-5 w-5 text-accent-foreground" />
+            </a>
+            <a href="#" class="w-10 h-10 bg-accent-foreground/10 rounded-lg flex items-center justify-center hover:bg-accent-foreground/20 transition-colors">
+              <Twitter className="h-5 w-5 text-accent-foreground" />
+            </a>
+            <a href="#" class="w-10 h-10 bg-accent-foreground/10 rounded-lg flex items-center justify-center hover:bg-accent-foreground/20 transition-colors">
+              <Linkedin className="h-5 w-5 text-accent-foreground" />
+            </a>
+            <a href="#" class="w-10 h-10 bg-accent-foreground/10 rounded-lg flex items-center justify-center hover:bg-accent-foreground/20 transition-colors">
+              <Instagram className="h-5 w-5 text-accent-foreground" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright y legal -->
+    <div class="border-t border-accent-foreground/20 py-6">
+      <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+        <div class="text-sm text-accent-foreground/60">
+          © 2025 Universidad Nacional de San Agustín de Arequipa. Todos los derechos reservados.
+        </div>
+        <div class="flex space-x-6 text-sm">
+          <a href="#" class="text-accent-foreground/60 hover:text-accent-foreground transition-colors">
+            Política de privacidad
+          </a>
+          <a href="#" class="text-accent-foreground/60 hover:text-accent-foreground transition-colors">
+            Términos de uso
+          </a>
+          <a href="#" class="text-accent-foreground/60 hover:text-accent-foreground transition-colors">
+            Mapa del sitio
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

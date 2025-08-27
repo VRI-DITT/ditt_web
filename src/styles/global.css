@@ -119,16 +119,16 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
-@layer base {
+/* @layer base {
   * {
-    @apply border-border outline-ring/50;
+    @apply border-border outline-ring;
   }
 
   body {
     @apply bg-background text-foreground;
     font-family: 'Inter', 'Roboto', 'Open Sans', system-ui, sans-serif;
   }
-}
+} */
 
 /**
  * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
@@ -177,7 +177,7 @@
       line-height: 1.5;
     }
 
-    input {
+    input, textarea, select {
       font-size: var(--text-base);
       font-weight: var(--font-weight-normal);
       line-height: 1.5;
@@ -188,4 +188,54 @@
 html {
   font-size: var(--font-size);
   scroll-behavior: smooth;
+}
+
+/* Estilos adicionales para formularios */
+input:focus, textarea:focus, select:focus {
+  box-shadow: 0 0 0 2px var(--color-ring);
+}
+
+/* Estilos para elementos interactivos */
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Animaciones suaves */
+@media (prefers-reduced-motion: no-preference) {
+  .transition-all {
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .transition-colors {
+    transition-property: color, background-color, border-color;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .transition-shadow {
+    transition-property: box-shadow;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+/* Estilos específicos para el footer */
+footer a:hover {
+  transition: color 0.2s ease;
+}
+
+/* Mejoras de accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Focus visible para mejor accesibilidad */
+*:focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 2px;
 }

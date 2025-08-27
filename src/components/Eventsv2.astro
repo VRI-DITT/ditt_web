@@ -1,0 +1,208 @@
+---
+// Events.astro
+import { Calendar, Clock, MapPin } from 'lucide-react';
+
+const upcomingEvents = [
+  {
+    id: 1,
+    title: "Taller de Propiedad Intelectual para Investigadores",
+    date: "25 Enero 2025",
+    time: "09:00 - 17:00",
+    location: "Auditorio Central UNSA",
+    description: "Capacitación integral sobre registro y protección de patentes, modelos de utilidad y marcas.",
+    image: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=500&h=400&fit=crop",
+    category: "Capacitación",
+    status: "Inscripciones abiertas"
+  },
+  {
+    id: 2,
+    title: "Feria de Innovación Tecnológica UNSA 2025",
+    date: "15 Febrero 2025",
+    time: "08:00 - 18:00",
+    location: "Campus Universitario",
+    description: "Exhibición de proyectos innovadores desarrollados por estudiantes e investigadores.",
+    image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&h=400&fit=crop",
+    category: "Feria",
+    status: "Próximamente"
+  },
+  {
+    id: 3,
+    title: "Seminario de Transferencia Tecnológica",
+    date: "5 Marzo 2025",
+    time: "14:00 - 18:00",
+    location: "Centro de Convenciones",
+    description: "Encuentro entre academia e industria para promover la transferencia de tecnología.",
+    image: "https://images.unsplash.com/photo-1591115765373-5207764f72e7?w=500&h=400&fit=crop",
+    category: "Seminario",
+    status: "Próximamente"
+  }
+];
+
+const getCategoryColor = (category: string) => {
+  switch (category.toLowerCase()) {
+    case 'capacitación':
+      return 'bg-blue-600 hover:bg-blue-700';
+    case 'feria':
+      return 'bg-red-800 hover:bg-red-900';
+    case 'seminario':
+      return 'bg-indigo-800 hover:bg-indigo-900';
+    default:
+      return 'bg-gray-600 hover:bg-gray-700';
+  }
+};
+
+const getStatusColor = (status: string) => {
+  if (status === "Inscripciones abiertas") {
+    return 'bg-green-600 hover:bg-green-700';
+  }
+  return 'bg-gray-600 hover:bg-gray-700';
+};
+---
+
+<section id="eventos" class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <span class="inline-block px-4 py-2 bg-indigo-800 text-white rounded-lg text-sm font-medium mb-4">
+        Eventos y Actividades
+      </span>
+      <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
+        Próximos Eventos
+      </h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+        Participa en nuestros eventos especializados en innovación, propiedad intelectual 
+        y transferencia tecnológica. Espacios de aprendizaje y networking para investigadores, 
+        empresarios y emprendedores.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-8 mb-16">
+      {upcomingEvents.map((event) => (
+        <div class="relative bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group">
+          <!-- Imagen de fondo con overlay -->
+          <div class="relative h-64 overflow-hidden">
+            <img
+              src={event.image}
+              alt={event.title}
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+            />
+            <!-- Overlay gradient -->
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+            
+            <!-- Etiquetas en las esquinas -->
+            <div class="absolute top-4 left-4">
+              {event.status === "Inscripciones abiertas" && (
+                <span class={`${getStatusColor(event.status)} text-white text-xs px-3 py-1 rounded-full inline-block`}>
+                  {event.status}
+                </span>
+              )}
+            </div>
+            
+            <div class="absolute top-4 right-4">
+              <span class={`${getCategoryColor(event.category)} text-white text-xs px-3 py-1 rounded-full inline-block`}>
+                {event.category}
+              </span>
+            </div>
+          </div>
+
+          <!-- Contenido de la card -->
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-gray-900 mb-4 leading-tight">
+              {event.title}
+            </h3>
+            
+            <!-- Información de fecha, hora y ubicación -->
+            <div class="space-y-3 mb-4">
+              <div class="flex items-center text-sm text-gray-600">
+                <Calendar className="h-4 w-4 mr-3 text-red-800" />
+                <span>{event.date}</span>
+              </div>
+              <div class="flex items-center text-sm text-gray-600">
+                <Clock className="h-4 w-4 mr-3 text-red-800" />
+                <span>{event.time}</span>
+              </div>
+              <div class="flex items-center text-sm text-gray-600">
+                <MapPin className="h-4 w-4 mr-3 text-red-800" />
+                <span>{event.location}</span>
+              </div>
+            </div>
+
+            <p class="text-gray-600 text-sm mb-6 leading-relaxed">
+              {event.description}
+            </p>
+
+            <!-- Botón de acción -->
+            <button 
+              class={`w-full py-3 rounded-lg font-medium transition-colors duration-200 ${
+                event.status === "Inscripciones abiertas" 
+                  ? "bg-red-800 hover:bg-red-900 text-white" 
+                  : "bg-gray-100 hover:bg-gray-200 text-gray-600 cursor-not-allowed"
+              }`}
+              disabled={event.status === "Próximamente"}
+            >
+              {event.status === "Inscripciones abiertas" ? "Inscribirse" : "Próximamente"}
+            </button>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <!-- Sección adicional de eventos recurrentes -->
+    <div class="bg-white rounded-2xl p-8 shadow-lg">
+      <div class="text-center mb-8">
+        <h3 class="text-2xl font-bold text-gray-900 mb-4">Eventos Recurrentes</h3>
+        <p class="text-gray-600">
+          Actividades regulares que puedes encontrar durante todo el año
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="text-center p-6 bg-gray-50 rounded-xl">
+          <div class="w-16 h-16 bg-red-800 rounded-full flex items-center justify-center mx-auto mb-4">
+            <Calendar className="h-8 w-8 text-white" />
+          </div>
+          <h4 class="font-bold text-gray-900 mb-2">Café Científico DITT</h4>
+          <p class="text-sm text-gray-600 mb-3">
+            Encuentros mensuales informales para discutir tendencias en innovación.
+          </p>
+          <span class="text-xs bg-red-800 text-white px-3 py-1 rounded-full">
+            Primer viernes de cada mes
+          </span>
+        </div>
+        
+        <div class="text-center p-6 bg-gray-50 rounded-xl">
+          <div class="w-16 h-16 bg-indigo-800 rounded-full flex items-center justify-center mx-auto mb-4">
+            <MapPin className="h-8 w-8 text-white" />
+          </div>
+          <h4 class="font-bold text-gray-900 mb-2">Taller PI Básico</h4>
+          <p class="text-sm text-gray-600 mb-3">
+            Introducción a conceptos fundamentales de propiedad intelectual.
+          </p>
+          <span class="text-xs bg-indigo-800 text-white px-3 py-1 rounded-full">
+            Cada 15 días
+          </span>
+        </div>
+        
+        <div class="text-center p-6 bg-gray-50 rounded-xl">
+          <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+            <Clock className="h-8 w-8 text-white" />
+          </div>
+          <h4 class="font-bold text-gray-900 mb-2">Pitch Day Startups</h4>
+          <p class="text-sm text-gray-600 mb-3">
+            Presentación de proyectos de emprendimiento tecnológico.
+          </p>
+          <span class="text-xs bg-green-600 text-white px-3 py-1 rounded-full">
+            Último jueves del mes
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Call to action -->
+    <div class="text-center mt-12">
+      <button class="bg-indigo-800 hover:bg-indigo-900 text-white px-8 py-3 rounded-lg font-medium transition-colors duration-200">
+        Ver calendario completo de eventos
+      </button>
+    </div>
+  </div>
+</section>

@@ -1,18 +1,286 @@
 ---
+import { Calendar, Clock, MapPin, Users, ExternalLink, ArrowRight, Video, BookOpen, Award } from 'lucide-react';
 ---
 
 <section id="eventos" class="py-20 bg-background">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center">
+    <!-- Header de sección -->
+    <div class="text-center mb-16">
       <span class="inline-block px-4 py-2 bg-accent text-accent-foreground rounded-lg text-sm font-medium mb-4">
-        Próximamente
+        Eventos y Actividades
       </span>
       <h2 class="text-3xl lg:text-4xl font-bold text-foreground mb-6">
-        Eventos y Actividades
+        Próximos Eventos
       </h2>
-      <p class="text-xl text-muted-foreground max-w-2xl mx-auto">
-        Sección de eventos en desarrollo. Pronto disponible con calendarios, workshops y actividades académicas.
+      <p class="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+        Participa en nuestros eventos especializados en innovación, propiedad intelectual 
+        y transferencia tecnológica. Espacios de aprendizaje y networking para investigadores, 
+        empresarios y emprendedores.
       </p>
+    </div>
+
+    <!-- Evento destacado -->
+    <div class="mb-16">
+      <div class="bg-gradient-to-r from-primary to-accent rounded-2xl p-8 text-white">
+        <div class="grid lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <div class="inline-block px-3 py-1 bg-white/20 rounded-lg text-sm font-medium mb-4">
+              Evento Destacado
+            </div>
+            <h3 class="text-3xl font-bold mb-4">
+              Workshop Internacional de Propiedad Intelectual 2025
+            </h3>
+            <p class="text-white/90 mb-6 text-lg leading-relaxed">
+              Capacitación especializada con expertos internacionales sobre estrategias 
+              avanzadas de protección, gestión y comercialización de la propiedad intelectual 
+              en el contexto de la cuarta revolución industrial.
+            </p>
+            
+            <div class="grid grid-cols-2 gap-4 mb-6">
+              <div class="flex items-center">
+                <Calendar className="h-5 w-5 mr-3" />
+                <span>25-26 Enero 2025</span>
+              </div>
+              <div class="flex items-center">
+                <Clock className="h-5 w-5 mr-3" />
+                <span>9:00 AM - 6:00 PM</span>
+              </div>
+              <div class="flex items-center">
+                <MapPin className="h-5 w-5 mr-3" />
+                <span>Auditorio UNSA</span>
+              </div>
+              <div class="flex items-center">
+                <Users className="h-5 w-5 mr-3" />
+                <span>200 participantes</span>
+              </div>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row gap-4">
+              <button class="bg-white text-primary hover:bg-gray-100 px-6 py-3 rounded-lg font-medium transition-colors flex items-center justify-center gap-2">
+                Registrarse ahora
+                <ExternalLink className="h-4 w-4" />
+              </button>
+              <button class="border border-white text-white hover:bg-white hover:text-primary px-6 py-3 rounded-lg font-medium transition-colors flex items-center justify-center gap-2">
+                Más información
+                <ArrowRight className="h-4 w-4" />
+              </button>
+            </div>
+          </div>
+          
+          <div class="relative">
+            <img
+              src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&h=400&fit=crop"
+              alt="Workshop de Propiedad Intelectual"
+              class="rounded-xl shadow-2xl w-full h-80 object-cover"
+              loading="lazy"
+            />
+            <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-lg px-3 py-2">
+              <span class="text-sm font-bold text-primary">¡Cupos limitados!</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lista de próximos eventos -->
+    <div class="grid lg:grid-cols-3 gap-8 mb-16">
+      <div class="lg:col-span-2">
+        <h3 class="text-2xl font-bold text-foreground mb-8">Próximos Eventos</h3>
+        
+        <div class="space-y-6">
+          <!-- Seminario Web -->
+          <div class="bg-card border border-border rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300">
+            <div class="flex items-start space-x-4">
+              <div class="w-12 h-12 bg-accent rounded-lg flex items-center justify-center flex-shrink-0">
+                <Video className="h-6 w-6 text-accent-foreground" />
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="inline-block px-2 py-1 bg-accent/10 text-accent rounded text-xs font-medium">
+                    Seminario Web
+                  </span>
+                  <div class="flex items-center text-sm text-muted-foreground">
+                    <Calendar className="h-4 w-4 mr-1" />
+                    5 Febrero 2025
+                  </div>
+                </div>
+                <h4 class="font-bold text-card-foreground mb-2">
+                  Introducción a la Vigilancia Tecnológica para PYMES
+                </h4>
+                <p class="text-sm text-muted-foreground mb-3 leading-relaxed">
+                  Webinar gratuito dirigido a pequeñas y medianas empresas sobre cómo 
+                  implementar estrategias básicas de vigilancia tecnológica.
+                </p>
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center text-xs text-muted-foreground">
+                    <Clock className="h-3 w-3 mr-1" />
+                    3:00 PM - 4:30 PM
+                    <Users className="h-3 w-3 ml-3 mr-1" />
+                    Virtual - Zoom
+                  </div>
+                  <button class="text-accent hover:underline text-sm flex items-center gap-1">
+                    Inscribirse
+                    <ArrowRight className="h-3 w-3" />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Curso Presencial -->
+          <div class="bg-card border border-border rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300">
+            <div class="flex items-start space-x-4">
+              <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                <BookOpen className="h-6 w-6 text-primary-foreground" />
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="inline-block px-2 py-1 bg-primary/10 text-primary rounded text-xs font-medium">
+                    Curso Presencial
+                  </span>
+                  <div class="flex items-center text-sm text-muted-foreground">
+                    <Calendar className="h-4 w-4 mr-1" />
+                    12-14 Febrero 2025
+                  </div>
+                </div>
+                <h4 class="font-bold text-card-foreground mb-2">
+                  Curso Intensivo: Redacción de Patentes
+                </h4>
+                <p class="text-sm text-muted-foreground mb-3 leading-relaxed">
+                  Curso especializado de 3 días para aprender técnicas avanzadas de 
+                  redacción técnica y legal de solicitudes de patente.
+                </p>
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center text-xs text-muted-foreground">
+                    <Clock className="h-3 w-3 mr-1" />
+                    9:00 AM - 5:00 PM
+                    <MapPin className="h-3 w-3 ml-3 mr-1" />
+                    Laboratorio DITT
+                  </div>
+                  <button class="text-primary hover:underline text-sm flex items-center gap-1">
+                    Ver detalles
+                    <ArrowRight className="h-3 w-3" />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feria de Innovación -->
+          <div class="bg-card border border-border rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300">
+            <div class="flex items-start space-x-4">
+              <div class="w-12 h-12 bg-accent rounded-lg flex items-center justify-center flex-shrink-0">
+                <Award className="h-6 w-6 text-accent-foreground" />
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="inline-block px-2 py-1 bg-accent/10 text-accent rounded text-xs font-medium">
+                    Feria de Innovación
+                  </span>
+                  <div class="flex items-center text-sm text-muted-foreground">
+                    <Calendar className="h-4 w-4 mr-1" />
+                    20-22 Marzo 2025
+                  </div>
+                </div>
+                <h4 class="font-bold text-card-foreground mb-2">
+                  EXPO INNOVACIÓN UNSA 2025
+                </h4>
+                <p class="text-sm text-muted-foreground mb-3 leading-relaxed">
+                  Exhibición de proyectos de investigación e innovación desarrollados 
+                  por la comunidad universitaria con potencial de transferencia.
+                </p>
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center text-xs text-muted-foreground">
+                    <Clock className="h-3 w-3 mr-1" />
+                    10:00 AM - 7:00 PM
+                    <MapPin className="h-3 w-3 ml-3 mr-1" />
+                    Campus UNSA
+                  </div>
+                  <button class="text-accent hover:underline text-sm flex items-center gap-1">
+                    Participar
+                    <ArrowRight className="h-3 w-3" />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar con información adicional -->
+      <div>
+        <h3 class="text-xl font-bold text-foreground mb-6">Eventos Recurrentes</h3>
+        
+        <div class="space-y-4 mb-8">
+          <div class="bg-card border border-border rounded-lg p-4">
+            <h4 class="font-bold text-card-foreground mb-2">Café Científico DITT</h4>
+            <p class="text-sm text-muted-foreground mb-2">
+              Encuentros mensuales informales para discutir tendencias en innovación.
+            </p>
+            <div class="flex items-center text-xs text-muted-foreground">
+              <Calendar className="h-3 w-3 mr-1" />
+              Primer viernes de cada mes
+            </div>
+          </div>
+          
+          <div class="bg-card border border-border rounded-lg p-4">
+            <h4 class="font-bold text-card-foreground mb-2">Taller PI Básico</h4>
+            <p class="text-sm text-muted-foreground mb-2">
+              Introducción a conceptos fundamentales de propiedad intelectual.
+            </p>
+            <div class="flex items-center text-xs text-muted-foreground">
+              <Calendar className="h-3 w-3 mr-1" />
+              Cada 15 días
+            </div>
+          </div>
+          
+          <div class="bg-card border border-border rounded-lg p-4">
+            <h4 class="font-bold text-card-foreground mb-2">Pitch Day Startups</h4>
+            <p class="text-sm text-muted-foreground mb-2">
+              Presentación de proyectos de emprendimiento tecnológico.
+            </p>
+            <div class="flex items-center text-xs text-muted-foreground">
+              <Calendar className="h-3 w-3 mr-1" />
+              Último jueves del mes
+            </div>
+          </div>
+        </div>
+
+        <!-- Newsletter subscription -->
+        <div class="bg-primary/5 border border-primary/20 rounded-lg p-6">
+          <h4 class="font-bold text-foreground mb-3">Mantente informado</h4>
+          <p class="text-sm text-muted-foreground mb-4">
+            Suscríbete para recibir notificaciones sobre próximos eventos.
+          </p>
+          <div class="space-y-3">
+            <input
+              type="email"
+              placeholder="tu@email.com"
+              class="w-full px-3 py-2 border border-border rounded-lg bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary"
+            />
+            <button class="w-full bg-primary hover:bg-primary/90 text-primary-foreground px-4 py-2 rounded-lg font-medium transition-colors">
+              Suscribirse
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Call to action -->
+    <div class="text-center">
+      <div class="bg-card border border-border rounded-2xl p-8 shadow-lg">
+        <h3 class="text-2xl font-bold text-card-foreground mb-4">
+          ¿Tienes una propuesta de evento?
+        </h3>
+        <p class="text-muted-foreground mb-6 max-w-2xl mx-auto leading-relaxed">
+          Si eres investigador, empresario o institución interesada en organizar 
+          un evento relacionado con innovación y transferencia tecnológica, contáctanos.
+        </p>
+        <button class="bg-accent hover:bg-accent/90 text-accent-foreground px-8 py-3 rounded-lg font-medium transition-colors flex items-center justify-center gap-2 mx-auto">
+          Proponer evento
+          <ArrowRight className="h-4 w-4" />
+        </button>
+      </div>
     </div>
   </div>
 </section>
