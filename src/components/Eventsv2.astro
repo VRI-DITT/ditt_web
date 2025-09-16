@@ -1,6 +1,6 @@
 ---
 // Events.astro
-import { Calendar, Clock, MapPin } from 'lucide-react';
+import { ArrowRight, Calendar, Users, Clock, ExternalLink, MapPin } from 'lucide-react';
 
 const upcomingEvents = [
   {
@@ -12,7 +12,7 @@ const upcomingEvents = [
     description: "Capacitación integral sobre registro y protección de patentes, modelos de utilidad y marcas.",
     image: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=500&h=400&fit=crop",
     category: "Capacitación",
-    status: "Inscripciones abiertas"
+    status: "Próximamente"
   },
   {
     id: 2,
@@ -62,10 +62,7 @@ const getStatusColor = (status: string) => {
 <section id="eventos" class="py-20 bg-gray-50">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="text-center mb-16">
-      <span class="inline-block px-4 py-2 bg-indigo-800 text-white rounded-lg text-sm font-medium mb-4">
-        Eventos y Actividades
-      </span>
-      <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
+      <h2 class="ttext-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6 leading-tight">
         Próximos Eventos
       </h2>
       <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
@@ -73,6 +70,69 @@ const getStatusColor = (status: string) => {
         y transferencia tecnológica. Espacios de aprendizaje y networking para investigadores, 
         empresarios y emprendedores.
       </p>
+    </div>
+
+    <!-- Evento destacado -->
+    <div class="mb-16">
+      <div class="bg-gradient-to-r from-primary to-accent rounded-2xl p-8 text-white">
+        <div class="grid lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <div class="inline-block px-3 py-1 bg-white/20 rounded-lg text-sm font-medium mb-4">
+              Evento Destacado
+            </div>
+            <h3 class="text-3xl font-bold mb-4">
+              Workshop Internacional de Propiedad Intelectual 2025
+            </h3>
+            <p class="text-white/90 mb-6 text-lg leading-relaxed">
+              Capacitación especializada con expertos internacionales sobre estrategias 
+              avanzadas de protección, gestión y comercialización de la propiedad intelectual 
+              en el contexto de la cuarta revolución industrial.
+            </p>
+            
+            <div class="grid grid-cols-2 gap-4 mb-6">
+              <div class="flex items-center">
+                <Calendar className="h-5 w-5 mr-3" />
+                <span>25-26 Enero 2025</span>
+              </div>
+              <div class="flex items-center">
+                <Clock className="h-5 w-5 mr-3" />
+                <span>9:00 AM - 6:00 PM</span>
+              </div>
+              <div class="flex items-center">
+                <MapPin className="h-5 w-5 mr-3" />
+                <span>Auditorio UNSA</span>
+              </div>
+              <div class="flex items-center">
+                <Users className="h-5 w-5 mr-3" />
+                <span>200 participantes</span>
+              </div>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row gap-4">
+              <button class="bg-white text-primary hover:bg-gray-100 px-6 py-3 rounded-lg font-medium transition-colors flex items-center justify-center gap-2">
+                Registrarse ahora
+                <ExternalLink className="h-4 w-4" />
+              </button>
+              <button class="border border-white text-white hover:bg-white hover:text-primary px-6 py-3 rounded-lg font-medium transition-colors flex items-center justify-center gap-2">
+                Más información
+                <ArrowRight className="h-4 w-4" />
+              </button>
+            </div>
+          </div>
+          
+          <div class="relative">
+            <img
+              src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&h=400&fit=crop"
+              alt="Workshop de Propiedad Intelectual"
+              class="rounded-xl shadow-2xl w-full h-80 object-cover"
+              loading="lazy"
+            />
+            <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-lg px-3 py-2">
+              <span class="text-sm font-bold text-primary">¡Cupos limitados!</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
 
     <div class="grid lg:grid-cols-3 gap-8 mb-16">
@@ -148,7 +208,7 @@ const getStatusColor = (status: string) => {
     </div>
 
     <!-- Sección adicional de eventos recurrentes -->
-    <div class="bg-white rounded-2xl p-8 shadow-lg">
+    <!-- <div class="bg-white rounded-2xl p-8 shadow-lg">
       <div class="text-center mb-8">
         <h3 class="text-2xl font-bold text-gray-900 mb-4">Eventos Recurrentes</h3>
         <p class="text-gray-600">
@@ -196,13 +256,13 @@ const getStatusColor = (status: string) => {
           </span>
         </div>
       </div>
-    </div>
+    </div> -->
 
     <!-- Call to action -->
-    <div class="text-center mt-12">
+    <!-- <div class="text-center mt-12">
       <button class="bg-indigo-800 hover:bg-indigo-900 text-white px-8 py-3 rounded-lg font-medium transition-colors duration-200">
         Ver calendario completo de eventos
       </button>
-    </div>
+    </div> -->
   </div>
 </section>

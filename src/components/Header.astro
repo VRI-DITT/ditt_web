@@ -1,34 +1,27 @@
 ---
 import { Menu, X } from 'lucide-react';
+import DittLogo from '../components/logos/DittLogo';
 ---
 
-<header id="header" class="fixed top-0 w-full z-50 transition-all duration-300 border-b bg-accent border-white/20">
+<header id="header" class="fixed top-0 w-full z-50 transition-all duration-300  ">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex justify-between items-center py-4">
+    <div class="flex justify-between items-center py-5">
       <!-- Logo institucional -->
-      <div class="flex items-center space-x-4">
-        <div class="logo-container flex items-center space-x-2">
-          <div class="w-14 h-14 rounded-lg border-2 flex items-center justify-center bg-primary border-primary">
-            <span class="font-bold text-lg text-primary-foreground">UNSA</span>
-          </div>
-        </div>
-        <div>
-          <h1 class="text-xl font-bold text-white">DITT</h1>
-          <p class="text-sm text-white/90">Dirección de Innovación y Transferencia Tecnológica</p>
-        </div>
-      </div>
+<div class="flex items-center space-x-4">
+  <DittLogo className="w-60 h-auto text-white transition-colors duration-300" />
+</div>
 
       <!-- Desktop Navigation -->
       <nav class="hidden lg:flex items-center space-x-8">
         <a href="#inicio" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Inicio</a>
-        <a href="#quienes-somos" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Quiénes Somos</a>
-        <a href="#unidades" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Unidades</a>
+        <!-- <a href="#quienes-somos" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Quiénes Somos</a> -->
+        <!-- <a href="#unidades" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Unidades</a> -->
         <a href="#servicios" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Servicios</a>
-        <a href="#eventos" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Eventos</a>
         <a href="#noticias" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Noticias</a>
+        <a href="#eventos" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Eventos</a>
         <a href="#contacto" class="font-medium text-white hover:text-primary-foreground/80 transition-colors duration-200">Contacto</a>
         <button class="bg-white hover:bg-gray-100 text-accent px-4 py-2 rounded-lg font-medium transition-colors">
-          Portal DITT
+          Portal VRI
         </button>
       </nav>
 
@@ -82,17 +75,17 @@ import { Menu, X } from 'lucide-react';
         const logoSubtext = header?.querySelector('p');
         const navLinks = header?.querySelectorAll('nav a');
         const portalBtn = header?.querySelector('nav button');
-        
+
         logoText?.classList.remove('text-white');
         logoText?.classList.add('text-gray-900');
         logoSubtext?.classList.remove('text-white/90');
         logoSubtext?.classList.add('text-gray-600');
-        
+
         navLinks?.forEach(link => {
           link.classList.remove('text-white', 'hover:text-primary-foreground/80');
           link.classList.add('text-gray-700', 'hover:text-primary');
         });
-        
+
         portalBtn?.classList.remove('bg-white', 'hover:bg-gray-100', 'text-accent');
         portalBtn?.classList.add('bg-primary', 'hover:bg-primary/90', 'text-primary-foreground');
       } else {
@@ -103,17 +96,17 @@ import { Menu, X } from 'lucide-react';
         const logoSubtext = header?.querySelector('p');
         const navLinks = header?.querySelectorAll('nav a');
         const portalBtn = header?.querySelector('nav button');
-        
+
         logoText?.classList.add('text-white');
         logoText?.classList.remove('text-gray-900');
         logoSubtext?.classList.add('text-white/90');
         logoSubtext?.classList.remove('text-gray-600');
-        
+
         navLinks?.forEach(link => {
           link.classList.add('text-white', 'hover:text-primary-foreground/80');
           link.classList.remove('text-gray-700', 'hover:text-primary');
         });
-        
+
         portalBtn?.classList.add('bg-white', 'hover:bg-gray-100', 'text-accent');
         portalBtn?.classList.remove('bg-primary', 'hover:bg-primary/90', 'text-primary-foreground');
       }
@@ -122,7 +115,7 @@ import { Menu, X } from 'lucide-react';
     // Mobile menu toggle
     function toggleMobileMenu() {
       isMenuOpen = !isMenuOpen;
-      
+
       if (isMenuOpen) {
         mobileMenu?.classList.remove('hidden');
         menuIcon?.classList.add('hidden');
@@ -137,7 +130,7 @@ import { Menu, X } from 'lucide-react';
     // Event listeners
     window.addEventListener('scroll', handleScroll);
     mobileMenuBtn?.addEventListener('click', toggleMobileMenu);
-    
+
     // Close mobile menu when clicking on a link
     mobileMenu?.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
