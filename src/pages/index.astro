@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
-import Hero from '../components/Hero.astro';
+import Hero from '../components/Hero.jsx';
 import News from '../components/News.astro';
 import NewsV2 from '../components/NewsV2.astro';
 import About from '../components/About.astro';
@@ -16,7 +16,7 @@ import Footer from '../components/Footer.astro';
 <Layout title="DITT - Dirección de Innovación y Transferencia Tecnológica | UNSA">
   <!-- <Header /> -->
   <main class="relative">
-    <Hero />
+    <Hero client:load /> 
     <Services />
     <NewsV2 />
     <Eventsv2 />

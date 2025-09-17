@@ -1,10 +1,10 @@
 ---
-import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from "lucide-react";
 ---
 
 <section id="contacto" class="py-16 lg:py-24 bg-muted">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <!-- Header de sección -->
+    <!-- Header -->
     <div class="text-center mb-12 lg:mb-16">
       <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6 leading-tight">
         Conversemos sobre tu proyecto
@@ -16,9 +16,9 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
       </p>
     </div>
 
-    <!-- Formulario y datos de contacto -->
+    <!-- Formulario + info -->
     <div class="grid lg:grid-cols-3 gap-8 lg:gap-12 mb-16">
-      <!-- Formulario de contacto - 2 columnas en desktop -->
+      <!-- Formulario -->
       <div class="lg:col-span-2">
         <div class="bg-card border border-border rounded-2xl p-6 lg:p-10 shadow-lg">
           <div class="mb-8">
@@ -29,7 +29,7 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
               Completa el formulario y nos pondremos en contacto contigo pronto
             </p>
           </div>
-          
+
           <form class="space-y-6">
             <!-- Nombre y apellido -->
             <div class="grid sm:grid-cols-2 gap-4 lg:gap-6">
@@ -38,13 +38,13 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
                   Nombre *
                 </label>
                 <div class="relative">
-                  <User className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+                  <User className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
                   <input
                     type="text"
                     id="firstName"
                     required
-                    class="w-full pl-10 pr-3 py-3 border border-border rounded-lg bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
                     placeholder="Tu nombre"
+                    class="w-full pl-10 pr-3 py-3 border border-border rounded-lg bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary"
                   />
                 </div>
               </div>
@@ -56,8 +56,8 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
                   type="text"
                   id="lastName"
                   required
-                  class="w-full px-3 py-3 border border-border rounded-lg bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
                   placeholder="Tu apellido"
+                  class="w-full px-3 py-3 border border-border rounded-lg bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
@@ -68,13 +68,13 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
                 Correo electrónico *
               </label>
               <div class="relative">
-                <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+                <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
                 <input
                   type="email"
                   id="email"
                   required
-                  class="w-full pl-10 pr-3 py-3 border border-border rounded-lg bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
                   placeholder="tu@ejemplo.com"
+                  class="w-full pl-10 pr-3 py-3 border border-border rounded-lg bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
@@ -85,12 +85,12 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
                 Organización
               </label>
               <div class="relative">
-                <Building className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+                <Building className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
                 <input
                   type="text"
                   id="organization"
-                  class="w-full pl-10 pr-3 py-3 border border-border rounded-lg bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
                   placeholder="Universidad, empresa o institución"
+                  class="w-full pl-10 pr-3 py-3 border border-border rounded-lg bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
@@ -103,7 +103,7 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
               <select
                 id="subject"
                 required
-                class="w-full px-3 py-3 border border-border rounded-lg bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
+                class="w-full px-3 py-3 border border-border rounded-lg bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
               >
                 <option value="">Selecciona un tema</option>
                 <option value="patentes">Registro de patentes</option>
@@ -127,13 +127,13 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
                   id="message"
                   rows="6"
                   required
-                  class="w-full pl-10 pr-3 py-3 border border-border rounded-lg bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent resize-none"
                   placeholder="Cuéntanos sobre tu proyecto o consulta..."
+                  class="w-full pl-10 pr-3 py-3 border border-border rounded-lg bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary resize-none"
                 ></textarea>
               </div>
             </div>
 
-            <!-- Checkbox de privacidad -->
+            <!-- Checkbox -->
             <div class="flex items-start space-x-3">
               <input
                 type="checkbox"
@@ -143,15 +143,14 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
               />
               <label for="privacy" class="text-sm text-muted-foreground leading-relaxed">
                 Acepto el tratamiento de mis datos personales de acuerdo con la 
-                <a href="#" class="text-primary hover:underline">política de privacidad</a> 
-                de la UNSA para fines de contacto y seguimiento de mi consulta.
+                <a href="#" class="hover:underline">política de privacidad</a>.
               </label>
             </div>
 
-            <!-- Botón de envío -->
+            <!-- Botón -->
             <button
               type="submit"
-              class="w-full bg-primary hover:bg-primary/90 text-primary-foreground px-6 py-3 rounded-lg font-medium transition-colors flex items-center justify-center gap-2"
+              class="w-full px-6 py-3 bg-primary text-primary-foreground rounded-lg font-medium transition-colors flex items-center justify-center gap-2 hover:bg-primary/90"
             >
               <Send className="h-4 w-4" />
               Enviar mensaje
@@ -160,13 +159,13 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
         </div>
       </div>
 
-      <!-- Información de contacto - 1 columna en desktop -->
+      <!-- Información -->
       <div class="lg:col-span-1">
         <div class="bg-card border border-border rounded-2xl p-6 lg:p-8 shadow-lg h-fit sticky top-8">
           <h3 class="text-xl lg:text-2xl font-bold text-card-foreground mb-6">
             Información de contacto
           </h3>
-          
+
           <div class="space-y-6">
             <!-- Dirección -->
             <div class="flex items-start space-x-4">
@@ -176,26 +175,10 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
               <div>
                 <h4 class="font-bold text-card-foreground mb-2">Dirección</h4>
                 <p class="text-muted-foreground leading-relaxed">
-                  Francisco Velasco 125<br/>
-                  Parque Industrial<br/>
-                  Arequipa, Perú
+                  Francisco Velasco 125<br/>Parque Industrial<br/>Arequipa, Perú
                 </p>
               </div>
             </div>
-
-            <!-- Teléfono -->
-            <!-- <div class="flex items-start space-x-4">
-              <div class="w-12 h-12 bg-accent rounded-lg flex items-center justify-center flex-shrink-0">
-                <Phone className="h-6 w-6 text-accent-foreground" />
-              </div>
-              <div>
-                <h4 class="font-bold text-card-foreground mb-2">Teléfono</h4>
-                <p class="text-muted-foreground">
-                  +51 54 200000 - Anexo 1030<br/>
-                  +51 54 200000 - Anexo 1031
-                </p>
-              </div>
-            </div> -->
 
             <!-- Email -->
             <div class="flex items-start space-x-4">
@@ -205,8 +188,8 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
               <div>
                 <h4 class="font-bold text-card-foreground mb-2">Correo electrónico</h4>
                 <p class="text-muted-foreground">
-                  <a href="mailto:ditt@unsa.edu.pe" class="hover:text-primary transition-colors">ditt@unsa.edu.pe</a><br/>
-                  <a href="mailto:innovacion@unsa.edu.pe" class="hover:text-primary transition-colors">innovacion@unsa.edu.pe</a>
+                  <a href="mailto:ditt@unsa.edu.pe" class="hover:text-primary">ditt@unsa.edu.pe</a><br/>
+                  <a href="mailto:innovacion@unsa.edu.pe" class="hover:text-primary">innovacion@unsa.edu.pe</a>
                 </p>
               </div>
             </div>
@@ -218,9 +201,7 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
               </div>
               <div>
                 <h4 class="font-bold text-card-foreground mb-2">Horario de atención</h4>
-                <div class="text-muted-foreground space-y-1">
-                  <p>Lunes a viernes: 8:00 AM - 4:00 PM</p>
-                </div>
+                <p class="text-muted-foreground">Lunes a viernes: 8:00 AM - 4:00 PM</p>
               </div>
             </div>
           </div>
@@ -228,39 +209,31 @@ import { MapPin, Phone, Mail, Clock, Send, MessageSquare, Building, User } from 
       </div>
     </div>
 
-    <!-- Mapa grande en la parte inferior -->
+    <!-- Mapa -->
     <div class="bg-card border border-border rounded-2xl p-6 lg:p-8 shadow-lg">
       <div class="mb-6">
-        <h3 class="text-2xl lg:text-3xl font-bold text-card-foreground mb-3">
-          Nuestra ubicación
-        </h3>
-        <p class="text-muted-foreground">
-          Visítanos en nuestra oficina en Parque Industrial
-        </p>
+        <h3 class="text-2xl lg:text-3xl font-bold text-card-foreground mb-3">Nuestra ubicación</h3>
+        <p class="text-muted-foreground">Visítanos en nuestra oficina en Parque Industrial</p>
       </div>
-      
-      <!-- Contenedor del mapa responsive -->
-<div class="aspect-video rounded-lg overflow-hidden mb-4">
-  <iframe
-    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3827.167262390114!2d-71.54661442379653!3d-16.416329438579087!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91424b660448ac11%3A0xf0327f7592573e5d!2sParque%20Cient%C3%ADfico%20Tecnol%C3%B3gico%20Arequipa%20-UNSA!5e0!3m2!1ses!2spe!4v1758033443046!5m2!1ses!2spe"
-    width="100%"
-    height="100%"
-    style="border:0;"
-    allowfullscreen=""
-    loading="lazy"
-    referrerpolicy="no-referrer-when-downgrade"
-  ></iframe>
-</div>
-      
-      <!-- Información adicional debajo del mapa -->
-      <div class="p-4 bg-muted rounded-lg border border-border">
+
+      <div class="aspect-video rounded-lg overflow-hidden mb-4">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3827.167262390114!2d-71.54661442379653!3d-16.416329438579087!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91424b660448ac11%3A0xf0327f7592573e5d!2sParque%20Cient%C3%ADfico%20Tecnol%C3%B3gico%20Arequipa%20-UNSA!5e0!3m2!1ses!2spe!4v1758033443046!5m2!1ses!2spe"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+
+      <div class="p-4 bg-muted rounded-lg border border-border text-center">
         <div class="flex items-center justify-center space-x-2 text-card-foreground">
           <MapPin className="h-5 w-5" />
           <span class="font-medium">Francisco Velasco 125, Arequipa, Perú</span>
         </div>
-        <p class="text-center text-muted-foreground text-sm mt-2">
-          Parque Industrial
-        </p>
+        <p class="text-muted-foreground text-sm mt-2">Parque Industrial</p>
       </div>
     </div>
   </div>

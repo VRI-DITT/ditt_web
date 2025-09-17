@@ -1,5 +1,4 @@
 ---
-// Events.astro
 import { ArrowRight, Calendar, Users, Clock, ExternalLink, MapPin } from 'lucide-react';
 
 const upcomingEvents = [
@@ -41,31 +40,31 @@ const upcomingEvents = [
 const getCategoryColor = (category: string) => {
   switch (category.toLowerCase()) {
     case 'capacitación':
-      return 'bg-blue-600 hover:bg-blue-700';
+      return 'bg-primary text-primary-foreground';
     case 'feria':
-      return 'bg-red-800 hover:bg-red-900';
+      return 'bg-accent text-accent-foreground';
     case 'seminario':
-      return 'bg-indigo-800 hover:bg-indigo-900';
+      return 'bg-muted text-foreground';
     default:
-      return 'bg-gray-600 hover:bg-gray-700';
+      return 'bg-secondary text-secondary-foreground';
   }
 };
 
 const getStatusColor = (status: string) => {
   if (status === "Inscripciones abiertas") {
-    return 'bg-green-600 hover:bg-green-700';
+    return 'bg-primary text-primary-foreground';
   }
-  return 'bg-gray-600 hover:bg-gray-700';
+  return 'bg-secondary text-secondary-foreground';
 };
 ---
 
-<section id="eventos" class="py-20 bg-gray-50">
+<section id="eventos" class="py-20 bg-secondary">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="text-center mb-16">
-      <h2 class="ttext-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6 leading-tight">
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6 leading-tight">
         Próximos Eventos
       </h2>
-      <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+      <p class="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
         Participa en nuestros eventos especializados en innovación, propiedad intelectual 
         y transferencia tecnológica. Espacios de aprendizaje y networking para investigadores, 
         empresarios y emprendedores.
@@ -85,35 +84,34 @@ const getStatusColor = (status: string) => {
             </h3>
             <p class="text-white/90 mb-6 text-lg leading-relaxed">
               Capacitación especializada con expertos internacionales sobre estrategias 
-              avanzadas de protección, gestión y comercialización de la propiedad intelectual 
-              en el contexto de la cuarta revolución industrial.
+              avanzadas de protección, gestión y comercialización de la propiedad intelectual.
             </p>
             
-            <div class="grid grid-cols-2 gap-4 mb-6">
+            <div class="grid grid-cols-2 gap-4 mb-6 text-sm">
               <div class="flex items-center">
-                <Calendar className="h-5 w-5 mr-3" />
+                <Calendar className="h-5 w-5 mr-2" />
                 <span>25-26 Enero 2025</span>
               </div>
               <div class="flex items-center">
-                <Clock className="h-5 w-5 mr-3" />
+                <Clock className="h-5 w-5 mr-2" />
                 <span>9:00 AM - 6:00 PM</span>
               </div>
               <div class="flex items-center">
-                <MapPin className="h-5 w-5 mr-3" />
+                <MapPin className="h-5 w-5 mr-2" />
                 <span>Auditorio UNSA</span>
               </div>
               <div class="flex items-center">
-                <Users className="h-5 w-5 mr-3" />
+                <Users className="h-5 w-5 mr-2" />
                 <span>200 participantes</span>
               </div>
             </div>
             
             <div class="flex flex-col sm:flex-row gap-4">
-              <button class="bg-white text-primary hover:bg-gray-100 px-6 py-3 rounded-lg font-medium transition-colors flex items-center justify-center gap-2">
+              <button class="bg-white text-primary hover:bg-gray-100 px-6 py-3 rounded-lg font-medium flex items-center justify-center gap-2 transition-colors">
                 Registrarse ahora
                 <ExternalLink className="h-4 w-4" />
               </button>
-              <button class="border border-white text-white hover:bg-white hover:text-primary px-6 py-3 rounded-lg font-medium transition-colors flex items-center justify-center gap-2">
+              <button class="border border-white text-white hover:bg-white hover:text-primary px-6 py-3 rounded-lg font-medium flex items-center justify-center gap-2 transition-colors">
                 Más información
                 <ArrowRight className="h-4 w-4" />
               </button>
@@ -135,10 +133,10 @@ const getStatusColor = (status: string) => {
       </div>
     </div>
 
-    <div class="grid lg:grid-cols-3 gap-8 mb-16">
+    <!-- Cards de próximos eventos -->
+    <div class="grid lg:grid-cols-3 gap-8">
       {upcomingEvents.map((event) => (
-        <div class="relative bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group">
-          <!-- Imagen de fondo con overlay -->
+        <div class="relative bg-card rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all group">
           <div class="relative h-64 overflow-hidden">
             <img
               src={event.image}
@@ -146,59 +144,54 @@ const getStatusColor = (status: string) => {
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               loading="lazy"
             />
-            <!-- Overlay gradient -->
             <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
             
-            <!-- Etiquetas en las esquinas -->
             <div class="absolute top-4 left-4">
-              {event.status === "Inscripciones abiertas" && (
-                <span class={`${getStatusColor(event.status)} text-white text-xs px-3 py-1 rounded-full inline-block`}>
+              {event.status && (
+                <span class={`${getStatusColor(event.status)} text-xs px-3 py-1 rounded-full inline-block`}>
                   {event.status}
                 </span>
               )}
             </div>
             
             <div class="absolute top-4 right-4">
-              <span class={`${getCategoryColor(event.category)} text-white text-xs px-3 py-1 rounded-full inline-block`}>
+              <span class={`${getCategoryColor(event.category)} text-xs px-3 py-1 rounded-full inline-block`}>
                 {event.category}
               </span>
             </div>
           </div>
 
-          <!-- Contenido de la card -->
           <div class="p-6">
-            <h3 class="text-xl font-bold text-gray-900 mb-4 leading-tight">
+            <h3 class="text-xl font-bold text-foreground mb-4 leading-tight">
               {event.title}
             </h3>
             
-            <!-- Información de fecha, hora y ubicación -->
-            <div class="space-y-3 mb-4">
-              <div class="flex items-center text-sm text-gray-600">
-                <Calendar className="h-4 w-4 mr-3 text-red-800" />
+            <div class="space-y-2 mb-4 text-sm text-muted-foreground">
+              <div class="flex items-center">
+                <Calendar className="h-4 w-4 mr-2 text-primary" />
                 <span>{event.date}</span>
               </div>
-              <div class="flex items-center text-sm text-gray-600">
-                <Clock className="h-4 w-4 mr-3 text-red-800" />
+              <div class="flex items-center">
+                <Clock className="h-4 w-4 mr-2 text-primary" />
                 <span>{event.time}</span>
               </div>
-              <div class="flex items-center text-sm text-gray-600">
-                <MapPin className="h-4 w-4 mr-3 text-red-800" />
+              <div class="flex items-center">
+                <MapPin className="h-4 w-4 mr-2 text-primary" />
                 <span>{event.location}</span>
               </div>
             </div>
 
-            <p class="text-gray-600 text-sm mb-6 leading-relaxed">
+            <p class="text-muted-foreground text-sm mb-6 leading-relaxed">
               {event.description}
             </p>
 
-            <!-- Botón de acción -->
             <button 
-              class={`w-full py-3 rounded-lg font-medium transition-colors duration-200 ${
+              class={`w-full py-3 rounded-lg font-medium transition-colors ${
                 event.status === "Inscripciones abiertas" 
-                  ? "bg-red-800 hover:bg-red-900 text-white" 
-                  : "bg-gray-100 hover:bg-gray-200 text-gray-600 cursor-not-allowed"
+                  ? "bg-primary text-primary-foreground hover:opacity-90" 
+                  : "bg-muted text-muted-foreground cursor-not-allowed"
               }`}
-              disabled={event.status === "Próximamente"}
+              disabled={event.status !== "Inscripciones abiertas"}
             >
               {event.status === "Inscripciones abiertas" ? "Inscribirse" : "Próximamente"}
             </button>
@@ -206,63 +199,5 @@ const getStatusColor = (status: string) => {
         </div>
       ))}
     </div>
-
-    <!-- Sección adicional de eventos recurrentes -->
-    <!-- <div class="bg-white rounded-2xl p-8 shadow-lg">
-      <div class="text-center mb-8">
-        <h3 class="text-2xl font-bold text-gray-900 mb-4">Eventos Recurrentes</h3>
-        <p class="text-gray-600">
-          Actividades regulares que puedes encontrar durante todo el año
-        </p>
-      </div>
-      
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="text-center p-6 bg-gray-50 rounded-xl">
-          <div class="w-16 h-16 bg-red-800 rounded-full flex items-center justify-center mx-auto mb-4">
-            <Calendar className="h-8 w-8 text-white" />
-          </div>
-          <h4 class="font-bold text-gray-900 mb-2">Café Científico DITT</h4>
-          <p class="text-sm text-gray-600 mb-3">
-            Encuentros mensuales informales para discutir tendencias en innovación.
-          </p>
-          <span class="text-xs bg-red-800 text-white px-3 py-1 rounded-full">
-            Primer viernes de cada mes
-          </span>
-        </div>
-        
-        <div class="text-center p-6 bg-gray-50 rounded-xl">
-          <div class="w-16 h-16 bg-indigo-800 rounded-full flex items-center justify-center mx-auto mb-4">
-            <MapPin className="h-8 w-8 text-white" />
-          </div>
-          <h4 class="font-bold text-gray-900 mb-2">Taller PI Básico</h4>
-          <p class="text-sm text-gray-600 mb-3">
-            Introducción a conceptos fundamentales de propiedad intelectual.
-          </p>
-          <span class="text-xs bg-indigo-800 text-white px-3 py-1 rounded-full">
-            Cada 15 días
-          </span>
-        </div>
-        
-        <div class="text-center p-6 bg-gray-50 rounded-xl">
-          <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
-            <Clock className="h-8 w-8 text-white" />
-          </div>
-          <h4 class="font-bold text-gray-900 mb-2">Pitch Day Startups</h4>
-          <p class="text-sm text-gray-600 mb-3">
-            Presentación de proyectos de emprendimiento tecnológico.
-          </p>
-          <span class="text-xs bg-green-600 text-white px-3 py-1 rounded-full">
-            Último jueves del mes
-          </span>
-        </div>
-      </div>
-    </div> -->
-
-    <!-- Call to action -->
-    <!-- <div class="text-center mt-12">
-      <button class="bg-indigo-800 hover:bg-indigo-900 text-white px-8 py-3 rounded-lg font-medium transition-colors duration-200">
-        Ver calendario completo de eventos
-      </button>
-    </div> -->
   </div>
 </section>

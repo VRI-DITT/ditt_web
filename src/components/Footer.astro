@@ -1,51 +1,50 @@
 ---
-// Footer.astro
 import { Facebook, Instagram, Twitter, Globe, Youtube } from 'lucide-react';
 ---
 
-<footer class="bg-gray-900 text-white py-8">
-  <div class="container mx-auto px-4">
-    <!-- Social Media Icons -->
-    <div class="flex justify-center space-x-4 mb-6">
-      <a href="#" class="bg-white text-gray-900 p-3 rounded-full hover:bg-gray-100 transition-colors">
+<footer class="bg-accent text-accent-foreground py-12">
+  <div class="container mx-auto px-6">
+    <!-- Sección de íconos sociales -->
+    <div class="flex justify-center space-x-5 mb-8">
+      <a href="#" class="p-3 rounded-full bg-primary text-primary-foreground hover:bg-primary/90 transition-colors">
         <Facebook size={20} />
       </a>
-      <a href="#" class="bg-white text-gray-900 p-3 rounded-full hover:bg-gray-100 transition-colors">
+      <a href="#" class="p-3 rounded-full bg-primary text-primary-foreground hover:bg-primary/90 transition-colors">
         <Instagram size={20} />
       </a>
-      <a href="#" class="bg-white text-gray-900 p-3 rounded-full hover:bg-gray-100 transition-colors">
+      <a href="#" class="p-3 rounded-full bg-primary text-primary-foreground hover:bg-primary/90 transition-colors">
         <Twitter size={20} />
       </a>
-      <a href="#" class="bg-white text-gray-900 p-3 rounded-full hover:bg-gray-100 transition-colors">
+      <a href="#" class="p-3 rounded-full bg-primary text-primary-foreground hover:bg-primary/90 transition-colors">
         <Globe size={20} />
       </a>
-      <a href="#" class="bg-white text-gray-900 p-3 rounded-full hover:bg-gray-100 transition-colors">
+      <a href="#" class="p-3 rounded-full bg-primary text-primary-foreground hover:bg-primary/90 transition-colors">
         <Youtube size={20} />
       </a>
     </div>
 
-    <!-- Navigation Links -->
-    <div class="flex justify-center space-x-8 mb-6">
-      <a href="/" class="text-gray-300 hover:text-white transition-colors text-sm">
-        Home
+    <!-- Enlaces de navegación -->
+    <nav class="flex justify-center flex-wrap gap-6 mb-6">
+      <a href="/" class="text-muted-foreground hover:text-white transition-colors text-sm font-medium">
+        Inicio
       </a>
-      <a href="/news" class="text-gray-300 hover:text-white transition-colors text-sm">
-        News
+      <a href="/news" class="text-muted-foreground hover:text-white transition-colors text-sm font-medium">
+        Noticias
       </a>
-      <a href="/about" class="text-gray-300 hover:text-white transition-colors text-sm">
-        About
+      <a href="/about" class="text-muted-foreground hover:text-white transition-colors text-sm font-medium">
+        Nosotros
       </a>
-      <a href="/contact" class="text-gray-300 hover:text-white transition-colors text-sm">
-        Contact Us
+      <a href="/contact" class="text-muted-foreground hover:text-white transition-colors text-sm font-medium">
+        Contacto
       </a>
-      <a href="/team" class="text-gray-300 hover:text-white transition-colors text-sm">
-        Our Team
+      <a href="/team" class="text-muted-foreground hover:text-white transition-colors text-sm font-medium">
+        Equipo
       </a>
-    </div>
+    </nav>
 
     <!-- Copyright -->
-    <div class="text-center text-gray-400 text-xs">
-      Copyright ©2025: E-K
+    <div class="text-center text-muted-foreground text-xs">
+      © {new Date().getFullYear()} Dirección de Innovación y Transferencia Tecnológica - UNSA
     </div>
   </div>
 </footer>
