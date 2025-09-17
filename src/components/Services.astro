@@ -6,9 +6,6 @@ import { FileText, Search, TrendingUp, Lightbulb, Users, Building, Globe, Databa
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <!-- Header de sección -->
     <div class="text-center mb-16">
-      <!-- <span class="inline-block px-4 py-2 bg-primary text-primary-foreground rounded-lg text-sm font-medium mb-4">
-        Nuestros Servicios
-      </span> -->
       <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6 leading-tight">
         Servicios Especializados
       </h2>
@@ -23,24 +20,24 @@ import { FileText, Search, TrendingUp, Lightbulb, Users, Building, Globe, Databa
 
       <!-- Laboratorio de Innovación -->
       <div class="group bg-card rounded-xl">
-        <div class="flex flex-col lg:flex-row min-h-[400px]">
+        <div class="flex flex-col lg:flex-row min-h-[320px]">
           <!-- Contenido a la izquierda - Con padding interno -->
-          <div class="w-full lg:w-1/2 flex flex-col justify-center p-8 lg:p-12 order-2 lg:order-1">
-            <div class="mb-6">
-              <h3 class="text-2xl lg:text-3xl font-bold text-card-foreground mb-3">
+          <div class="w-full lg:w-1/2 flex flex-col justify-center p-6 lg:p-8 order-2 lg:order-1">
+            <div class="mb-4">
+              <h3 class="text-2xl lg:text-3xl font-bold text-card-foreground mb-2">
                 Laboratorio de Innovación
               </h3>
               <p class="text-lg text-muted-foreground">Inteligencia competitiva y desarrollo</p>
             </div>
             
-            <p class="text-muted-foreground mb-8 leading-relaxed text-base lg:text-lg">
+            <p class="text-muted-foreground mb-6 leading-relaxed text-base">
               Espacio de experimentación y desarrollo tecnológico con clubes de innovación, 
               mentorías, capacitaciones y vinculación con incubadoras y redes especializadas.
             </p>
             
-            <div class="flex flex-col gap-6">
+            <div class="flex flex-col gap-4">
               <div class="flex flex-wrap items-center gap-4">
-                <span class="text-sm font-medium text-accent bg-accent/10 px-4 py-2 rounded-lg">
+                <span class="text-sm font-medium text-accent bg-accent/10 px-3 py-1 rounded-lg">
                   20+ proyectos activos
                 </span>
                 <span class="text-sm text-muted-foreground">
@@ -49,7 +46,7 @@ import { FileText, Search, TrendingUp, Lightbulb, Users, Building, Globe, Databa
               </div>
               <a 
                 href="/laboratorio-innovacion" 
-                class="bg-accent hover:bg-accent/90 text-accent-foreground px-6 py-3 rounded-lg font-medium transition-colors flex items-center gap-2 group-hover:gap-3 w-fit"
+                class="bg-accent hover:bg-accent/90 text-accent-foreground px-5 py-2 rounded-lg font-medium transition-colors flex items-center gap-2 group-hover:gap-3 w-fit"
               >
                 Conocer más
                 <ExternalLink className="h-4 w-4" />
@@ -57,47 +54,81 @@ import { FileText, Search, TrendingUp, Lightbulb, Users, Building, Globe, Databa
             </div>
           </div>
           
-          <!-- Imagen a la derecha - Ocupa la mitad del card -->
-          <div class="w-full lg:w-1/2 h-64 lg:h-auto order-1 lg:order-2">
-            <img 
-              src="https://www.unsa.edu.pe/wp-content/uploads/2023/09/IMG_8386-scaled.jpg" 
-              alt="Laboratorio de Innovación - Tecnología y desarrollo"
-              class="w-full h-full object-cover rounded-xl"
-            />
+          <!-- Grid de 4 imágenes a la derecha -->
+          <div class="w-full lg:w-1/2 h-64 lg:h-auto order-1 lg:order-2 p-3">
+            <div class="grid grid-cols-2 gap-3 h-full">
+              <img 
+                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80" 
+                alt="Investigación científica"
+                class="w-full h-full object-cover rounded-lg"
+              />
+              <img 
+                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80" 
+                alt="Investigación científica"
+                class="w-full h-full object-cover rounded-lg"
+              />
+              <img 
+                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80" 
+                alt="Investigación científica"
+                class="w-full h-full object-cover rounded-lg"
+              />
+              <img 
+                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80" 
+                alt="Investigación científica"
+                class="w-full h-full object-cover rounded-lg"
+              />
+            </div>
           </div>
         </div>
       </div>
 
       <!-- Registro de Propiedad Intelectual -->
       <div class="group bg-card">
-        <div class="flex flex-col lg:flex-row min-h-[400px]">
-          <!-- Imagen a la izquierda - Ocupa la mitad del card -->
-          <div class="w-full lg:w-1/2 h-64 lg:h-auto">
-            <img 
-              src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-              alt="Protección de Propiedad Intelectual - Documentos legales y patentes"
-              class="w-full h-full object-cover rounded-xl"
-            />
+        <div class="flex flex-col lg:flex-row min-h-[320px]">
+          <!-- Grid de 4 imágenes a la izquierda -->
+          <div class="w-full lg:w-1/2 h-64 lg:h-auto p-3">
+            <div class="grid grid-cols-2 gap-3 h-full">
+              <img 
+                src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=600&q=80" 
+                alt="Documentos legales"
+                class="w-full h-full object-cover rounded-lg"
+              />
+              <img 
+                src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&q=80" 
+                alt="Patentes y registro"
+                class="w-full h-full object-cover rounded-lg"
+              />
+              <img 
+                src="https://images.unsplash.com/photo-1436450412740-6b988f486c6b?auto=format&fit=crop&w=600&q=80" 
+                alt="Protección intelectual"
+                class="w-full h-full object-cover rounded-lg"
+              />
+              <img 
+                src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=600&q=80" 
+                alt="Documentos legales"
+                class="w-full h-full object-cover rounded-lg"
+              />
+            </div>
           </div>
           
           <!-- Contenido a la derecha - Con padding interno -->
-          <div class="w-full lg:w-1/2 flex flex-col justify-center p-8 lg:p-12">
-            <div class="mb-6">
-              <h3 class="text-2xl lg:text-3xl font-bold text-card-foreground mb-3">
+          <div class="w-full lg:w-1/2 flex flex-col justify-center p-6 lg:p-8">
+            <div class="mb-4">
+              <h3 class="text-2xl lg:text-3xl font-bold text-card-foreground mb-2">
                 Registro de Propiedad Intelectual
               </h3>
               <p class="text-lg text-muted-foreground">Protección integral de innovaciones</p>
             </div>
             
-            <p class="text-muted-foreground mb-8 leading-relaxed text-base lg:text-lg">
+            <p class="text-muted-foreground mb-6 leading-relaxed text-base">
               Asesoramiento completo para el registro y protección de patentes, modelos de utilidad, 
               diseños industriales y derechos de autor. Garantizamos la protección efectiva de 
               tus desarrollos tecnológicos.
             </p>
             
-            <div class="flex flex-col gap-6">
+            <div class="flex flex-col gap-4">
               <div class="flex flex-wrap items-center gap-4">
-                <span class="text-sm font-medium text-primary bg-primary/10 px-4 py-2 rounded-lg">
+                <span class="text-sm font-medium text-primary bg-primary/10 px-3 py-1 rounded-lg">
                   50+ patentes registradas
                 </span>
                 <span class="text-sm text-muted-foreground">
@@ -106,7 +137,7 @@ import { FileText, Search, TrendingUp, Lightbulb, Users, Building, Globe, Databa
               </div>
               <a 
                 href="/propiedad-intelectual" 
-                class="bg-accent hover:bg-accent/90 text-accent-foreground px-6 py-3 rounded-lg font-medium transition-colors flex items-center gap-2 group-hover:gap-3 w-fit"
+                class="bg-accent hover:bg-accent/90 text-accent-foreground px-5 py-2 rounded-lg font-medium transition-colors flex items-center gap-2 group-hover:gap-3 w-fit"
               >
                 Conocer más
                 <ExternalLink className="h-4 w-4" />
@@ -128,90 +159,87 @@ import { FileText, Search, TrendingUp, Lightbulb, Users, Building, Globe, Databa
         </p>
       </div>
 
-      <div class="">
-        <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-8">
-          <!-- SIRI UNSA -->
-          <div class="group text-center">
-            <div class="flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-              <Users className="h-12 w-12 text-gray-700" />
-            </div>
-            <h4 class="font-bold mb-2 text-lg bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent">
-              SIRI UNSA
-            </h4>
-            <p class="text-sm text-muted-foreground mb-4 leading-relaxed">
-              Registro de actividades académicas y producción científica
-            </p>
-            <a 
-              href="#" 
-              class="inline-flex items-center text-blue-700 hover:text-blue-800 text-sm font-medium px-4 py-2 rounded-lg bg-blue-50 hover:bg-blue-100 transition-colors gap-2 group-hover:gap-3"
-            >
-              Acceder
-              <ArrowRight className="h-3 w-3" />
-            </a>
+      <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-8">
+        <!-- SIRI UNSA -->
+        <div class="group text-center bg-white rounded-xl p-6 border border-gray-100 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+          <div class="flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+            <Users className="h-12 w-12 text-gray-700" />
           </div>
+          <h4 class="font-bold mb-2 text-lg bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent">
+            SIRI UNSA
+          </h4>
+          <p class="text-sm text-muted-foreground mb-4 leading-relaxed">
+            Registro de actividades académicas y producción científica
+          </p>
+          <a 
+            href="#" 
+            class="inline-flex items-center text-blue-700 hover:text-blue-800 text-sm font-medium px-4 py-2 rounded-lg bg-blue-50 hover:bg-blue-100 transition-colors gap-2 group-hover:gap-3"
+          >
+            Acceder
+            <ArrowRight className="h-3 w-3" />
+          </a>
+        </div>
 
-          <!-- CRIS UNSA -->
-          <div class="group text-center">
-            <div class="flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-              <Database className="h-12 w-12 text-gray-700" />
-            </div>
-            <h4 class="font-bold mb-2 text-lg bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 bg-clip-text text-transparent">
-              CRIS UNSA
-            </h4>
-            <p class="text-sm text-muted-foreground mb-4 leading-relaxed">
-              Gestión y visibilidad de producción científica institucional
-            </p>
-            <a 
-              href="#" 
-              class="inline-flex items-center text-teal-700 hover:text-teal-800 text-sm font-medium px-4 py-2 rounded-lg bg-teal-50 hover:bg-teal-100 transition-colors gap-2 group-hover:gap-3"
-            >
-              Acceder
-              <ArrowRight className="h-3 w-3" />
-            </a>
+        <!-- CRIS UNSA -->
+        <div class="group text-center bg-white rounded-xl p-6 border border-gray-100 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+          <div class="flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+            <Database className="h-12 w-12 text-gray-700" />
           </div>
+          <h4 class="font-bold mb-2 text-lg bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 bg-clip-text text-transparent">
+            CRIS UNSA
+          </h4>
+          <p class="text-sm text-muted-foreground mb-4 leading-relaxed">
+            Gestión y visibilidad de producción científica institucional
+          </p>
+          <a 
+            href="#" 
+            class="inline-flex items-center text-teal-700 hover:text-teal-800 text-sm font-medium px-4 py-2 rounded-lg bg-teal-50 hover:bg-teal-100 transition-colors gap-2 group-hover:gap-3"
+          >
+            Acceder
+            <ArrowRight className="h-3 w-3" />
+          </a>
+        </div>
 
-          <!-- Catálogo de Proyectos -->
-          <div class="group text-center">
-            <div class="flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-              <TrendingUp className="h-12 w-12 text-gray-700" />
-            </div>
-            <h4 class="font-bold mb-2 text-lg bg-gradient-to-r from-orange-600 via-red-600 to-pink-600 bg-clip-text text-transparent">
-              Catálogo I+D+i
-            </h4>
-            <p class="text-sm text-muted-foreground mb-4 leading-relaxed">
-              Proyectos de investigación y tecnologías con potencial comercial
-            </p>
-            <a 
-              href="#" 
-              class="inline-flex items-center text-orange-700 hover:text-orange-800 text-sm font-medium px-4 py-2 rounded-lg bg-orange-50 hover:bg-orange-100 transition-colors gap-2 group-hover:gap-3"
-            >
-              Explorar
-              <ArrowRight className="h-3 w-3" />
-            </a>
+        <!-- Catálogo de Proyectos -->
+        <div class="group text-center bg-white rounded-xl p-6 border border-gray-100 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+          <div class="flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+            <TrendingUp className="h-12 w-12 text-gray-700" />
           </div>
+          <h4 class="font-bold mb-2 text-lg bg-gradient-to-r from-orange-600 via-red-600 to-pink-600 bg-clip-text text-transparent">
+            Catálogo I+D+i
+          </h4>
+          <p class="text-sm text-muted-foreground mb-4 leading-relaxed">
+            Proyectos de investigación y tecnologías con potencial comercial
+          </p>
+          <a 
+            href="#" 
+            class="inline-flex items-center text-orange-700 hover:text-orange-800 text-sm font-medium px-4 py-2 rounded-lg bg-orange-50 hover:bg-orange-100 transition-colors gap-2 group-hover:gap-3"
+          >
+            Explorar
+            <ArrowRight className="h-3 w-3" />
+          </a>
+        </div>
 
-          <!-- InnoLab -->
-          <div class="group text-center">
-            <div class="flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-              <Globe className="h-12 w-12 text-gray-700" />
-            </div>
-            <h4 class="font-bold mb-2 text-lg bg-gradient-to-r from-violet-600 via-purple-600 to-fuchsia-600 bg-clip-text text-transparent">
-              InnoLab
-            </h4>
-            <p class="text-sm text-muted-foreground mb-4 leading-relaxed">
-              Experimentación con IoT, dispositivos móviles y metaverso
-            </p>
-            <a 
-              href="#" 
-              class="inline-flex items-center text-purple-700 hover:text-purple-800 text-sm font-medium px-4 py-2 rounded-lg bg-purple-50 hover:bg-purple-100 transition-colors gap-2 group-hover:gap-3"
-            >
-              Ingresar
-              <ArrowRight className="h-3 w-3" />
-            </a>
+        <!-- InnoLab -->
+        <div class="group text-center bg-white rounded-xl p-6 border border-gray-100 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+          <div class="flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+            <Globe className="h-12 w-12 text-gray-700" />
           </div>
+          <h4 class="font-bold mb-2 text-lg bg-gradient-to-r from-violet-600 via-purple-600 to-fuchsia-600 bg-clip-text text-transparent">
+            InnoLab
+          </h4>
+          <p class="text-sm text-muted-foreground mb-4 leading-relaxed">
+            Experimentación con IoT, dispositivos móviles y metaverso
+          </p>
+          <a 
+            href="#" 
+            class="inline-flex items-center text-purple-700 hover:text-purple-800 text-sm font-medium px-4 py-2 rounded-lg bg-purple-50 hover:bg-purple-100 transition-colors gap-2 group-hover:gap-3"
+          >
+            Ingresar
+            <ArrowRight className="h-3 w-3" />
+          </a>
         </div>
       </div>
     </div>
-   
   </div>
 </section>
