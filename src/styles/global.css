@@ -4,47 +4,66 @@
 
 :root {
   /* Base */
-  --font-size: 16px;
+  --font-size: 14px;
   --background: #ffffff;
-  --foreground: #1a1a1a;
+  --foreground: #343A40; /* Cambiado de negro a gris oscuro para mejor legibilidad */
 
-  /* Colores principales */
-  --primary: #9D1B2B; /* Rojo institucional */
+  /* Colores principales - Usando tu marca #5E151D */
+  --primary: #5E151D; /* Tu color principal de marca */
   --primary-foreground: #ffffff;
+  --primary-hover: #8B2635; /* Versión más clara para hover */
 
-  --accent: #141E42; /* Azul institucional */
+  /* Color secundario (negro como solicitaste) */
+  --accent: #000000; /* Negro como color secundario */
   --accent-foreground: #ffffff;
+  --accent-hover: #343A40; /* Gris oscuro para hover del negro */
 
-  /* Tonos neutros */
-  --secondary: #f4f5f7;
-  --secondary-foreground: #333333;
-  --muted: #f5f5f5;
-  --muted-foreground: #666666;
+  /* Tonos neutros optimizados */
+  --secondary: #F8F9FA; /* Gris muy claro para secciones alternas */
+  --secondary-foreground: #343A40;
+  --muted: #F8F9FA; /* Consistente con secondary */
+  --muted-foreground: #6C757D; /* Gris medio para texto secundario */
 
+  /* Cards y elementos */
+  --card: #ffffff;
+  --card-foreground: #343A40;
+  
   /* Alertas y estados */
-  --destructive: #d4183d;
+  --destructive: #DC3545;
   --destructive-foreground: #ffffff;
+  --success: #28A745;
+  --success-foreground: #ffffff;
+  --warning: #FFC107;
+  --warning-foreground: #000000;
+  --info: #17A2B8;
+  --info-foreground: #ffffff;
 
-  /* Bordes, inputs y extras */
-  --border: rgba(0, 0, 0, 0.08);
-  --input: transparent;
-  --input-background: #f3f3f5;
+  /* Bordes y elementos de interfaz */
+  --border: #E9ECEF; /* Borde principal */
+  --border-light: #DEE2E6; /* Borde más sutil */
+  --input: #E9ECEF;
+  --input-background: #ffffff;
   --switch-background: #cbced4;
-  --ring: var(--primary);
+  --ring: var(--primary); /* Usar color primario para focus */
 
   /* Tipografía */
   --font-weight-medium: 500;
   --font-weight-normal: 400;
+  
+  /* Sombras */
+  --shadow-subtle: 0px 2px 8px rgba(94, 21, 29, 0.12);
+  --shadow-emphasis: 0px 8px 24px rgba(94, 21, 29, 0.18);
+  --shadow-header: 0px 2px 10px rgba(0, 0, 0, 0.08);
 
   /* Radio */
-  --radius: 0.75rem; /* Más redondeado y moderno */
+  --radius: 0.75rem;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-card: #ffffff;
-  --color-card-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
   --color-popover: #ffffff;
   --color-popover-foreground: var(--foreground);
 
@@ -83,90 +102,255 @@ html {
   color: var(--color-foreground);
 }
 
-/* Formularios */
-input, textarea, select {
-  border-radius: var(--radius-md);
-  border: 1px solid var(--color-border);
-  background: var(--color-input-background);
-  padding: 0.5rem 0.75rem;
-  transition: all 0.2s ease;
+/* Botones optimizados */
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border: none;
+  transition: all 0.3s ease;
 }
 
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.btn-accent {
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+  transition: all 0.3s ease;
+}
+
+.btn-accent:hover {
+  background-color: var(--accent-hover);
+}
+
+/* Enlaces optimizados */
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--primary-hover);
+}
+
+/* Cards con sombras optimizadas */
+.card-shadow {
+  box-shadow: var(--shadow-subtle);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card-shadow:hover {
+  box-shadow: var(--shadow-emphasis);
+  transform: translateY(-2px);
+}
+
+/* Inputs y formularios */
 input:focus, textarea:focus, select:focus {
-  box-shadow: 0 0 0 3px var(--color-ring);
+  box-shadow: 0 0 0 3px rgba(94, 21, 29, 0.12);
   outline: none;
   border-color: var(--primary);
 }
 
-/* Botones */
-button, .btn {
-  align-items: center;
-  justify-content: center;
-  border-radius: var(--radius-md);
-  font-weight: var(--font-weight-medium);
-  transition: all 0.2s ease-in-out;
+/* Estados de focus mejorados */
+*:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
 
-.btn-primary {
-  background: var(--primary);
-  color: var(--primary-foreground);
-  padding: 0.6rem 1.2rem;
+/* Headers y títulos */
+h1 {
+  color: var(--primary);
+  font-weight: 700;
 }
 
-.btn-primary:hover {
-  background: #7c1523; /* tono más oscuro */
+h2 {
+  color: var(--primary);
+  font-weight: 600;
 }
 
-.btn-secondary {
-  background: var(--accent);
+h3, h4 {
+  font-weight: 500;
+}
+
+h5, h6 {
+  color: var(--muted-foreground);
+  font-weight: 500;
+}
+
+/* Gradientes personalizados para tu marca */
+.gradient-primary {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-hover) 100%);
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+}
+
+/* Texto pequeño y disclaimers */
+.text-small {
+  color: #8B8B8B;
+  font-size: 0.875rem;
+}
+
+/* Bordes y separadores */
+.border-custom {
+  border-color: var(--border);
+}
+
+.border-emphasis {
+  border-color: var(--primary);
+  border-width: 2px;
+}
+
+/* Estados de éxito, error, etc. */
+.status-success {
+  background-color: var(--success);
+  color: var(--success-foreground);
+}
+
+.status-error {
+  background-color: var(--destructive);
+  color: var(--destructive-foreground);
+}
+
+.status-warning {
+  background-color: var(--warning);
+  color: var(--warning-foreground);
+}
+
+.status-info {
+  background-color: var(--info);
+  color: var(--info-foreground);
+}
+
+/* Categorías para eventos */
+.category-primary {
+  background-color: rgba(94, 21, 29, 0.1);
+  color: var(--primary);
+}
+
+.category-accent {
+  background-color: rgba(0, 0, 0, 0.1);
+  color: var(--accent);
+}
+
+.category-secondary {
+  background-color: rgba(108, 117, 125, 0.1);
+  color: #6C757D;
+}
+
+.category-muted {
+  background-color: rgba(108, 117, 125, 0.1);
+  color: var(--muted-foreground);
+}
+
+/* Estados para botones de eventos */
+.status-secondary {
+  background-color: #6C757D;
+  color: #ffffff;
+}
+
+/* Footer específico */
+footer {
+  background-color: var(--accent) !important;
+  color: var(--accent-foreground) !important;
+}
+
+footer a {
+  color: var(--muted-foreground);
+}
+
+footer a:hover {
   color: var(--accent-foreground);
-  padding: 0.6rem 1.2rem;
 }
 
-.btn-secondary:hover {
-  background: #0f1530;
+/* Clases de utilidad adicionales */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Estados */
+.hover-lift:hover {
+  transform: translateY(-2px);
+}
+
+/* Animaciones personalizadas */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* Mejoras para accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Estilos para mejorar la legibilidad en pantallas pequeñas */
+@media (max-width: 640px) {
+  html {
+    font-size: 14px;
+  }
+  
+  h1, h2 {
+    line-height: 1.2;
+  }
+}
+
+/* Personalización del scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-hover);
+}
+
+/* Mejoras de contraste para elementos interactivos */
 button:disabled {
   opacity: 0.6;
   cursor: not-allowed;
 }
 
-/* Animaciones suaves */
-@media (prefers-reduced-motion: no-preference) {
-  .transition-all {
-    transition: all 0.3s ease-in-out;
-  }
-  .transition-colors {
-    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
-  }
-  .transition-shadow {
-    transition: box-shadow 0.3s ease;
-  }
-}
-
-/* Tarjetas */
-.card {
-  background: var(--color-card);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  padding: 1.5rem;
-  transition: box-shadow 0.3s ease;
-}
-
-.card:hover {
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-}
-
-/* Footer */
-footer a:hover {
-  color: var(--primary);
-  transition: color 0.2s ease;
-}
-
-/* Accesibilidad */
-*:focus-visible {
-  outline: 2px solid var(--color-ring);
-  outline-offset: 3px;
+/* Transiciones globales suaves */
+* {
+  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
 }
