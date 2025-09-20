@@ -109,157 +109,54 @@ const getStatusColor = (status: string) => {
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Header de sección -->
         <div class="text-center mb-16">
-          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary mb-6 leading-tight">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary mb-6 leading-tight text-3d">
             Servicios Especializados
           </h2>
-          <p class="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+          <p class="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed text-3d-soft">
             Ofrecemos servicios integrales de innovación y transferencia
             tecnológica para investigadores, empresas y emprendedores.
           </p>
         </div>
 
         <!-- Servicios principales -->
-        <div class="grid lg:grid-cols-1 gap-8 mb-20">
-          <!-- Laboratorio de Innovación -->
-          <div class="group bg-card rounded-xl card-shadow hover-lift">
-            <div class="flex flex-col lg:flex-row min-h-[320px]">
-              <!-- Contenido a la izquierda -->
-              <div class="w-full lg:w-1/2 flex flex-col justify-center p-6 lg:p-8 order-2 lg:order-1">
-                <div class="mb-4">
-                  <h3 class="text-2xl lg:text-3xl font-bold text-card-foreground mb-2">
-                    Laboratorio de Innovación
-                  </h3>
-                  <p class="text-lg text-muted-foreground">
-                    Inteligencia competitiva y desarrollo
-                  </p>
-                </div>
+  <div class="max-w-6xl mx-auto grid gap-6 md:grid-cols-2 mb-16">
+    <!-- Card Laboratorio -->
+    <div class="rounded-2xl bg-card shadow-md hover:shadow-lg transition p-6 flex flex-col justify-between hover-3d">
+      <div>
+        <h3 class="text-xl font-semibold mb-2">Laboratorio de Innovación</h3>
+        <p class="text-muted-foreground mb-4">
+          Un espacio para experimentar, crear prototipos y desarrollar soluciones innovadoras.
+        </p>
+      </div>
+      <a 
+        href="/servicios/laboratorio-innovacion" 
+        class="inline-flex items-center text-primary font-medium hover:underline"
+      >
+        Conocer más <ArrowRight className="ml-2 w-4 h-4" />
+      </a>
+    </div>
 
-                <p class="text-muted-foreground mb-6 leading-relaxed text-base">
-                  Espacio de experimentación y desarrollo tecnológico con clubes
-                  de innovación, mentorías, capacitaciones y vinculación con
-                  incubadoras y redes especializadas.
-                </p>
-
-                <div class="flex flex-col gap-4">
-                  <div class="flex flex-wrap items-center gap-4">
-                    <span class="text-sm font-medium category-primary px-3 py-1 rounded-lg">
-                      20+ proyectos activos
-                    </span>
-                    <span class="text-sm text-muted-foreground">
-                      Equipos disponibles
-                    </span>
-                  </div>
-                  <a
-                    href="/laboratorio-innovacion"
-                    class="btn-primary px-5 py-2 rounded-lg font-medium flex items-center gap-2 group-hover:gap-3 w-fit"
-                  >
-                    Conocer más
-                    <ExternalLink className="h-4 w-4" />
-                  </a>
-                </div>
-              </div>
-
-              <!-- Grid de 4 imágenes a la derecha -->
-              <div class="w-full lg:w-1/2 h-64 lg:h-auto order-1 lg:order-2 p-3">
-                <div class="grid grid-cols-2 gap-3 h-full">
-                  <img
-                    src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80"
-                    alt="Investigación científica"
-                    class="w-full h-full object-cover rounded-lg"
-                  />
-                  <img
-                    src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80"
-                    alt="Investigación científica"
-                    class="w-full h-full object-cover rounded-lg"
-                  />
-                  <img
-                    src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80"
-                    alt="Investigación científica"
-                    class="w-full h-full object-cover rounded-lg"
-                  />
-                  <img
-                    src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80"
-                    alt="Investigación científica"
-                    class="w-full h-full object-cover rounded-lg"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Registro de Propiedad Intelectual -->
-          <div class="group bg-card rounded-xl card-shadow hover-lift">
-            <div class="flex flex-col lg:flex-row min-h-[320px]">
-              <!-- Grid de 4 imágenes a la izquierda -->
-              <div class="w-full lg:w-1/2 h-64 lg:h-auto p-3">
-                <div class="grid grid-cols-2 gap-3 h-full">
-                  <img
-                    src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=600&q=80"
-                    alt="Documentos legales"
-                    class="w-full h-full object-cover rounded-lg"
-                  />
-                  <img
-                    src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&q=80"
-                    alt="Patentes y registro"
-                    class="w-full h-full object-cover rounded-lg"
-                  />
-                  <img
-                    src="https://images.unsplash.com/photo-1436450412740-6b988f486c6b?auto=format&fit=crop&w=600&q=80"
-                    alt="Protección intelectual"
-                    class="w-full h-full object-cover rounded-lg"
-                  />
-                  <img
-                    src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=600&q=80"
-                    alt="Documentos legales"
-                    class="w-full h-full object-cover rounded-lg"
-                  />
-                </div>
-              </div>
-
-              <!-- Contenido a la derecha -->
-              <div class="w-full lg:w-1/2 flex flex-col justify-center p-6 lg:p-8">
-                <div class="mb-4">
-                  <h3 class="text-2xl lg:text-3xl font-bold text-card-foreground mb-2">
-                    Registro de Propiedad Intelectual
-                  </h3>
-                  <p class="text-lg text-muted-foreground">
-                    Protección integral de innovaciones
-                  </p>
-                </div>
-
-                <p class="text-muted-foreground mb-6 leading-relaxed text-base">
-                  Asesoramiento completo para el registro y protección de
-                  patentes, modelos de utilidad, diseños industriales y derechos
-                  de autor. Garantizamos la protección efectiva de tus
-                  desarrollos tecnológicos.
-                </p>
-
-                <div class="flex flex-col gap-4">
-                  <div class="flex flex-wrap items-center gap-4">
-                    <span class="text-sm font-medium category-primary px-3 py-1 rounded-lg">
-                      50+ patentes registradas
-                    </span>
-                    <span class="text-sm text-muted-foreground">
-                      Desde 2018
-                    </span>
-                  </div>
-                  <a
-                    href="/propiedad-intelectual"
-                    class="btn-primary px-5 py-2 rounded-lg font-medium flex items-center gap-2 group-hover:gap-3 w-fit"
-                  >
-                    Conocer más
-                    <ExternalLink className="h-4 w-4" />
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+    <!-- Card Propiedad Intelectual -->
+    <div class="rounded-2xl bg-card shadow-md hover:shadow-lg transition p-6 flex flex-col justify-between">
+      <div>
+        <h3 class="text-xl font-semibold mb-2">Propiedad Intelectual</h3>
+        <p class="text-muted-foreground mb-4">
+          Asesoría para proteger y gestionar las creaciones y desarrollos de nuestra comunidad.
+        </p>
+      </div>
+      <a 
+        href="/servicios/propiedad-intelectual" 
+        class="inline-flex items-center text-primary font-medium hover:underline"
+      >
+        Conocer más <ArrowRight className="ml-2 w-4 h-4" />
+      </a>
+    </div>
+  </div>
 
         <!-- Plataformas Digitales -->
         <div class="mb-12">
           <div class="text-center mb-8">
-            <h3 class="text-2xl font-bold text-foreground mb-3">
+            <h3 class="text-2xl font-bold text-foreground mb-3 subtitle-3d">
               Plataformas Digitales
             </h3>
             <p class="text-muted-foreground">
@@ -270,7 +167,7 @@ const getStatusColor = (status: string) => {
 
           <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-8">
             <!-- SIRI UNSA -->
-            <div class="group text-center bg-card rounded-xl p-6 border border-border card-shadow hover-lift">
+            <div class="group text-center bg-card rounded-xl p-6 border border-border card-shadow hover-3d-soft">
               <div class="flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
                 <Users className="h-12 w-12 text-muted-foreground" />
               </div>
@@ -281,7 +178,7 @@ const getStatusColor = (status: string) => {
                 Registro de actividades académicas y producción científica
               </p>
               <a
-                href="#"
+                href="https://siri.unsa.edu.pe/SRIUnsa-web/index.php"
                 class="inline-flex items-center text-sm font-medium px-4 py-2 rounded-lg transition-all gap-2 group-hover:gap-3"
                 style="color: #5E151D; background-color: rgba(94, 21, 29, 0.1);"
                 onmouseover="this.style.backgroundColor='#5E151D'; this.style.color='#ffffff'"
@@ -293,7 +190,7 @@ const getStatusColor = (status: string) => {
             </div>
 
             <!-- CRIS UNSA -->
-            <div class="group text-center bg-card rounded-xl p-6 border border-border card-shadow hover-lift">
+            <div class="group text-center bg-card rounded-xl p-6 border border-border card-shadow hover-3d-soft">
               <div class="flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
                 <Database className="h-12 w-12 text-muted-foreground" />
               </div>
@@ -304,7 +201,7 @@ const getStatusColor = (status: string) => {
                 Gestión y visibilidad de producción científica institucional
               </p>
               <a
-                href="#"
+                href="https://cris.unsa.edu.pe/"
                 class="inline-flex items-center text-sm font-medium px-4 py-2 rounded-lg transition-all gap-2 group-hover:gap-3"
                 style="color: #5E151D; background-color: rgba(94, 21, 29, 0.1);"
                 onmouseover="this.style.backgroundColor='#5E151D'; this.style.color='#ffffff'"
@@ -327,7 +224,7 @@ const getStatusColor = (status: string) => {
                 Proyectos de investigación y tecnologías con potencial comercial
               </p>
               <a
-                href="#"
+                href="https://ditt.unsa.edu.pe/catalogo/"
                 class="inline-flex items-center text-sm font-medium px-4 py-2 rounded-lg transition-all gap-2 group-hover:gap-3"
                 style="color: #5E151D; background-color: rgba(94, 21, 29, 0.1);"
                 onmouseover="this.style.backgroundColor='#5E151D'; this.style.color='#ffffff'"
@@ -350,7 +247,7 @@ const getStatusColor = (status: string) => {
                 Experimentación con IoT, dispositivos móviles y metaverso
               </p>
               <a
-                href="#"
+                href="https://ditt.unsa.edu.pe/innlab/home"
                 class="inline-flex items-center text-sm font-medium px-4 py-2 rounded-lg transition-all gap-2 group-hover:gap-3"
                 style="color: #5E151D; background-color: rgba(94, 21, 29, 0.1);"
                 onmouseover="this.style.backgroundColor='#5E151D'; this.style.color='#ffffff'"
@@ -370,7 +267,7 @@ const getStatusColor = (status: string) => {
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Header -->
         <div class="text-center mb-16">
-          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary mb-6 leading-tight">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary mb-6 leading-tight text-3d">
             Noticias y Actualidad
           </h2>
           <p class="text-xl text-muted-foreground max-w-2xl mx-auto">
@@ -515,12 +412,163 @@ const getStatusColor = (status: string) => {
       </div>
     </section>
 
+    <!-- Sección Eventos -->
+    <section id="eventos" class="py-20 bg-secondary">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary mb-6 leading-tight text-3d">
+            Próximos Eventos
+          </h2>
+          <p class="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+            Participa en nuestros eventos especializados en innovación,
+            propiedad intelectual y transferencia tecnológica. Espacios de
+            aprendizaje y networking para investigadores, empresarios y
+            emprendedores.
+          </p>
+        </div>
+
+        <!-- Evento destacado -->
+        <div class="mb-16">
+          <div class="gradient-hero rounded-2xl p-8 text-white">
+            <div class="grid lg:grid-cols-2 gap-8 items-center">
+              <div>
+                <div class="inline-block px-3 py-1 bg-white/20 rounded-lg text-sm font-medium mb-4">
+                  Evento Destacado
+                </div>
+                <h3 class="text-3xl font-bold mb-4 text-primary-foreground">
+                  Workshop Internacional de Propiedad Intelectual 2025
+                </h3>
+                <p class="text-white/90 mb-6 text-lg leading-relaxed">
+                  Capacitación especializada con expertos internacionales sobre
+                  estrategias avanzadas de protección, gestión y
+                  comercialización de la propiedad intelectual.
+                </p>
+
+                <div class="grid grid-cols-2 gap-4 mb-6 text-sm">
+                  <div class="flex items-center">
+                    <Calendar className="h-5 w-5 mr-2" />
+                    <span>25-26 Enero 2025</span>
+                  </div>
+                  <div class="flex items-center">
+                    <Clock className="h-5 w-5 mr-2" />
+                    <span>9:00 AM - 6:00 PM</span>
+                  </div>
+                  <div class="flex items-center">
+                    <MapPin className="h-5 w-5 mr-2" />
+                    <span>Auditorio UNSA</span>
+                  </div>
+                  <div class="flex items-center">
+                    <Users className="h-5 w-5 mr-2" />
+                    <span>200 participantes</span>
+                  </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                  <button class="bg-white text-primary hover:bg-gray-100 px-6 py-3 rounded-lg font-medium flex items-center justify-center gap-2 transition-colors">
+                    Registrarse ahora
+                    <ExternalLink className="h-4 w-4" />
+                  </button>
+                  <button class="border border-white text-white hover:bg-white hover:text-primary px-6 py-3 rounded-lg font-medium flex items-center justify-center gap-2 transition-colors">
+                    Más información
+                    <ArrowRight className="h-4 w-4" />
+                  </button>
+                </div>
+              </div>
+
+              <div class="relative">
+                <img
+                  src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&h=400&fit=crop"
+                  alt="Workshop de Propiedad Intelectual"
+                  class="rounded-xl shadow-2xl w-full h-80 object-cover"
+                  loading="lazy"
+                />
+                <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-lg px-3 py-2">
+                  <span class="text-sm font-bold text-primary">¡Cupos limitados!</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cards de próximos eventos -->
+        <div class="grid lg:grid-cols-3 gap-8">
+          {
+            upcomingEvents.map((event) => (
+              <div class="relative bg-card rounded-2xl overflow-hidden card-shadow hover-lift group">
+                <div class="relative h-64 overflow-hidden">
+                  <img
+                    src={event.image}
+                    alt={event.title}
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    loading="lazy"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+
+                  <div class="absolute top-4 left-4">
+                    {event.status && (
+                      <span class={`${getStatusColor(event.status)} text-xs px-3 py-1 rounded-full inline-block`}>
+                        {event.status}
+                      </span>
+                    )}
+                  </div>
+
+                  <div class="absolute top-4 right-4">
+                    <span class={`${getCategoryColor(event.category)} text-xs px-3 py-1 rounded-full inline-block`}>
+                      {event.category}
+                    </span>
+                  </div>
+                </div>
+
+                <div class="p-6">
+                  <h3 class="text-xl font-bold text-foreground mb-4 leading-tight">
+                    {event.title}
+                  </h3>
+
+                  <div class="space-y-2 mb-4 text-sm text-muted-foreground">
+                    <div class="flex items-center">
+                      <Calendar className="h-4 w-4 mr-2 text-primary" />
+                      <span>{event.date}</span>
+                    </div>
+                    <div class="flex items-center">
+                      <Clock className="h-4 w-4 mr-2 text-primary" />
+                      <span>{event.time}</span>
+                    </div>
+                    <div class="flex items-center">
+                      <MapPin className="h-4 w-4 mr-2 text-primary" />
+                      <span>{event.location}</span>
+                    </div>
+                  </div>
+
+                  <p class="text-muted-foreground text-sm mb-6 leading-relaxed">
+                    {event.description}
+                  </p>
+
+                  <button
+                    class={`w-full py-3 rounded-lg font-medium transition-colors ${
+                      event.status === "Inscripciones abiertas"
+                        ? "btn-primary"
+                        : "bg-muted text-muted-foreground cursor-not-allowed"
+                    }`}
+                    disabled={event.status !== "Inscripciones abiertas"}
+                  >
+                    {event.status === "Inscripciones abiertas"
+                      ? "Inscribirse"
+                      : "Próximamente"}
+                  </button>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
    <!-- Sección Contacto -->
     <section id="contacto" class="py-16 lg:py-24 bg-secondary">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Header -->
         <div class="text-center mb-12 lg:mb-16">
-          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary mb-6 leading-tight">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary mb-6 leading-tight text-3d">
             Conversemos sobre tu proyecto
           </h2>
           <p class="text-lg lg:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
@@ -793,157 +841,6 @@ const getStatusColor = (status: string) => {
             </div>
             <p class="text-muted-foreground text-sm mt-2">Parque Industrial</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Sección Eventos -->
-    <section id="eventos" class="py-20 bg-secondary">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary mb-6 leading-tight">
-            Próximos Eventos
-          </h2>
-          <p class="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Participa en nuestros eventos especializados en innovación,
-            propiedad intelectual y transferencia tecnológica. Espacios de
-            aprendizaje y networking para investigadores, empresarios y
-            emprendedores.
-          </p>
-        </div>
-
-        <!-- Evento destacado -->
-        <div class="mb-16">
-          <div class="gradient-hero rounded-2xl p-8 text-white">
-            <div class="grid lg:grid-cols-2 gap-8 items-center">
-              <div>
-                <div class="inline-block px-3 py-1 bg-white/20 rounded-lg text-sm font-medium mb-4">
-                  Evento Destacado
-                </div>
-                <h3 class="text-3xl font-bold mb-4 text-primary-foreground">
-                  Workshop Internacional de Propiedad Intelectual 2025
-                </h3>
-                <p class="text-white/90 mb-6 text-lg leading-relaxed">
-                  Capacitación especializada con expertos internacionales sobre
-                  estrategias avanzadas de protección, gestión y
-                  comercialización de la propiedad intelectual.
-                </p>
-
-                <div class="grid grid-cols-2 gap-4 mb-6 text-sm">
-                  <div class="flex items-center">
-                    <Calendar className="h-5 w-5 mr-2" />
-                    <span>25-26 Enero 2025</span>
-                  </div>
-                  <div class="flex items-center">
-                    <Clock className="h-5 w-5 mr-2" />
-                    <span>9:00 AM - 6:00 PM</span>
-                  </div>
-                  <div class="flex items-center">
-                    <MapPin className="h-5 w-5 mr-2" />
-                    <span>Auditorio UNSA</span>
-                  </div>
-                  <div class="flex items-center">
-                    <Users className="h-5 w-5 mr-2" />
-                    <span>200 participantes</span>
-                  </div>
-                </div>
-
-                <div class="flex flex-col sm:flex-row gap-4">
-                  <button class="bg-white text-primary hover:bg-gray-100 px-6 py-3 rounded-lg font-medium flex items-center justify-center gap-2 transition-colors">
-                    Registrarse ahora
-                    <ExternalLink className="h-4 w-4" />
-                  </button>
-                  <button class="border border-white text-white hover:bg-white hover:text-primary px-6 py-3 rounded-lg font-medium flex items-center justify-center gap-2 transition-colors">
-                    Más información
-                    <ArrowRight className="h-4 w-4" />
-                  </button>
-                </div>
-              </div>
-
-              <div class="relative">
-                <img
-                  src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&h=400&fit=crop"
-                  alt="Workshop de Propiedad Intelectual"
-                  class="rounded-xl shadow-2xl w-full h-80 object-cover"
-                  loading="lazy"
-                />
-                <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-lg px-3 py-2">
-                  <span class="text-sm font-bold text-primary">¡Cupos limitados!</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Cards de próximos eventos -->
-        <div class="grid lg:grid-cols-3 gap-8">
-          {
-            upcomingEvents.map((event) => (
-              <div class="relative bg-card rounded-2xl overflow-hidden card-shadow hover-lift group">
-                <div class="relative h-64 overflow-hidden">
-                  <img
-                    src={event.image}
-                    alt={event.title}
-                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    loading="lazy"
-                  />
-                  <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-
-                  <div class="absolute top-4 left-4">
-                    {event.status && (
-                      <span class={`${getStatusColor(event.status)} text-xs px-3 py-1 rounded-full inline-block`}>
-                        {event.status}
-                      </span>
-                    )}
-                  </div>
-
-                  <div class="absolute top-4 right-4">
-                    <span class={`${getCategoryColor(event.category)} text-xs px-3 py-1 rounded-full inline-block`}>
-                      {event.category}
-                    </span>
-                  </div>
-                </div>
-
-                <div class="p-6">
-                  <h3 class="text-xl font-bold text-foreground mb-4 leading-tight">
-                    {event.title}
-                  </h3>
-
-                  <div class="space-y-2 mb-4 text-sm text-muted-foreground">
-                    <div class="flex items-center">
-                      <Calendar className="h-4 w-4 mr-2 text-primary" />
-                      <span>{event.date}</span>
-                    </div>
-                    <div class="flex items-center">
-                      <Clock className="h-4 w-4 mr-2 text-primary" />
-                      <span>{event.time}</span>
-                    </div>
-                    <div class="flex items-center">
-                      <MapPin className="h-4 w-4 mr-2 text-primary" />
-                      <span>{event.location}</span>
-                    </div>
-                  </div>
-
-                  <p class="text-muted-foreground text-sm mb-6 leading-relaxed">
-                    {event.description}
-                  </p>
-
-                  <button
-                    class={`w-full py-3 rounded-lg font-medium transition-colors ${
-                      event.status === "Inscripciones abiertas"
-                        ? "btn-primary"
-                        : "bg-muted text-muted-foreground cursor-not-allowed"
-                    }`}
-                    disabled={event.status !== "Inscripciones abiertas"}
-                  >
-                    {event.status === "Inscripciones abiertas"
-                      ? "Inscribirse"
-                      : "Próximamente"}
-                  </button>
-                </div>
-              </div>
-            ))
-          }
         </div>
       </div>
     </section>

@@ -289,6 +289,36 @@ footer a:hover {
   transform: translateY(-2px);
 }
 
+/* Efecto tilt 3D */
+.hover-3d {
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  transform-style: preserve-3d;
+}
+.hover-3d:hover {
+  transform: perspective(1000px) rotateX(4deg) rotateY(4deg) scale(1.02);
+  box-shadow: 0 20px 30px -10px rgba(0,0,0,0.3);
+}
+
+/* Variación más ligera para las plataformas */
+.hover-3d-soft {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  transform-style: preserve-3d;
+}
+.hover-3d-soft:hover {
+  transform: perspective(800px) rotateX(3deg) rotateY(-3deg) scale(1.01);
+  box-shadow: 0 15px 20px -8px rgba(0,0,0,0.25);
+}
+
+/* Títulos grandes con efecto 3D fijo */
+.text-3d {
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+}
+
+/* Subtítulos o párrafos con 3D más suave */
+.subtitle-3d {
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
 /* Animaciones personalizadas */
 @keyframes fadeInUp {
   from {
