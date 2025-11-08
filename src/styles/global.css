@@ -1,62 +1,86 @@
 @import "tailwindcss";
 
+/*
+# #5E151D
+*/
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Base */
-  --font-size: 14px;
+  --font-size: 16px;
   --background: #ffffff;
-  --foreground: #343A40; /* Cambiado de negro a gris oscuro para mejor legibilidad */
-
-  /* Colores principales - Usando tu marca #5E151D */
-  --primary: #5E151D; /* Tu color principal de marca */
-  --primary-foreground: #ffffff;
-  --primary-hover: #8B2635; /* Versión más clara para hover */
-
-  /* Color secundario (negro como solicitaste) */
-  --accent: #000000; /* Negro como color secundario */
-  --accent-foreground: #ffffff;
-  --accent-hover: #343A40; /* Gris oscuro para hover del negro */
-
-  /* Tonos neutros optimizados */
-  --secondary: #F8F9FA; /* Gris muy claro para secciones alternas */
-  --secondary-foreground: #343A40;
-  --muted: #F8F9FA; /* Consistente con secondary */
-  --muted-foreground: #6C757D; /* Gris medio para texto secundario */
-
-  /* Cards y elementos */
+  --foreground: oklch(0.145 0 0);
   --card: #ffffff;
-  --card-foreground: #343A40;
-  
-  /* Alertas y estados */
-  --destructive: #DC3545;
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: #030213;
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.95 0.0058 264.53);
+  --secondary-foreground: #030213;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #e9ebef;
+  --accent-foreground: #030213;
+  --destructive: #d4183d;
   --destructive-foreground: #ffffff;
-  --success: #28A745;
-  --success-foreground: #ffffff;
-  --warning: #FFC107;
-  --warning-foreground: #000000;
-  --info: #17A2B8;
-  --info-foreground: #ffffff;
-
-  /* Bordes y elementos de interfaz */
-  --border: #E9ECEF; /* Borde principal */
-  --border-light: #DEE2E6; /* Borde más sutil */
-  --input: #E9ECEF;
-  --input-background: #ffffff;
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --input-background: #f3f3f5;
   --switch-background: #cbced4;
-  --ring: var(--primary); /* Usar color primario para focus */
-
-  /* Tipografía */
   --font-weight-medium: 500;
   --font-weight-normal: 400;
-  
-  /* Sombras */
-  --shadow-subtle: 0px 2px 8px rgba(94, 21, 29, 0.12);
-  --shadow-emphasis: 0px 8px 24px rgba(94, 21, 29, 0.18);
-  --shadow-header: 0px 2px 10px rgba(0, 0, 0, 0.08);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: #030213;
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
 
-  /* Radio */
-  --radius: 0.75rem;
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
 }
 
 @theme inline {
@@ -64,323 +88,124 @@
   --color-foreground: var(--foreground);
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
-  --color-popover: #ffffff;
-  --color-popover-foreground: var(--foreground);
-
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
-
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
-
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
-
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
-
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
-
   --color-border: var(--border);
   --color-input: var(--input);
   --color-input-background: var(--input-background);
   --color-switch-background: var(--switch-background);
   --color-ring: var(--ring);
-
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    overflow: hidden;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=' text-']), :not(:has([class^='text-'])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
 }
 
 html {
   font-size: var(--font-size);
+}
+
+/* Hide scrollbar for horizontal scroll */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Smooth scroll behavior */
+html, body {
   scroll-behavior: smooth;
-  font-family: 'Inter', 'Poppins', system-ui, sans-serif;
-  background-color: var(--color-background);
-  color: var(--color-foreground);
 }
-
-/* Botones optimizados */
-.btn-primary {
-  background-color: var(--primary);
-  color: var(--primary-foreground);
-  border: none;
-  transition: all 0.3s ease;
-}
-
-.btn-primary:hover {
-  background-color: var(--primary-hover);
-  transform: translateY(-1px);
-}
-
-.btn-secondary {
-  background-color: transparent;
-  color: var(--primary);
-  border: 2px solid var(--primary);
-  transition: all 0.3s ease;
-}
-
-.btn-secondary:hover {
-  background-color: var(--primary);
-  color: var(--primary-foreground);
-}
-
-.btn-accent {
-  background-color: var(--accent);
-  color: var(--accent-foreground);
-  transition: all 0.3s ease;
-}
-
-.btn-accent:hover {
-  background-color: var(--accent-hover);
-}
-
-/* Enlaces optimizados */
-a {
-  color: var(--primary);
-  text-decoration: none;
-  transition: color 0.3s ease;
-}
-
-a:hover {
-  color: var(--primary-hover);
-}
-
-/* Cards con sombras optimizadas */
-.card-shadow {
-  box-shadow: var(--shadow-subtle);
-  transition: box-shadow 0.3s ease, transform 0.3s ease;
-}
-
-.card-shadow:hover {
-  box-shadow: var(--shadow-emphasis);
-  transform: translateY(-2px);
-}
-
-/* Inputs y formularios */
-input:focus, textarea:focus, select:focus {
-  box-shadow: 0 0 0 3px rgba(94, 21, 29, 0.12);
-  outline: none;
-  border-color: var(--primary);
-}
-
-/* Estados de focus mejorados */
-*:focus-visible {
-  outline: 2px solid var(--primary);
-  outline-offset: 3px;
-  border-radius: 4px;
-}
-
-/* Headers y títulos */
-h1 {
-  color: var(--primary);
-  font-weight: 700;
-}
-
-h2 {
-  color: var(--primary);
-  font-weight: 600;
-}
-
-h3, h4 {
-  font-weight: 500;
-}
-
-h5, h6 {
-  color: var(--muted-foreground);
-  font-weight: 500;
-}
-
-/* Gradientes personalizados para tu marca */
-.gradient-primary {
-  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-hover) 100%);
-}
-
-.gradient-hero {
-  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
-}
-
-/* Texto pequeño y disclaimers */
-.text-small {
-  color: #8B8B8B;
-  font-size: 0.875rem;
-}
-
-/* Bordes y separadores */
-.border-custom {
-  border-color: var(--border);
-}
-
-.border-emphasis {
-  border-color: var(--primary);
-  border-width: 2px;
-}
-
-/* Estados de éxito, error, etc. */
-.status-success {
-  background-color: var(--success);
-  color: var(--success-foreground);
-}
-
-.status-error {
-  background-color: var(--destructive);
-  color: var(--destructive-foreground);
-}
-
-.status-warning {
-  background-color: var(--warning);
-  color: var(--warning-foreground);
-}
-
-.status-info {
-  background-color: var(--info);
-  color: var(--info-foreground);
-}
-
-/* Categorías para eventos */
-.category-primary {
-  background-color: rgba(94, 21, 29, 0.1);
-  color: var(--primary);
-}
-
-.category-accent {
-  background-color: rgba(0, 0, 0, 0.1);
-  color: var(--accent);
-}
-
-.category-secondary {
-  background-color: rgba(108, 117, 125, 0.1);
-  color: #6C757D;
-}
-
-.category-muted {
-  background-color: rgba(108, 117, 125, 0.1);
-  color: var(--muted-foreground);
-}
-
-/* Estados para botones de eventos */
-.status-secondary {
-  background-color: #6C757D;
-  color: #ffffff;
-}
-
-/* Footer específico */
-footer {
-  background-color: var(--accent) !important;
-  color: var(--accent-foreground) !important;
-}
-
-footer a {
-  color: var(--muted-foreground);
-}
-
-footer a:hover {
-  color: var(--accent-foreground);
-}
-
-/* Clases de utilidad adicionales */
-.hover-lift {
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.hover-lift:hover {
-  transform: translateY(-2px);
-}
-
-/* Efecto tilt 3D */
-.hover-3d {
-  transition: transform 0.5s ease, box-shadow 0.5s ease;
-  transform-style: preserve-3d;
-}
-.hover-3d:hover {
-  transform: perspective(1000px) rotateX(4deg) rotateY(4deg) scale(1.02);
-  box-shadow: 0 20px 30px -10px rgba(0,0,0,0.3);
-}
-
-/* Variación más ligera para las plataformas */
-.hover-3d-soft {
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
-  transform-style: preserve-3d;
-}
-.hover-3d-soft:hover {
-  transform: perspective(800px) rotateX(3deg) rotateY(-3deg) scale(1.01);
-  box-shadow: 0 15px 20px -8px rgba(0,0,0,0.25);
-}
-
-/* Títulos grandes con efecto 3D fijo */
-.text-3d {
-  text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
-}
-
-/* Subtítulos o párrafos con 3D más suave */
-.subtitle-3d {
-  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
-}
-
-/* Animaciones personalizadas */
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.fade-in-up {
-  animation: fadeInUp 0.6s ease-out;
-}
-
-/* Mejoras para accesibilidad */
-@media (prefers-reduced-motion: reduce) {
-  * {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-}
-
-/* Estilos para mejorar la legibilidad en pantallas pequeñas */
-@media (max-width: 640px) {
-  html {
-    font-size: 14px;
-  }
-  
-  h1, h2 {
-    line-height: 1.2;
-  }
-}
-
-/* Personalización del scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--secondary);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--primary);
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--primary-hover);
-}
-
-/* Mejoras de contraste para elementos interactivos */
-button:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
-}
-
-/* Transiciones globales suaves */
-* {
-  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
-}
+ 
