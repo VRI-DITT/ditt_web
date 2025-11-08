@@ -144,6 +144,7 @@ export function HorizontalScrollContainer({ children, totalSections }: Horizonta
       {/* Portal VRI Button */}
       <a
         href="https://vri.unsa.edu.pe/"
+        target="_blank"
         className="fixed top-8 right-48 z-50 bg-white/90 backdrop-blur-sm rounded-full px-6 py-3 shadow-lg hover:bg-white transition-all duration-300 hover:scale-105 group flex items-center gap-2"
         aria-label="Portal VRI"
       >

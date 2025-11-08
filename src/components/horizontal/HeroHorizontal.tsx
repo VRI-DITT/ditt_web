@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowRight, TrendingUp, Users, Award, Target } from 'lucide-react';
+import { ArrowRight, TrendingUp, Users, Award, Target, Handshake, Shield } from 'lucide-react';
 import { Button } from '../ui/button';
 import { ImageWithFallback } from '../figma/ImageWithFallback';
 import DittLogo from "../logos/DittLogo";
@@ -105,21 +105,55 @@ export function HeroHorizontal() {
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
                   <div className="p-2 rounded-lg bg-[#5E151D]/10">
-                    <Users className="text-[#5E151D]" size={24} />
+                    <Shield className="text-[#5E151D]" size={24} />
                   </div>
                 </div>
                 <div className="text-3xl text-gray-900">40+</div>
-                <p className="text-sm text-gray-600">Patentes</p>
+                <p className="text-sm text-gray-600">Patentes Registradas</p>
               </div>
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
                   <div className="p-2 rounded-lg bg-[#5E151D]/10">
-                    <Target className="text-[#5E151D]" size={24} />
+                    <Handshake className="text-[#5E151D]" size={24} />
                   </div>
                 </div>
-                <div className="text-3xl text-gray-900">95%</div>
-                <p className="text-sm text-gray-600">Empleabilidad</p>
+                <div className="text-3xl text-gray-900">10+</div>
+                <p className="text-sm text-gray-600">Colaboraciones</p>
               </div>
+
+              {/* Primer Stack - Proyectos Transferidos */}
+              {/* <div className="flex flex-col items-center space-y-2">
+                <div className="flex items-center justify-center gap-2">
+                  <div className="p-2 rounded-lg bg-[#5E151D]/10">
+                    <ArrowRight className="text-[#5E151D]" size={24} />
+                  </div>
+                </div>
+                <div className="text-3xl text-gray-900">4+</div>
+                <p className="text-sm text-gray-600 text-center">Proyectos transferidos</p>
+              </div> */}
+
+              {/* Segundo Stack - Patentes Registradas */}
+              {/* <div className="flex flex-col items-center space-y-2">
+                <div className="flex items-center justify-center gap-2">
+                  <div className="p-2 rounded-lg bg-[#5E151D]/10">
+                    <Shield className="text-[#5E151D]" size={24} />
+                  </div>
+                </div>
+                <div className="text-3xl text-gray-900">40+</div>
+                <p className="text-sm text-gray-600 text-center">Patentes Registradas</p>
+              </div> */}
+
+              {/* Tercer Stack - Colaboraciones */}
+              {/* <div className="flex flex-col items-center space-y-2">
+                <div className="flex items-center justify-center gap-2">
+                  <div className="p-2 rounded-lg bg-[#5E151D]/10">
+                    <Handshake className="text-[#5E151D]" size={24} />
+                  </div>
+                </div>
+                <div className="text-3xl text-gray-900">10+</div>
+                <p className="text-sm text-gray-600 text-center">Colaboraciones</p>
+              </div> */}
+              
             </motion.div>
           </motion.div>
 
@@ -165,7 +199,7 @@ export function HeroHorizontal() {
               </motion.div>
 
               {/* Floating Card - Evento en Vivo */}
-              <motion.div
+              {/* <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 1.2 }}
@@ -183,7 +217,7 @@ export function HeroHorizontal() {
                   Ver evento en vivo
                   <ArrowRight className="ml-1" size={18} />
                 </Button>
-              </motion.div>
+              </motion.div> */}
 
             </div>
             {/* Decorative Elements */}

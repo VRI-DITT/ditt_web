@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion';
-import { Home, Briefcase, Newspaper, Calendar, Users, Mail, Menu, X } from 'lucide-react';
+import { Home, Briefcase, Newspaper, Calendar, Users, Mail, Menu, X, Globe } from 'lucide-react';
 import { useState } from 'react';
 import DittLogo from '../logos/DittLogo';
 
@@ -14,11 +14,11 @@ export function NavigationMenu({ currentSection, onNavigate }: NavigationMenuPro
   const menuItems = [
     { icon: Home, label: 'Inicio', index: 0 },
     { icon: Briefcase, label: 'Servicios', index: 1 },
-    { icon: Newspaper, label: 'Noticias', index: 2 },
-    { icon: Calendar, label: 'Eventos', index: 3 },
-    { icon: Users, label: 'Equipo', index: 4 },
-    { icon: Mail, label: 'Contacto', index: 5 },
-    { icon: Mail, label: 'Redes', index: 6 },
+    // { icon: Newspaper, label: 'Noticias', index: 2 },
+    { icon: Calendar, label: 'Eventos', index: 2 },
+    { icon: Users, label: 'Equipo', index: 3 },
+    { icon: Mail, label: 'Contacto', index: 4 },
+    { icon: Globe, label: 'Redes', index: 5 },
   ];
 
   return (
