@@ -33,7 +33,7 @@ export function TeamHorizontal() {
       email: 'rtecsi@unsa.edu.pe',
     },
     {
-      name: 'Phd. Bryan Alvares',
+      name: 'Bryan Alvares',
       role: 'Jefe de Laboratorio',
       department: 'Laboratorio de Innovación',
       bio: 'Dirige el Laboratorio de Innovación, especializado en el desarrollo de proyectos móviles, IoT y metaverso.',
