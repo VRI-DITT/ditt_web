@@ -1,0 +1,215 @@
+---
+// src/components/SEO.astro
+export interface Props {
+  title?: string;
+  description?: string;
+  canonical?: string;
+  image?: string;
+  imageAlt?: string;
+  type?: 'website' | 'article' | 'profile';
+  noindex?: boolean;
+  nofollow?: boolean;
+  author?: string;
+  publishDate?: string;
+  modifiedDate?: string;
+  schema?: object;
+}
+
+const site = {
+  name: 'DITT - Dirección de Innovación y Transferencia Tecnológica',
+  shortName: 'DITT UNSA',
+  url: 'https://ditt.unsa.edu.pe',
+  description: 'Órgano de línea del Vicerrectorado de Investigación de la UNSA, responsable de dirigir, coordinar y promover el desarrollo de la innovación y la transferencia tecnológica.',
+  locale: 'es_PE',
+  email: 'vri.ditt@unsa.edu.pe',
+  phone: '',
+  address: {
+    street: 'Francisco Velasco 125, Parque Industrial',
+    city: 'Arequipa',
+    region: 'Arequipa',
+    country: 'Perú',
+    postalCode: '04001'
+  },
+  social: {
+    facebook: 'https://www.facebook.com/DITTUNSA',
+    linkedin: 'https://linkedin.com/company/ditt-unsa',
+    youtube: 'https://www.youtube.com/@DITTUNSA',
+    tiktok: 'https://tiktok.com/@ditt.unsa',
+    instagram: 'https://instagram.com/ditt.unsa'
+  },
+  parentOrg: {
+    name: 'Universidad Nacional de San Agustín de Arequipa',
+    url: 'https://www.unsa.edu.pe',
+    logo: ''
+    // logo: 'https://www.unsa.edu.pe/logo.png'
+  }
+};
+
+const {
+  title = site.name,
+  description = site.description,
+  canonical = Astro.url.href,
+  image = `${site.url}/og-image.jpg`,
+  imageAlt = 'DITT - Dirección de Innovación y Transferencia Tecnológica UNSA',
+  type = 'website',
+  noindex = false,
+  nofollow = false,
+  author,
+  publishDate,
+  modifiedDate,
+  schema
+} = Astro.props;
+
+const fullTitle = title === site.name ? title : `${title} | ${site.shortName}`;
+const robotsContent = `${noindex ? 'noindex' : 'index'}, ${nofollow ? 'nofollow' : 'follow'}`;
+
+// Schema.org JSON-LD para Organización Educativa
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "@id": `${site.url}/#organization`,
+  "name": site.name,
+  "alternateName": site.shortName,
+  "url": site.url,
+  "logo": {
+    "@type": "ImageObject",
+    "url": `${site.url}/logo-512.png`,
+    "width": 512,
+    "height": 512
+  },
+  "image": image,
+  "description": site.description,
+  "email": site.email,
+  "telephone": site.phone,
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": site.address.street,
+    "addressLocality": site.address.city,
+    "addressRegion": site.address.region,
+    "addressCountry": site.address.country,
+    "postalCode": site.address.postalCode
+  },
+  "sameAs": [
+    site.social.facebook,
+    site.social.linkedin,
+    site.social.youtube,
+    site.social.tiktok
+  ],
+  "parentOrganization": {
+    "@type": "EducationalOrganization",
+    "@id": `${site.parentOrg.url}/#organization`,
+    "name": site.parentOrg.name,
+    "url": site.parentOrg.url,
+    "logo": site.parentOrg.logo
+  },
+  "department": {
+    "@type": "ResearchOrganization",
+    "name": "Vicerrectorado de Investigación",
+    "url": "https://vri.unsa.edu.pe"
+  }
+};
+
+// Schema para el sitio web
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${site.url}/#website`,
+  "url": site.url,
+  "name": site.name,
+  "description": site.description,
+  "publisher": {
+    "@id": `${site.url}/#organization`
+  },
+  "inLanguage": "es-PE"
+};
+
+// Schema para página específica
+const webPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": canonical,
+  "url": canonical,
+  "name": fullTitle,
+  "description": description,
+  "isPartOf": {
+    "@id": `${site.url}/#website`
+  },
+  "about": {
+    "@id": `${site.url}/#organization`
+  },
+  "inLanguage": "es-PE",
+  ...(publishDate && { "datePublished": publishDate }),
+  ...(modifiedDate && { "dateModified": modifiedDate })
+};
+
+// Combinar schemas
+const schemas = [organizationSchema, websiteSchema, webPageSchema];
+if (schema) {
+  schemas.push(schema);
+}
+---
+
+<!-- Primary Meta Tags -->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="generator" content={Astro.generator} />
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+<meta name="robots" content={robotsContent} />
+<link rel="canonical" href={canonical} />
+{author && <meta name="author" content={author} />}
+
+<!-- Language & Locale -->
+<meta http-equiv="content-language" content="es" />
+<meta name="language" content="Spanish" />
+
+<!-- Favicons -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#5E151D" />
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content={type} />
+<meta property="og:url" content={canonical} />
+<meta property="og:title" content={fullTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:image" content={image} />
+<meta property="og:image:alt" content={imageAlt} />
+<meta property="og:site_name" content={site.name} />
+<meta property="og:locale" content={site.locale} />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:url" content={canonical} />
+<meta name="twitter:title" content={fullTitle} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={image} />
+<meta name="twitter:image:alt" content={imageAlt} />
+
+<!-- Additional Meta Tags for Education -->
+<meta name="classification" content="Education, Research, Technology Transfer, Innovation" />
+<meta name="category" content="Higher Education" />
+<meta name="coverage" content="Perú" />
+<meta name="distribution" content="Global" />
+<meta name="rating" content="General" />
+
+<!-- Geo Tags -->
+<meta name="geo.region" content="PE-ARE" />
+<meta name="geo.placename" content="Arequipa" />
+<meta name="geo.position" content="-16.409047;-71.537451" />
+<meta name="ICBM" content="-16.409047, -71.537451" />
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json" set:html={JSON.stringify(schemas)} />
+
+<!-- DNS Prefetch & Preconnect -->
+<link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+<link rel="dns-prefetch" href="https://www.google-analytics.com" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />

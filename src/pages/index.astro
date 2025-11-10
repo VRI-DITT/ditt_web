@@ -1,5 +1,7 @@
 ---
+// src/pages/index.astro
 import '../styles/global.css';
+import SEO from '../components/SEO.astro';
 import { HorizontalScrollContainer } from '../layouts/HorizontalScrollContainer';
 import { Section } from '../components/horizontal/Section';
 import { HeroHorizontal } from '../components/horizontal/HeroHorizontal';
@@ -10,32 +12,55 @@ import { ContactHorizontal } from '../components/horizontal/ContactHorizontal';
 import { FooterHorizontal } from '../components/horizontal/FooterHorizontal';
 import { TeamHorizontal } from '../components/horizontal/TeamHorizontal';
 
-const title = "DITT - Dirección de Innovación y Transferencia Tecnológica";
-const description = "Dirección de Innovación y Transferencia Tecnológica de la Universidad Nacional de San Agustín de Arequipa. Conectamos la ciencia con la sociedad.";
+const pageTitle = "Inicio";
+const pageDescription = "La Dirección de Innovación y Transferencia Tecnológica (DITT) de la UNSA promueve el desarrollo de la innovación y transferencia tecnológica, conectando la investigación universitaria con la sociedad, empresas y el Estado.";
+
+// Schema específico para la página de inicio
+const homePageSchema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "Servicios de Innovación y Transferencia Tecnológica",
+    "description": "Servicios ofrecidos por la DITT UNSA",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Transferencia Tecnológica",
+        "description": "Normar y promover el desarrollo de la transferencia tecnológica a la sociedad civil, empresas y el Estado"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Propiedad Intelectual",
+        "description": "Protección de trabajos de investigación mediante registro de propiedad intelectual y patentes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Capacitación e Innovación",
+        "description": "Generación de capacidades mediante eventos científicos, tecnológicos y de innovación"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Vinculación Universidad-Empresa",
+        "description": "Políticas de vinculación entre UNSA, empresas y comunidades con enfoque sostenible"
+      }
+    ]
+  }
+};
 ---
 
 <!DOCTYPE html>
 <html lang="es">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="description" content={description} />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="generator" content={Astro.generator} />
-    <title>{title}</title>
-    
-    <!-- Preload fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- SEO Meta Tags -->
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
+    <SEO
+      title={pageTitle}
+      description={pageDescription}
+      schema={homePageSchema}
+    />
   </head>
   <body class="bg-white overflow-hidden">
     <HorizontalScrollContainer client:load totalSections={6}>
@@ -47,16 +72,12 @@ const description = "Dirección de Innovación y Transferencia Tecnológica de l
         <ServicesHorizontal client:load />
       </Section>
 
-      <!-- <Section id="news">
-        <NewsHorizontal client:load />
-      </Section> -->
-
       <Section id="events">
         <EventsHorizontal client:load />
       </Section>
 
       <Section id="team">
-          <TeamHorizontal client:load />
+        <TeamHorizontal client:load />
       </Section>
 
       <Section id="contact">

@@ -1,0 +1,50 @@
+# robots.txt para DITT UNSA
+# https://ditt.unsa.edu.pe/robots.txt
+
+User-agent: *
+Allow: /
+
+# Bloquear archivos y directorios internos
+Disallow: /api/
+Disallow: /admin/
+Disallow: /_astro/
+Disallow: /node_modules/
+
+# Permitir acceso a recursos importantes
+Allow: /favicon.ico
+Allow: /robots.txt
+Allow: /sitemap.xml
+Allow: /sitemap-index.xml
+
+# Crawl-delay para ser respetuoso con el servidor
+Crawl-delay: 1
+
+# Sitemaps
+Sitemap: https://ditt.unsa.edu.pe/sitemap-index.xml
+Sitemap: https://ditt.unsa.edu.pe/sitemap-0.xml
+
+# Bots específicos de Perú y América Latina
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Bloquear bots maliciosos comunes
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
