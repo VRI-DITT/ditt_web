@@ -189,7 +189,7 @@ export function HeroHorizontal() {
                   Del <span className="font-medium text-[#5E151D]">19 al 21 de noviembre</span>
                 </p>
 
-                <a href="https://www.mi-sitio.com" target="_blank" rel="noopener noreferrer">
+                <a href="https://ditt.unsa.edu.pe/semana-innovacion" target="_blank" rel="noopener noreferrer">
                   <Button
                     size="sm"
                     style={{ backgroundColor: '#5E151D' }}
