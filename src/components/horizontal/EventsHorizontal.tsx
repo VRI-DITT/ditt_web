@@ -90,7 +90,7 @@ export function EventsHorizontal() {
       ],
       "type": "featured",
       "hasLandingPage": true,
-      "landingPageUrl": "eventos/semana-innovacion-unsa-2025"
+      "landingPageUrl": "https://ditt.unsa.edu.pe/semana-innovacion"
     }
 
     // {
@@ -134,11 +134,15 @@ export function EventsHorizontal() {
   const upcomingEvents = events.filter(
     (e) => e.type === "upcoming",
   );
-
+  
   const handleEventClick = (event: Event) => {
     if (event.hasLandingPage && event.landingPageUrl) {
-      // Navegar a landing page
-      window.location.href = `/${event.landingPageUrl}`;
+      // Navegar a landing page en nueva pestaña
+      if (event.landingPageUrl.startsWith('http://') || event.landingPageUrl.startsWith('https://')) {
+        window.open(event.landingPageUrl, '_blank');
+      } else {
+        window.open(`/${event.landingPageUrl}`, '_blank');
+      }
     } else {
       // Abrir modal de registro
       setSelectedEvent(event);

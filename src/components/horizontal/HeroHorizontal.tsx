@@ -9,7 +9,7 @@ export function HeroHorizontal() {
     <div className="w-full h-screen flex items-center justify-center relative overflow-hidden" style={{ background: 'linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%)' }}>
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute inset-0" style={{ 
+        <div className="absolute inset-0" style={{
           backgroundImage: 'radial-gradient(circle at 2px 2px, #5E151D 1px, transparent 0)',
           backgroundSize: '40px 40px'
         }} />
@@ -40,11 +40,11 @@ export function HeroHorizontal() {
                 <span className="text-[#5E151D] relative">
                   Innovación
                   <svg className="absolute -bottom-2 left-0 w-full" height="8" viewBox="0 0 200 8">
-                    <path d="M0 4 Q50 0, 100 4 T200 4" stroke="#5E151D" strokeWidth="2" fill="none" opacity="0.3"/>
+                    <path d="M0 4 Q50 0, 100 4 T200 4" stroke="#5E151D" strokeWidth="2" fill="none" opacity="0.3" />
                   </svg>
                 </span>
               </motion.h1>
-              
+
               <motion.p
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -153,7 +153,7 @@ export function HeroHorizontal() {
                 <div className="text-3xl text-gray-900">10+</div>
                 <p className="text-sm text-gray-600 text-center">Colaboraciones</p>
               </div> */}
-              
+
             </motion.div>
           </motion.div>
 
@@ -188,14 +188,18 @@ export function HeroHorizontal() {
                 <p className="text-sm text-gray-600 mb-3">
                   Del <span className="font-medium text-[#5E151D]">19 al 21 de noviembre</span>
                 </p>
-                <Button
-                  size="sm"
-                  style={{ backgroundColor: '#5E151D' }}
-                  className="hover:opacity-90 transition-all px-5 py-2 text-sm font-medium cursor-pointer"
-                >
-                  Registrarme
-                  <ArrowRight className="ml-1" size={18} />
-                </Button>
+
+                <a href="https://www.mi-sitio.com" target="_blank" rel="noopener noreferrer">
+                  <Button
+                    size="sm"
+                    style={{ backgroundColor: '#5E151D' }}
+                    className="hover:opacity-90 transition-all px-5 py-2 text-sm font-medium cursor-pointer"
+                  >
+                    Ver más detalles
+                    <ArrowRight className="ml-1" size={18} />
+                  </Button>
+                </a>
+
               </motion.div>
 
               {/* Floating Card - Evento en Vivo */}
@@ -209,19 +213,21 @@ export function HeroHorizontal() {
                 <p className="text-sm text-white/90 mb-3">
                   Semana de la Innovación UNSA 2025
                 </p>
-                <Button
-                  size="sm"
-                  variant="secondary"
-                  className="bg-white text-[#5E151D] hover:bg-white/90 transition-all px-5 py-2 text-sm font-semibold"
-                >
-                  Ver evento en vivo
-                  <ArrowRight className="ml-1" size={18} />
-                </Button>
+                <a href="https://ditt.unsa.edu.pe/semana-innovacion" target="_blank" rel="noopener noreferrer">
+                  <Button
+                    size="sm"
+                    variant="secondary"
+                    className="bg-white text-[#5E151D] hover:bg-white/90 transition-all px-5 py-2 text-sm font-semibold"
+                  >
+                    Ver evento en vivo
+                    <ArrowRight className="ml-1" size={18} />
+                  </Button>
+                </a>
               </motion.div> */}
 
             </div>
             {/* Decorative Elements */}
-            <div 
+            <div
               className="absolute -bottom-6 -right-6 w-40 h-40 rounded-3xl -z-10 opacity-20 blur-xl"
               style={{ backgroundColor: '#5E151D' }}
             />
