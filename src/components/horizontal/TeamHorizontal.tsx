@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Linkedin, Mail, Award, BookOpen, Users as UsersIcon } from 'lucide-react';
+import { Linkedin, Mail, Users as UsersIcon } from 'lucide-react';
 import { ImageWithFallback } from '../figma/ImageWithFallback';
 import { Button } from '../ui/button';
 
@@ -41,38 +41,40 @@ export function TeamHorizontal() {
       linkedin: '#',
       email: 'balvares@unsa.edu.pe',
     }
-
   ];
 
   return (
-    <section id='equipo' className="w-full h-screen flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-white via-gray-50 to-white">
-      {/* Decorative Elements */}
-      <div className="absolute top-20 right-20 w-96 h-96 rounded-full bg-[#5E151D]/5 blur-3xl" />
-      <div className="absolute bottom-20 left-20 w-96 h-96 rounded-full bg-[#5E151D]/5 blur-3xl" />
+    <section 
+      id='equipo' 
+      className="w-full lg:h-screen flex items-center justify-center relative bg-gradient-to-br from-white via-gray-50 to-white py-20 sm:py-24 lg:py-0"
+    >
+      {/* Decorative Elements - Solo desktop */}
+      <div className="hidden lg:block absolute top-20 right-20 w-96 h-96 rounded-full bg-[#5E151D]/5 blur-3xl" />
+      <div className="hidden lg:block absolute bottom-20 left-20 w-96 h-96 rounded-full bg-[#5E151D]/5 blur-3xl" />
 
-      <div className="max-w-7xl mx-auto px-8 w-full relative z-10">
-        <div className="flex flex-col justify-center h-full py-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 w-full relative z-10">
+        <div className="flex flex-col justify-center space-y-10 sm:space-y-12 lg:space-y-12">
           {/* Header */}
           <motion.div
             initial={{ opacity: 0, y: -20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="text-center mb-8"
+            className="text-center"
           >
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#5E151D]/10 mb-4">
-              <UsersIcon className="text-[#5E151D]" size={20} />
-              <span className="text-[#5E151D]">Nuestro Equipo</span>
+            <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full bg-[#5E151D]/10 mb-4">
+              <UsersIcon className="text-[#5E151D]" size={18} />
+              <span className="text-sm sm:text-base text-[#5E151D]">Nuestro Equipo</span>
             </div>
-            <h2 className="text-4xl lg:text-5xl text-gray-900 mb-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl text-gray-900 mb-4">
               Líderes en <span className="text-[#5E151D]">Innovación</span>
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-sm sm:text-base lg:text-xl text-gray-600 max-w-3xl mx-auto px-4">
               Profesionales comprometidos con la transferencia tecnológica y el desarrollo científico
             </p>
           </motion.div>
 
           {/* Team Grid */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pb-4">
             {team.map((member, index) => (
               <motion.div
                 key={index}
@@ -82,50 +84,59 @@ export function TeamHorizontal() {
                 whileHover={{ y: -8 }}
                 className="group"
               >
-                <div className="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500">
+                <div className="bg-white rounded-2xl sm:rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500">
                   {/* Image */}
-                  <div className="relative h-64 overflow-hidden">
+                  <div className="relative h-48 sm:h-56 lg:h-60 overflow-hidden">
                     <ImageWithFallback
                       src={member.image}
                       alt={member.name}
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                     />
-                    {/* Overlay on hover */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#5E151D]/90 via-[#5E151D]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-                      <p className="text-white text-sm line-clamp-3">{member.bio}</p>
+                    {/* Overlay on hover - Solo visible en tablet y desktop */}
+                    <div className="hidden sm:flex absolute inset-0 bg-gradient-to-t from-[#5E151D]/90 via-[#5E151D]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 items-end p-4">
+                      <p className="text-white text-xs sm:text-sm line-clamp-3 leading-relaxed">
+                        {member.bio}
+                      </p>
                     </div>
                   </div>
 
                   {/* Info */}
                   <div className="p-5">
-                    <h3 className="text-gray-900 mb-1 group-hover:text-[#5E151D] transition-colors">
+                    <h3 className="text-base sm:text-lg text-gray-900 mb-1 group-hover:text-[#5E151D] transition-colors line-clamp-2 leading-tight font-semibold">
                       {member.name}
                     </h3>
-                    <p className="text-sm mb-1" style={{ color: '#5E151D' }}>
+                    <p className="text-xs sm:text-sm mb-1 line-clamp-2 leading-tight font-medium" style={{ color: '#5E151D' }}>
                       {member.role}
                     </p>
-                    <p className="text-xs text-gray-500 mb-4">{member.department}</p>
+                    <p className="text-[10px] sm:text-xs text-gray-500 mb-4 line-clamp-1">
+                      {member.department}
+                    </p>
+
+                    {/* Bio - Solo visible en mobile */}
+                    <p className="sm:hidden text-xs text-gray-600 mb-4 line-clamp-2 leading-relaxed">
+                      {member.bio}
+                    </p>
 
                     {/* Social Links */}
                     <div className="flex gap-2">
                       <Button
                         size="sm"
                         variant="outline"
-                        className="flex-1 border-[#5E151D]/20 hover:bg-[#5E151D]/5 hover:border-[#5E151D] group/btn"
+                        className="flex-1 border-[#5E151D]/20 hover:bg-[#5E151D]/5 hover:border-[#5E151D] group/btn h-9 px-2"
                         asChild
                       >
                         <a href={member.linkedin} target="_blank" rel="noopener noreferrer">
-                          <Linkedin size={16} className="text-[#5E151D]" />
+                          <Linkedin size={14} className="text-[#5E151D]" />
                         </a>
                       </Button>
                       <Button
                         size="sm"
                         variant="outline"
-                        className="flex-1 border-[#5E151D]/20 hover:bg-[#5E151D]/5 hover:border-[#5E151D] group/btn"
+                        className="flex-1 border-[#5E151D]/20 hover:bg-[#5E151D]/5 hover:border-[#5E151D] group/btn h-9 px-2"
                         asChild
                       >
                         <a href={`mailto:${member.email}`}>
-                          <Mail size={16} className="text-[#5E151D]" />
+                          <Mail size={14} className="text-[#5E151D]" />
                         </a>
                       </Button>
                     </div>
@@ -139,7 +150,6 @@ export function TeamHorizontal() {
     </section>
   );
 }
-
 
 // import { motion } from 'framer-motion';
 // import { Linkedin, Mail, Award, BookOpen, Users as UsersIcon, ChevronLeft, ChevronRight } from 'lucide-react';

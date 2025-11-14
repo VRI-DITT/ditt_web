@@ -1,12 +1,12 @@
 import { motion } from 'framer-motion';
-import { ArrowRight, TrendingUp, Users, Award, Target, Handshake, Shield } from 'lucide-react';
+import { ArrowRight, TrendingUp, Handshake, Shield } from 'lucide-react';
 import { Button } from '../ui/button';
 import { ImageWithFallback } from '../figma/ImageWithFallback';
 import DittLogo from "../logos/DittLogo";
 
 export function HeroHorizontal() {
   return (
-    <div className="w-full h-screen flex items-center justify-center relative overflow-hidden" style={{ background: 'linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%)' }}>
+    <div className="w-full min-h-screen flex items-center justify-center relative overflow-hidden py-12 sm:py-16 lg:py-0" style={{ background: 'linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%)' }}>
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute inset-0" style={{
@@ -15,145 +15,111 @@ export function HeroHorizontal() {
         }} />
       </div>
 
-      <div className="max-w-7xl mx-auto px-8 w-full relative z-10">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 w-full relative z-10">
+        <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-16 items-center">
           {/* Left Content */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="space-y-8"
+            className="space-y-6 sm:space-y-8 lg:space-y-10 text-center lg:text-left order-2 lg:order-1"
           >
             {/* Logo */}
-            <div className="mb-8">
-              <DittLogo className="h-16 w-auto text-[#5E151D]" />
+            <div className="mt-4 mb-3 sm:mb-4 lg:mb-0">
+              <DittLogo className="h-10 sm:h-12 lg:h-16 w-auto text-[#5E151D] mx-auto lg:mx-0" />
             </div>
 
-            <div className="space-y-6">
+            <div className="space-y-4 sm:space-y-5 lg:space-y-6">
+              {/* Título */}
               <motion.h1
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.4 }}
-                className="text-5xl lg:text-6xl text-gray-900 leading-tight"
+                className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl text-gray-900 leading-tight"
               >
                 Impulsamos la{' '}
-                <span className="text-[#5E151D] relative">
+                <span className="text-[#5E151D] relative inline-block">
                   Innovación
-                  <svg className="absolute -bottom-2 left-0 w-full" height="8" viewBox="0 0 200 8">
+                  <svg className="absolute -bottom-1 sm:-bottom-2 left-0 w-full" height="8" viewBox="0 0 200 8">
                     <path d="M0 4 Q50 0, 100 4 T200 4" stroke="#5E151D" strokeWidth="2" fill="none" opacity="0.3" />
                   </svg>
                 </span>
               </motion.h1>
 
+              {/* Descripción */}
               <motion.p
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.6 }}
-                className="text-xl text-gray-600 leading-relaxed"
+                className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-600 leading-relaxed max-w-xl mx-auto lg:mx-0"
               >
                 Desde la Universidad Nacional de San Agustín, lideramos proyectos que transforman ideas en soluciones reales para la sociedad.
               </motion.p>
             </div>
 
+            {/* Botones */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.8 }}
-              className="flex flex-wrap gap-4"
+              className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start"
             >
-              {/* Botón de Explorar servicios */}
               <Button
                 size="lg"
                 style={{ backgroundColor: '#5E151D', cursor: 'pointer' }}
-                className="hover:opacity-90 group text-lg px-8 py-6"
+                className="hover:opacity-90 group text-sm sm:text-base lg:text-lg px-6 sm:px-7 lg:px-8 py-5 sm:py-6 w-full sm:w-auto"
                 onClick={() => {
                   document.getElementById('servicios')?.scrollIntoView({ behavior: 'smooth' });
                 }}
               >
                 Explorar servicios
-                <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={22} />
+                <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={18} />
               </Button>
 
-              {/* Botón de Catálogo de proyectos */}
               <Button
                 size="lg"
                 variant="outline"
-                className="border-2 border-[#5E151D] text-[#5E151D] hover:bg-[#5E151D]/5 text-lg px-8 py-6 cursor-pointer"
+                className="border-2 border-[#5E151D] text-[#5E151D] hover:bg-[#5E151D]/5 text-sm sm:text-base lg:text-lg px-6 sm:px-7 lg:px-8 py-5 sm:py-6 cursor-pointer w-full sm:w-auto"
                 onClick={() => window.open('https://ditt.unsa.edu.pe/catalogo', '_blank')}
               >
                 Catálogo de proyectos
               </Button>
             </motion.div>
 
-
-            {/* Stats */}
+            {/* Stats - Solo desktop */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 1 }}
-              className="grid grid-cols-3 gap-8 pt-8 border-t border-gray-200"
+              className="hidden lg:grid grid-cols-3 gap-6 xl:gap-8 pt-8 border-t border-gray-200"
             >
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
                   <div className="p-2 rounded-lg bg-[#5E151D]/10">
-                    <TrendingUp className="text-[#5E151D]" size={24} />
+                    <TrendingUp className="text-[#5E151D]" size={22} />
                   </div>
                 </div>
-                <div className="text-3xl text-gray-900">4+</div>
-                <p className="text-sm text-gray-600">Proyectos transferidos</p>
+                <div className="text-2xl xl:text-3xl font-bold text-gray-900">4+</div>
+                <p className="text-xs xl:text-sm text-gray-600">Proyectos transferidos</p>
               </div>
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
                   <div className="p-2 rounded-lg bg-[#5E151D]/10">
-                    <Shield className="text-[#5E151D]" size={24} />
+                    <Shield className="text-[#5E151D]" size={22} />
                   </div>
                 </div>
-                <div className="text-3xl text-gray-900">40+</div>
-                <p className="text-sm text-gray-600">Patentes Registradas</p>
+                <div className="text-2xl xl:text-3xl font-bold text-gray-900">40+</div>
+                <p className="text-xs xl:text-sm text-gray-600">Patentes Registradas</p>
               </div>
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
                   <div className="p-2 rounded-lg bg-[#5E151D]/10">
-                    <Handshake className="text-[#5E151D]" size={24} />
+                    <Handshake className="text-[#5E151D]" size={22} />
                   </div>
                 </div>
-                <div className="text-3xl text-gray-900">10+</div>
-                <p className="text-sm text-gray-600">Colaboraciones</p>
+                <div className="text-2xl xl:text-3xl font-bold text-gray-900">10+</div>
+                <p className="text-xs xl:text-sm text-gray-600">Colaboraciones</p>
               </div>
-
-              {/* Primer Stack - Proyectos Transferidos */}
-              {/* <div className="flex flex-col items-center space-y-2">
-                <div className="flex items-center justify-center gap-2">
-                  <div className="p-2 rounded-lg bg-[#5E151D]/10">
-                    <ArrowRight className="text-[#5E151D]" size={24} />
-                  </div>
-                </div>
-                <div className="text-3xl text-gray-900">4+</div>
-                <p className="text-sm text-gray-600 text-center">Proyectos transferidos</p>
-              </div> */}
-
-              {/* Segundo Stack - Patentes Registradas */}
-              {/* <div className="flex flex-col items-center space-y-2">
-                <div className="flex items-center justify-center gap-2">
-                  <div className="p-2 rounded-lg bg-[#5E151D]/10">
-                    <Shield className="text-[#5E151D]" size={24} />
-                  </div>
-                </div>
-                <div className="text-3xl text-gray-900">40+</div>
-                <p className="text-sm text-gray-600 text-center">Patentes Registradas</p>
-              </div> */}
-
-              {/* Tercer Stack - Colaboraciones */}
-              {/* <div className="flex flex-col items-center space-y-2">
-                <div className="flex items-center justify-center gap-2">
-                  <div className="p-2 rounded-lg bg-[#5E151D]/10">
-                    <Handshake className="text-[#5E151D]" size={24} />
-                  </div>
-                </div>
-                <div className="text-3xl text-gray-900">10+</div>
-                <p className="text-sm text-gray-600 text-center">Colaboraciones</p>
-              </div> */}
-
             </motion.div>
           </motion.div>
 
@@ -162,73 +128,48 @@ export function HeroHorizontal() {
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="relative hidden lg:block"
+            className="relative order-1 lg:order-2"
           >
-            {/* Wrapper general con overflow visible */}
-            <div className="relative">
-              {/* Imagen con bordes redondeados */}
-              <div className="rounded-3xl overflow-hidden shadow-2xl">
+            <div className="relative max-w-sm sm:max-w-md mx-auto lg:max-w-none">
+              {/* Imagen */}
+              <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl lg:shadow-2xl">
                 <ImageWithFallback
                   src="/images/semana-poster-cuadrado.jpg"
-                  alt="Estudiantes en tecnología"
-                  className="w-full h-[600px] object-cover"
+                  alt="Semana de Innovación UNSA"
+                  className="w-full h-64 sm:h-72 md:h-80 lg:h-[600px] object-cover"
                 />
               </div>
 
-              {/* Floating Card - Evento Próximo */}
+              {/* Floating Card - SIEMPRE VISIBLE */}
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 1.2 }}
-                className="absolute -bottom-8 left-1/2 transform -translate-x-1/2 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl px-6 py-4 w-[85%] max-w-sm flex flex-col items-center text-center border border-gray-100"
+                className="absolute -bottom-6 sm:-bottom-8 lg:-bottom-10 left-1/2 transform -translate-x-1/2 bg-white/95 backdrop-blur-md rounded-xl sm:rounded-2xl shadow-2xl px-4 sm:px-5 lg:px-6 py-3 sm:py-4 lg:py-5 w-[85%] sm:w-[90%] max-w-sm flex flex-col items-center text-center border border-gray-100"
               >
-                <h3 className="text-base font-semibold text-gray-900">
+                <h3 className="text-xs sm:text-sm lg:text-base font-semibold text-gray-900 mb-1 sm:mb-1.5">
                   Semana de la Innovación UNSA 2025
                 </h3>
-                <p className="text-sm text-gray-600 mb-3">
+                <p className="text-[10px] sm:text-xs lg:text-sm text-gray-600 mb-2.5 sm:mb-3">
                   Del <span className="font-medium text-[#5E151D]">19 al 21 de noviembre</span>
                 </p>
 
-                <a href="https://ditt.unsa.edu.pe/semana-innovacion" target="_blank" rel="noopener noreferrer">
+                <a href="https://ditt.unsa.edu.pe/semana-innovacion" target="_blank" rel="noopener noreferrer" className="w-full">
                   <Button
                     size="sm"
                     style={{ backgroundColor: '#5E151D' }}
-                    className="hover:opacity-90 transition-all px-5 py-2 text-sm font-medium cursor-pointer"
+                    className="hover:opacity-90 transition-all px-4 sm:px-5 py-2 sm:py-2.5 text-xs sm:text-sm font-medium cursor-pointer w-full"
                   >
                     Ver más detalles
-                    <ArrowRight className="ml-1" size={18} />
+                    <ArrowRight className="ml-1.5 sm:ml-2" size={14} />
                   </Button>
                 </a>
-
               </motion.div>
-
-              {/* Floating Card - Evento en Vivo */}
-              {/* <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 1.2 }}
-                className="absolute -bottom-8 left-1/2 transform -translate-x-1/2 bg-[#5E151D]/95 backdrop-blur-md rounded-xl shadow-2xl px-6 py-4 w-[85%] max-w-sm flex flex-col items-center text-center text-white border border-white/10"
-              >
-                <h3 className="text-base font-semibold mb-1">🔴 En vivo ahora</h3>
-                <p className="text-sm text-white/90 mb-3">
-                  Semana de la Innovación UNSA 2025
-                </p>
-                <a href="https://ditt.unsa.edu.pe/semana-innovacion" target="_blank" rel="noopener noreferrer">
-                  <Button
-                    size="sm"
-                    variant="secondary"
-                    className="bg-white text-[#5E151D] hover:bg-white/90 transition-all px-5 py-2 text-sm font-semibold"
-                  >
-                    Ver evento en vivo
-                    <ArrowRight className="ml-1" size={18} />
-                  </Button>
-                </a>
-              </motion.div> */}
-
             </div>
-            {/* Decorative Elements */}
+
+            {/* Decorative Elements - Solo desktop grande */}
             <div
-              className="absolute -bottom-6 -right-6 w-40 h-40 rounded-3xl -z-10 opacity-20 blur-xl"
+              className="hidden xl:block absolute -bottom-6 -right-6 w-40 h-40 rounded-3xl -z-10 opacity-20 blur-xl"
               style={{ backgroundColor: '#5E151D' }}
             />
           </motion.div>

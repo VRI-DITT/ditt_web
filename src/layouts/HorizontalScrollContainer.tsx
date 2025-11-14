@@ -32,13 +32,19 @@ export function HorizontalScrollContainer({ children, totalSections }: Horizonta
   };
 
   const handleNext = () => {
-    if (currentSection < totalSections - 1) {
+    // Si está en la última sección, volver al inicio (bucle)
+    if (currentSection === totalSections - 1) {
+      scrollToSection(0);
+    } else {
       scrollToSection(currentSection + 1);
     }
   };
 
   const handlePrev = () => {
-    if (currentSection > 0) {
+    // Si está en la primera sección, ir a la última (bucle inverso)
+    if (currentSection === 0) {
+      scrollToSection(totalSections - 1);
+    } else {
       scrollToSection(currentSection - 1);
     }
   };
@@ -101,26 +107,23 @@ export function HorizontalScrollContainer({ children, totalSections }: Horizonta
         {children}
       </div>
 
-      {/* Navigation Arrows */}
-      {currentSection > 0 && (
-        <button
-          onClick={handlePrev}
-          className="fixed left-8 top-1/2 -translate-y-1/2 z-50 w-12 h-12 rounded-full bg-white/90 backdrop-blur-sm shadow-lg flex items-center justify-center hover:bg-white transition-all duration-300 hover:scale-110 group"
-          aria-label="Sección anterior"
-        >
-          <ChevronLeft className="text-[#5E151D] group-hover:-translate-x-1 transition-transform" size={24} />
-        </button>
-      )}
+      {/* Navigation Arrow Left - Siempre visible (bucle) */}
+      <button
+        onClick={handlePrev}
+        className="fixed left-8 top-1/2 -translate-y-1/2 z-50 w-12 h-12 rounded-full bg-white/90 backdrop-blur-sm shadow-lg flex items-center justify-center hover:bg-white transition-all duration-300 hover:scale-110 group"
+        aria-label="Sección anterior"
+      >
+        <ChevronLeft className="text-[#5E151D] group-hover:-translate-x-1 transition-transform" size={24} />
+      </button>
 
-      {currentSection < totalSections - 1 && (
-        <button
-          onClick={handleNext}
-          className="fixed right-8 top-1/2 -translate-y-1/2 z-50 w-12 h-12 rounded-full bg-white/90 backdrop-blur-sm shadow-lg flex items-center justify-center hover:bg-white transition-all duration-300 hover:scale-110 group"
-          aria-label="Siguiente sección"
-        >
-          <ChevronRight className="text-[#5E151D] group-hover:translate-x-1 transition-transform" size={24} />
-        </button>
-      )}
+      {/* Navigation Arrow Right - Siempre visible (bucle) */}
+      <button
+        onClick={handleNext}
+        className="fixed right-8 top-1/2 -translate-y-1/2 z-50 w-12 h-12 rounded-full bg-white/90 backdrop-blur-sm shadow-lg flex items-center justify-center hover:bg-white transition-all duration-300 hover:scale-110 group"
+        aria-label="Siguiente sección"
+      >
+        <ChevronRight className="text-[#5E151D] group-hover:translate-x-1 transition-transform" size={24} />
+      </button>
 
       {/* Navigation Dots */}
       <div className="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 flex items-center gap-3 bg-white/90 backdrop-blur-sm rounded-full px-6 py-3 shadow-lg">
@@ -145,7 +148,7 @@ export function HorizontalScrollContainer({ children, totalSections }: Horizonta
       <a
         href="https://vri.unsa.edu.pe/"
         target="_blank"
-        className="fixed top-8 right-48 z-50 bg-white/90 backdrop-blur-sm rounded-full px-6 py-3 shadow-lg hover:bg-white transition-all duration-300 hover:scale-105 group flex items-center gap-2"
+        className="fixed top-8 right-32 z-50 bg-white/90 backdrop-blur-sm rounded-full px-6 py-3 shadow-lg hover:bg-white transition-all duration-300 hover:scale-105 group flex items-center gap-2"
         aria-label="Portal VRI"
       >
         <Home className="text-[#5E151D] group-hover:scale-110 transition-transform" size={20} />
@@ -154,7 +157,7 @@ export function HorizontalScrollContainer({ children, totalSections }: Horizonta
 
       {/* Section Counter */}
       <div className="fixed top-8 right-8 z-50 bg-white/90 backdrop-blur-sm rounded-full px-6 py-3 shadow-lg">
-        <span className="text-[#5E151D]">
+        <span className="text-[#5E151D] font-medium">
           {currentSection + 1} / {totalSections}
         </span>
       </div>
