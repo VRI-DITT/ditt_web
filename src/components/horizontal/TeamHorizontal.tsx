@@ -6,8 +6,8 @@ import { Button } from '../ui/button';
 export function TeamHorizontal() {
   const team = [
     {
-      name: 'Dr. Jesus Silva',
-      role: 'Director General',
+      name: 'Ing. Jesus Silva Fernandez',
+      role: 'Director de la Dirección',
       department: 'DITT',
       bio: 'Lidera la dirección estratégica de innovación y transferencia tecnológica de la UNSA.',
       image: '/images/jesus-silva.webp',
@@ -24,7 +24,7 @@ export function TeamHorizontal() {
       email: 'ghuarcaya@unsa.edu.pe',
     },
     {
-      name: 'Dr. Richard Tecsi',
+      name: 'Dr. Richard Tecsi Llerena',
       role: 'Coordinador de ODAP',
       department: 'Propiedad Intelectual',
       bio: 'Especialista en protección de patentes, derechos de autor y propiedad intelectual.',
@@ -33,8 +33,8 @@ export function TeamHorizontal() {
       email: 'rtecsi@unsa.edu.pe',
     },
     {
-      name: 'Bryan Alvares',
-      role: 'Jefe de Laboratorio',
+      name: 'Bryan Alvarez Osorio',
+      role: 'Coordinador de Laboratorio',
       department: 'Laboratorio de Innovación',
       bio: 'Dirige el Laboratorio de Innovación, especializado en el desarrollo de proyectos móviles, IoT y metaverso.',
       image: '/images/bryan.jpg',

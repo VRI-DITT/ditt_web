@@ -123,7 +123,7 @@ export function HorizontalScrollContainer({ children, totalSections }: Horizonta
       )}
 
       {/* Navigation Dots */}
-      {/* <div className="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 flex items-center gap-3 bg-white/90 backdrop-blur-sm rounded-full px-6 py-3 shadow-lg">
+      <div className="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 flex items-center gap-3 bg-white/90 backdrop-blur-sm rounded-full px-6 py-3 shadow-lg">
         {Array.from({ length: totalSections }).map((_, index) => (
           <button
             key={index}
@@ -139,7 +139,7 @@ export function HorizontalScrollContainer({ children, totalSections }: Horizonta
             aria-label={`Ir a sección ${index + 1}`}
           />
         ))}
-      </div> */}
+      </div>
 
       {/* Portal VRI Button */}
       <a

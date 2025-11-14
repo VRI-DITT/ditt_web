@@ -21,11 +21,19 @@ export function ServicesHorizontal() {
 
   const platforms = [
     {
+      icon: TrendingUp,
+      title: 'Catálogo I+D+i',
+      description: 'Proyectos de investigación y tecnologías con potencial comercial',
+      action: 'Explorar',
+      color: '#5E151D',
+      link: 'https://ditt.unsa.edu.pe/catalogo'
+    },
+    {
       icon: Users,
       title: 'SIRI UNSA',
       description: 'Registro de actividades académicas y producción científica',
       action: 'Acceder',
-      color: '#5E151D',
+      color: '#7A1E28',
       link: 'https://siri.unsa.edu.pe/SRIUnsa-web/index.php?class=LoginForm'
     },
     {
@@ -33,17 +41,9 @@ export function ServicesHorizontal() {
       title: 'CRIS UNSA',
       description: 'Gestión y visibilidad de producción científica institucional',
       action: 'Acceder',
-      color: '#7A1E28',
-      link: 'https://cris.unsa.edu.pe'
-    },
-    {
-      icon: TrendingUp,
-      title: 'Catálogo I+D+i',
-      description: 'Proyectos de investigación y tecnologías con potencial comercial',
-      action: 'Explorar',
       color: '#962733',
-      link: 'https://ditt.unsa.edu.pe/catalogo'
-    },
+      link: 'https://cris.unsa.edu.pe'
+    },    
     {
       icon: Globe,
       title: 'InnoLab',
