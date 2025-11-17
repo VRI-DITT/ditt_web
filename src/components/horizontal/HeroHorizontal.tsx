@@ -3,7 +3,6 @@ import { ArrowRight, TrendingUp, Handshake, Shield } from "lucide-react";
 import { Button } from "../ui/button";
 import { ImageWithFallback } from "../figma/ImageWithFallback";
 import DittLogo from "../logos/DittLogo";
-import TituloInnovacion from "../logos/TituloInnovacion";
 
 export function HeroHorizontal() {
   return (
