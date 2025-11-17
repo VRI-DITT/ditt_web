@@ -1,18 +1,28 @@
-import { motion } from 'framer-motion';
-import { ArrowRight, TrendingUp, Handshake, Shield } from 'lucide-react';
-import { Button } from '../ui/button';
-import { ImageWithFallback } from '../figma/ImageWithFallback';
+import { motion } from "framer-motion";
+import { ArrowRight, TrendingUp, Handshake, Shield } from "lucide-react";
+import { Button } from "../ui/button";
+import { ImageWithFallback } from "../figma/ImageWithFallback";
 import DittLogo from "../logos/DittLogo";
+import TituloInnovacion from "../logos/TituloInnovacion";
 
 export function HeroHorizontal() {
   return (
-    <div className="w-full min-h-screen flex items-center justify-center relative overflow-hidden py-12 sm:py-16 lg:py-0" style={{ background: 'linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%)' }}>
+    <div
+      className="w-full min-h-screen flex items-center justify-center relative overflow-hidden py-12 sm:py-16 lg:py-0"
+      style={{
+        background: "linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%)",
+      }}
+    >
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute inset-0" style={{
-          backgroundImage: 'radial-gradient(circle at 2px 2px, #5E151D 1px, transparent 0)',
-          backgroundSize: '40px 40px'
-        }} />
+        <div
+          className="absolute inset-0"
+          style={{
+            backgroundImage:
+              "radial-gradient(circle at 2px 2px, #5E151D 1px, transparent 0)",
+            backgroundSize: "40px 40px",
+          }}
+        />
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 w-full relative z-10">
@@ -25,26 +35,26 @@ export function HeroHorizontal() {
             className="space-y-6 sm:space-y-8 lg:space-y-10 text-center lg:text-left order-2 lg:order-1"
           >
             {/* Logo */}
-            <div className="mt-4 mb-3 sm:mb-4 lg:mb-0">
-              <DittLogo className="h-10 sm:h-12 lg:h-16 w-auto text-[#5E151D] mx-auto lg:mx-0" />
+            <div className="mt-4 mb-3 sm:mb-4 lg:pb-9">
+              <DittLogo className="h-10 sm:h-15 lg:h-16 w-auto text-[#5E151D] mx-auto lg:mx-0" />
             </div>
 
             <div className="space-y-4 sm:space-y-5 lg:space-y-6">
               {/* Título */}
-              <motion.h1
+              <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.4 }}
-                className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl text-gray-900 leading-tight"
+                className="w-full max-w-2xl mx-auto lg:mx-0"
               >
-                Impulsamos la{' '}
-                <span className="text-[#5E151D] relative inline-block">
-                  Innovación
-                  <svg className="absolute -bottom-1 sm:-bottom-2 left-0 w-full" height="8" viewBox="0 0 200 8">
-                    <path d="M0 4 Q50 0, 100 4 T200 4" stroke="#5E151D" strokeWidth="2" fill="none" opacity="0.3" />
-                  </svg>
-                </span>
-              </motion.h1>
+                <div className="flex justify-center lg:justify-start mt-10 lg:mt-0">
+                  <img
+                    src="/images/titulo-innovacion.svg"
+                    alt="Impulsamos la Innovación"
+                    className="h-18 sm:h-25 lg:h-33 w-auto"
+                  />
+                </div>
+              </motion.div>
 
               {/* Descripción */}
               <motion.p
@@ -53,7 +63,9 @@ export function HeroHorizontal() {
                 transition={{ duration: 0.8, delay: 0.6 }}
                 className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-600 leading-relaxed max-w-xl mx-auto lg:mx-0"
               >
-                Desde la Universidad Nacional de San Agustín, lideramos proyectos que transforman ideas en soluciones reales para la sociedad.
+                Desde la Universidad Nacional de San Agustín, lideramos
+                proyectos que transforman ideas en soluciones reales para la
+                sociedad.
               </motion.p>
             </div>
 
@@ -66,21 +78,28 @@ export function HeroHorizontal() {
             >
               <Button
                 size="lg"
-                style={{ backgroundColor: '#5E151D', cursor: 'pointer' }}
+                style={{ backgroundColor: "#5E151D", cursor: "pointer" }}
                 className="hover:opacity-90 group text-sm sm:text-base lg:text-lg px-6 sm:px-7 lg:px-8 py-5 sm:py-6 w-full sm:w-auto"
                 onClick={() => {
-                  document.getElementById('servicios')?.scrollIntoView({ behavior: 'smooth' });
+                  document
+                    .getElementById("servicios")
+                    ?.scrollIntoView({ behavior: "smooth" });
                 }}
               >
                 Explorar servicios
-                <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={18} />
+                <ArrowRight
+                  className="ml-2 group-hover:translate-x-1 transition-transform"
+                  size={18}
+                />
               </Button>
 
               <Button
                 size="lg"
                 variant="outline"
                 className="border-2 border-[#5E151D] text-[#5E151D] hover:bg-[#5E151D]/5 text-sm sm:text-base lg:text-lg px-6 sm:px-7 lg:px-8 py-5 sm:py-6 cursor-pointer w-full sm:w-auto"
-                onClick={() => window.open('https://ditt.unsa.edu.pe/catalogo', '_blank')}
+                onClick={() =>
+                  window.open("https://ditt.unsa.edu.pe/catalogo", "_blank")
+                }
               >
                 Catálogo de proyectos
               </Button>
@@ -99,8 +118,12 @@ export function HeroHorizontal() {
                     <TrendingUp className="text-[#5E151D]" size={22} />
                   </div>
                 </div>
-                <div className="text-2xl xl:text-3xl font-bold text-gray-900">4+</div>
-                <p className="text-xs xl:text-sm text-gray-600">Proyectos transferidos</p>
+                <div className="text-2xl xl:text-3xl font-bold text-gray-900">
+                  4+
+                </div>
+                <p className="text-xs xl:text-sm text-gray-600">
+                  Proyectos transferidos
+                </p>
               </div>
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
@@ -108,8 +131,12 @@ export function HeroHorizontal() {
                     <Shield className="text-[#5E151D]" size={22} />
                   </div>
                 </div>
-                <div className="text-2xl xl:text-3xl font-bold text-gray-900">40+</div>
-                <p className="text-xs xl:text-sm text-gray-600">Patentes Registradas</p>
+                <div className="text-2xl xl:text-3xl font-bold text-gray-900">
+                  40+
+                </div>
+                <p className="text-xs xl:text-sm text-gray-600">
+                  Patentes Registradas
+                </p>
               </div>
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
@@ -117,8 +144,12 @@ export function HeroHorizontal() {
                     <Handshake className="text-[#5E151D]" size={22} />
                   </div>
                 </div>
-                <div className="text-2xl xl:text-3xl font-bold text-gray-900">10+</div>
-                <p className="text-xs xl:text-sm text-gray-600">Colaboraciones</p>
+                <div className="text-2xl xl:text-3xl font-bold text-gray-900">
+                  10+
+                </div>
+                <p className="text-xs xl:text-sm text-gray-600">
+                  Colaboraciones
+                </p>
               </div>
             </motion.div>
           </motion.div>
@@ -151,13 +182,21 @@ export function HeroHorizontal() {
                   Semana de la Innovación UNSA 2025
                 </h3>
                 <p className="text-[10px] sm:text-xs lg:text-sm text-gray-600 mb-2.5 sm:mb-3">
-                  Del <span className="font-medium text-[#5E151D]">19 al 21 de noviembre</span>
+                  Del{" "}
+                  <span className="font-medium text-[#5E151D]">
+                    19 al 21 de noviembre
+                  </span>
                 </p>
 
-                <a href="https://ditt.unsa.edu.pe/semana-innovacion" target="_blank" rel="noopener noreferrer" className="w-full">
+                <a
+                  href="https://ditt.unsa.edu.pe/semana-innovacion"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full"
+                >
                   <Button
                     size="sm"
-                    style={{ backgroundColor: '#5E151D' }}
+                    style={{ backgroundColor: "#5E151D" }}
                     className="hover:opacity-90 transition-all px-4 sm:px-5 py-2 sm:py-2.5 text-xs sm:text-sm font-medium cursor-pointer w-full"
                   >
                     Ver más detalles
@@ -170,7 +209,7 @@ export function HeroHorizontal() {
             {/* Decorative Elements - Solo desktop grande */}
             <div
               className="hidden xl:block absolute -bottom-6 -right-6 w-40 h-40 rounded-3xl -z-10 opacity-20 blur-xl"
-              style={{ backgroundColor: '#5E151D' }}
+              style={{ backgroundColor: "#5E151D" }}
             />
           </motion.div>
         </div>
