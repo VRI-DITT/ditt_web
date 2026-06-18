@@ -7,6 +7,8 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'https://EduardoKstillo.github.io',
+  base: '/ditt_web/',
   integrations: [react()],
   devToolbar: {
   enabled: false
