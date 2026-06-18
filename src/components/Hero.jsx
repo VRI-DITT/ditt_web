@@ -230,7 +230,7 @@ export default function Hero() {
         <ArrowRight className="h-5 w-5" />
       </a>
       <a
-        href="https://ditt.unsa.edu.pe/catalogo/"
+        href="https://ditt.unsa.edu.pe/portafolio"
         className="btn-accent px-4 py-3 rounded-lg font-medium flex items-center justify-center gap-2"
       >
         <Search className="h-5 w-5" />

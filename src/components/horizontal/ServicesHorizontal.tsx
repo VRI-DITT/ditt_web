@@ -26,7 +26,7 @@ export function ServicesHorizontal() {
       description: 'Proyectos de investigación y tecnologías con potencial comercial',
       action: 'Explorar',
       color: '#5E151D',
-      link: 'https://ditt.unsa.edu.pe/catalogo'
+      link: 'https://ditt.unsa.edu.pe/portafolio'
     },
     {
       icon: Users,

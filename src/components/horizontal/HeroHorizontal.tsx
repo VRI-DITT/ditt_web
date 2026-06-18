@@ -99,7 +99,7 @@ export function HeroHorizontal() {
                 variant="outline"
                 className="border-2 border-[#5E151D] text-[#5E151D] hover:bg-[#5E151D]/5 text-sm sm:text-base lg:text-lg px-6 sm:px-7 lg:px-8 py-5 sm:py-6 cursor-pointer w-full sm:w-auto"
                 onClick={() =>
-                  window.open("https://ditt.unsa.edu.pe/catalogo", "_blank")
+                  window.open("https://ditt.unsa.edu.pe/portafolio", "_blank")
                 }
               >
                 Catálogo de proyectos
