@@ -164,7 +164,7 @@ export function HeroHorizontal() {
               {/* Imagen */}
               <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl lg:shadow-2xl">
                 <ImageWithFallback
-                  src="/images/semana-poster-cuadrado.jpg"
+                  src="/images/iii-simposio.webp"
                   alt="Semana de Innovación UNSA"
                   className="w-full h-64 sm:h-72 md:h-80 lg:h-[600px] object-cover"
                 />
@@ -175,19 +175,19 @@ export function HeroHorizontal() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 1.2 }}
-                className="absolute -bottom-6 sm:-bottom-8 lg:-bottom-10 left-1/2 transform -translate-x-1/2 bg-white/95 backdrop-blur-md rounded-xl sm:rounded-2xl shadow-2xl px-4 sm:px-5 lg:px-6 py-3 sm:py-4 lg:py-5 w-[85%] sm:w-[90%] max-w-sm flex flex-col items-center text-center border border-gray-100"
+                className="absolute -bottom-6 sm:-bottom-8 lg:-bottom-10 left-1/2 transform -translate-x-1/2 bg-white/95 "
               >
-                <h3 className="text-xs sm:text-sm lg:text-base font-semibold text-gray-900 mb-1 sm:mb-1.5">
-                  Semana de la Innovación UNSA 2025
+                {/* <h3 className="text-xs sm:text-sm lg:text-base font-semibold text-gray-900 mb-1 sm:mb-1.5">
+                  III Simposio Internacional
                 </h3>
                 <p className="text-[10px] sm:text-xs lg:text-sm text-gray-600 mb-2.5 sm:mb-3">
-                  Del{" "}
+                  El{" "}
                   <span className="font-medium text-[#5E151D]">
-                    19 al 21 de noviembre
+                    1 de julio de 4 pm a 8 pm
                   </span>
-                </p>
+                </p> */}
 
-                <a
+                {/* <a
                   href="https://ditt.unsa.edu.pe/semana-innovacion"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -199,6 +199,21 @@ export function HeroHorizontal() {
                     className="hover:opacity-90 transition-all px-4 sm:px-5 py-2 sm:py-2.5 text-xs sm:text-sm font-medium cursor-pointer w-full"
                   >
                     Ver más detalles
+                    <ArrowRight className="ml-1.5 sm:ml-2" size={14} />
+                  </Button>
+                </a> */}
+
+                <a
+                  href="https://docs.google.com/forms/d/e/1FAIpQLSfJX4mCbyTkkZm51t277jsRH-C06sZ8TK594r3OtW_8NPoTKw/viewform"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className=""
+                >
+                  <Button
+                    size="sm"
+                    style={{ backgroundColor: "#5E151D" }}
+                  >
+                    Inscríbete (enlace directo)
                     <ArrowRight className="ml-1.5 sm:ml-2" size={14} />
                   </Button>
                 </a>

@@ -67,23 +67,23 @@ export function EventsHorizontal() {
   const events: Event[] = [
     {
       "id": "1",
-      "title": "Semana de Innovación UNSA 2025",
-      "description": "Un evento virtual donde expertos internacionales compartirán estrategias para escalar proyectos científicos al mercado, aplicando innovación de manera práctica.",
-      "startDate": "2025-11-19",
-      "endDate": "2025-11-21",
-      "time": "12:45 - 15:00 hs",
-      "location": "Virtual",
-      "attendees": "150+",
-      "image": "/images/semana-poster-cuadrado.jpg",
+      "title": "III Simposio Internacional",
+      "description": "Evento empresarial donde expertos compartirán casos reales de innovación y oportunidades de crecimiento para las empresas.",
+      "startDate": "2026-06-01",
+      "endDate": "2026-06-01",
+      "time": "14:00 - 20:00 hs",
+      "location": "Cámara de Comercio e Industria de Arequipa",
+      // "attendees": "150+",
+      "image": "/images/flyer-simposio-iii (titulo).webp",
       "topics": [
-        "Innovación",
-        "Emprendimiento",
-        "Transferencia tecnológica",
-        "Escalamiento de proyectos"
+        "Tecnología",
+        "Inteligencia Artificial",
+        "Desarrollo Empresarial",
+        "Networking Empresarial",
       ],
       "type": "featured",
       "hasLandingPage": true,
-      "landingPageUrl": "https://ditt.unsa.edu.pe/semana-innovacion"
+      "landingPageUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfJX4mCbyTkkZm51t277jsRH-C06sZ8TK594r3OtW_8NPoTKw/viewform"
     },
     {
       "id": "1",
@@ -374,7 +374,8 @@ export function EventsHorizontal() {
                   )}
 
                   <Button className="w-full bg-white text-[#5E151D] hover:bg-white/90 group text-sm sm:text-base py-4 sm:py-5">
-                    {featuredEvents[0].hasLandingPage ? "Ver más detalles" : "Registrarse Ahora"}
+                    {/* {featuredEvents[0].hasLandingPage ? "Ver más detalles" : "Registrarse Ahora"} */}
+                    {featuredEvents[0].hasLandingPage ? "Registrarse Ahora" : "Registrarse Ahora"}
                     <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={16} />
                   </Button>
                 </div>
