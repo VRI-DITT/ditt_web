@@ -3,14 +3,20 @@ import { Linkedin, Mail, Users as UsersIcon } from 'lucide-react';
 import { ImageWithFallback } from '../figma/ImageWithFallback';
 import { Button } from '../ui/button';
 
+// 1. Importa tus imágenes locales desde la carpeta public aquí arriba
+import jesusSilvaImg from '/public/images/jesus-silva.webp';
+import giussiImg from '/public/images/giussi.webp';
+import bryanImg from '/public/images/bryan.jpg';
+
 export function TeamHorizontal() {
+  // 2. Usamos .src en las imágenes locales; la de Richard se queda igual como string externo
   const team = [
     {
       name: 'Ing. Jesus Silva Fernandez',
       role: 'Director de la Dirección',
       department: 'DITT',
       bio: 'Lidera la dirección estratégica de innovación y transferencia tecnológica de la UNSA.',
-      image: '/images/jesus-silva.webp',
+      image: jesusSilvaImg.src, // <- Cambiado
       linkedin: '#',
       email: 'jsilva@unsa.edu.pe',
     },
@@ -19,7 +25,7 @@ export function TeamHorizontal() {
       role: 'Coordinadora de Transferencia Tec.',
       department: 'Transferencia Tecnológica',
       bio: 'Gestiona proyectos de transferencia tecnológica y vinculación con la industria.',
-      image: '/images/giussi.webp',
+      image: giussiImg.src, // <- Cambiado
       linkedin: '#',
       email: 'ghuarcaya@unsa.edu.pe',
     },
@@ -28,7 +34,7 @@ export function TeamHorizontal() {
       role: 'Coordinador de ODAP',
       department: 'Propiedad Intelectual',
       bio: 'Especialista en protección de patentes, derechos de autor y propiedad intelectual.',
-      image: 'https://media.istockphoto.com/id/846359040/es/vector/patente-protegida-sello-distintivo-conjunto.jpg?s=612x612&w=0&k=20&c=FmyNkpMDEglBXiqTObV9H9V3u9BG2a6y8_GnLBrPfGM=',
+      image: 'https://media.istockphoto.com/id/846359040/es/vector/patente-protegida-sello-distintivo-conjunto.jpg?s=612x612&w=0&k=20&c=FmyNkpMDEglBXiqTObV9H9V3u9BG2a6y8_GnLBrPfGM=', // URL externa queda intacta
       linkedin: '#',
       email: 'rtecsi@unsa.edu.pe',
     },
@@ -37,7 +43,7 @@ export function TeamHorizontal() {
       role: 'Coordinador de Laboratorio',
       department: 'Laboratorio de Innovación',
       bio: 'Dirige el Laboratorio de Innovación, especializado en el desarrollo de proyectos móviles, IoT y metaverso.',
-      image: '/images/bryan.jpg',
+      image: bryanImg.src, // <- Cambiado
       linkedin: '#',
       email: 'balvares@unsa.edu.pe',
     }

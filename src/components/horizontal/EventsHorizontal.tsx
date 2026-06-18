@@ -13,6 +13,7 @@ import { EventRegistrationModal } from "../EventRegistrationModal";
 import { useState } from 'react';
 import { ImageWithFallback } from '../figma/ImageWithFallback';
 import { Button } from '../ui/button';
+import flyerSimposioImg from '/public/images/flyer-simposio-iii (titulo).webp';
 
 interface Event {
   id: string;
@@ -74,7 +75,7 @@ export function EventsHorizontal() {
       "time": "14:00 - 20:00 hs",
       "location": "Cámara de Comercio e Industria de Arequipa",
       // "attendees": "150+",
-      "image": "/images/flyer-simposio-iii (titulo).webp",
+      "image": flyerSimposioImg.src,
       "topics": [
         "Tecnología",
         "Inteligencia Artificial",

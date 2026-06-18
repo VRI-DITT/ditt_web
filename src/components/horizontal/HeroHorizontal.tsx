@@ -3,6 +3,8 @@ import { ArrowRight, TrendingUp, Handshake, Shield } from "lucide-react";
 import { Button } from "../ui/button";
 import { ImageWithFallback } from "../figma/ImageWithFallback";
 import DittLogo from "../logos/DittLogo";
+import simposioImg from '/public/images/iii-simposio.webp';
+import tituloInnovacionImg from '/public/images/titulo-innovacion.svg';
 
 export function HeroHorizontal() {
   return (
@@ -48,7 +50,7 @@ export function HeroHorizontal() {
               >
                 <div className="flex justify-center lg:justify-start mt-10 lg:mt-0">
                   <img
-                    src="/images/titulo-innovacion.svg"
+                    src={tituloInnovacionImg.src}
                     alt="Impulsamos la Innovación"
                     className="h-18 sm:h-25 lg:h-33 w-auto"
                   />
@@ -164,7 +166,7 @@ export function HeroHorizontal() {
               {/* Imagen */}
               <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl lg:shadow-2xl">
                 <ImageWithFallback
-                  src="/images/iii-simposio.webp"
+                  src={simposioImg.src}
                   alt="Semana de Innovación UNSA"
                   className="w-full h-64 sm:h-72 md:h-80 lg:h-[600px] object-cover"
                 />
