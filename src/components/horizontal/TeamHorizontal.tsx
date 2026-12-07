@@ -4,7 +4,7 @@ import { ImageWithFallback } from '../figma/ImageWithFallback';
 import { Button } from '../ui/button';
 
 // 1. Importa tus imágenes locales desde la carpeta public aquí arriba
-import jesusSilvaImg from '/public/images/jesus-silva.webp';
+import jorgeRenImg from '/public/images/jorge-ren.webp';
 import giussiImg from '/public/images/giussi.webp';
 import bryanImg from '/public/images/bryan.jpg';
 
@@ -12,13 +12,13 @@ export function TeamHorizontal() {
   // 2. Usamos .src en las imágenes locales; la de Richard se queda igual como string externo
   const team = [
     {
-      name: 'Ing. Jesus Silva Fernandez',
+      name: 'Dr. Jorge Rendulich Talavera',
       role: 'Director de la Dirección',
       department: 'DITT',
       bio: 'Lidera la dirección estratégica de innovación y transferencia tecnológica de la UNSA.',
-      image: jesusSilvaImg.src, // <- Cambiado
+      image: jorgeRenImg.src, // <- Cambiado
       linkedin: '#',
-      email: 'jsilva@unsa.edu.pe',
+      email: 'jrendulich@unsa.edu.pe',
     },
     {
       name: 'Mg. Giussi Huarcaya',

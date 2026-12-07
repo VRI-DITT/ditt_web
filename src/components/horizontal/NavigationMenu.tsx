@@ -15,10 +15,10 @@ export function NavigationMenu({ currentSection, onNavigate }: NavigationMenuPro
   const menuItems = [
     { icon: Home, label: 'Inicio', index: 0 },
     { icon: Briefcase, label: 'Servicios', index: 1 },
-    { icon: Calendar, label: 'Eventos', index: 2 },
-    { icon: Users, label: 'Equipo', index: 3 },
-    { icon: Mail, label: 'Contacto', index: 4 },
-    { icon: Globe, label: 'Redes', index: 5 },
+    // { icon: Calendar, label: 'Eventos', index: 2 },
+    { icon: Users, label: 'Equipo', index: 2 },
+    { icon: Mail, label: 'Contacto', index: 3 },
+    { icon: Globe, label: 'Redes', index: 4 },
   ];
 
   // Detectar scroll para agregar más blur si es necesario

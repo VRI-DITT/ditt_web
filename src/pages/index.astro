@@ -7,7 +7,7 @@ import { Section } from '../components/horizontal/Section';
 import { HeroHorizontal } from '../components/horizontal/HeroHorizontal';
 import { ServicesHorizontal } from '../components/horizontal/ServicesHorizontal';
 import { NewsHorizontal } from '../components/horizontal/NewsHorizontal';
-import { EventsHorizontal } from '../components/horizontal/EventsHorizontal';
+// import { EventsHorizontal } from '../components/horizontal/EventsHorizontal';
 import { ContactHorizontal } from '../components/horizontal/ContactHorizontal';
 import { FooterHorizontal } from '../components/horizontal/FooterHorizontal';
 import { TeamHorizontal } from '../components/horizontal/TeamHorizontal';
@@ -63,7 +63,8 @@ const homePageSchema = {
   </head>
   <body class="bg-white">
     <!-- QUITÉ overflow-hidden -->
-    <ResponsiveScrollContainer client:load totalSections={6}>
+     <ResponsiveScrollContainer client:load totalSections={5}>
+    <!-- <ResponsiveScrollContainer client:load totalSections={6}> -->
       <Section id="hero">
         <HeroHorizontal client:load />
       </Section>
@@ -72,9 +73,9 @@ const homePageSchema = {
         <ServicesHorizontal client:load />
       </Section>
 
-      <Section id="events">
+      <!-- <Section id="events">
         <EventsHorizontal client:load />
-      </Section>
+      </Section> -->
 
       <Section id="team">
         <TeamHorizontal client:load />
