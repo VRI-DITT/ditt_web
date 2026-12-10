@@ -6,6 +6,7 @@ import { Button } from '../ui/button';
 // 1. Importa tus imágenes locales desde la carpeta public aquí arriba
 import jorgeRenImg from '/public/images/jorge-ren.webp';
 import giussiImg from '/public/images/giussi.webp';
+import richardImg from '/public/images/Richard-Tecsi.webp';
 import bryanImg from '/public/images/bryan.jpg';
 
 export function TeamHorizontal() {
@@ -34,7 +35,7 @@ export function TeamHorizontal() {
       role: 'Coordinador de ODAP',
       department: 'Propiedad Intelectual',
       bio: 'Especialista en protección de patentes, derechos de autor y propiedad intelectual.',
-      image: 'https://media.istockphoto.com/id/846359040/es/vector/patente-protegida-sello-distintivo-conjunto.jpg?s=612x612&w=0&k=20&c=FmyNkpMDEglBXiqTObV9H9V3u9BG2a6y8_GnLBrPfGM=', // URL externa queda intacta
+      image: richardImg.src,
       linkedin: '#',
       email: 'rtecsi@unsa.edu.pe',
     },
